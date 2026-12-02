@@ -7,7 +7,7 @@
 - 大きさ・余白の値は `docs/layout.md` の段階から選ぶ
 - 角は `--radius`（6px、箱）と `--radius-sm`（4px、小さな部品と箱の中で塗る行）の 2 段だけを使う。ほかの値を部品ごとに作らない（例外: チェックボックス・キー・件数など 16px 前後の小さな四角は 2〜3px）
 - CSS のフレームワーク（Bootstrap・Tailwind など）は使わない。独自の配色と部品の見本があるため
-- 外部の CDN・Web フォントを読み込まない。Doto を使うアプリは `fonts/doto-latin.woff2` を同梱する
+- 外部の CDN・Web フォントを読み込まない。Doto を使うアプリは `fonts/doto-latin.woff2` を、DotGothic16 を使うアプリは `fonts/dotgothic16/` を同梱する
 - リンクの既定の下線は土台（`base.css`）で外し、下線はなぞったときだけ（`text-underline-offset: 0.2em`）。部品ごとに `text-decoration: none` を書き足す形にしない（書き忘れた部品だけ線が残るため）。長文の本文（Markdown を描くところ）のリンクだけは下線を残す
 - 影は浮かぶもの（トースト・画面の上の知らせ・メニュー・ポップオーバー）にだけ、1 つの値（`--shadow-float`）で付ける。欄・カード・ダイアログには付けない
 - スクロールバーは土台（`base.css`）でテーマの色にそろえ、部品ごとに上書きしない
@@ -74,9 +74,8 @@ python3 tools/build.py
 |---|---|
 | `tokens/palette.json` | `tokens/themes.css` |
 | `tokens/extra-colors.json` | `tokens/extra-colors.css` |
-| `tools/solid_icons.py` | `icons/solid/*.svg` |
-| `icons/line/*.svg`（Phosphor から写したもの） | `tokens/icons.json` |
-| `fonts/doto-latin.woff2` | `samples/assets/fonts.css`・`samples/assets/icons.js` |
+| `icons/dot/*.svg`（dot-lucide から写したもの） | `tokens/icons.json`・`samples/assets/icons.js` |
+| `fonts/doto-latin.woff2`・`fonts/dotgothic16/` | `samples/assets/fonts.css` |
 
 - Python 3.9 以上の標準ライブラリだけで動く。パッケージを入れない
 - 文字として使う色の組み合わせが 1 つでも比 4.5 未満だと、何も書かずに exit 1 で止まる。止まったら表示された組み合わせの値を `palette.json` で直す

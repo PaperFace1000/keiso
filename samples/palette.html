@@ -88,7 +88,7 @@
       <div class="roles">
         ${ROLES.map(([key, label, body]) => `
           <div class="k-notice k-role-${key}">
-            <span data-icon="line:${{ success: 'check-circle', info: 'info', warning: 'warning', alert: 'warning-octagon' }[key]}"></span>
+            <span data-icon="dot:${{ success: 'circle-check', info: 'info', warning: 'triangle-alert', alert: 'octagon-alert' }[key]}"></span>
             <span class="k-notice__title">${label}</span>
             <span class="k-notice__body">${body}</span>
           </div>`).join('')}

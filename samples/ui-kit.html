@@ -33,12 +33,12 @@
     <p>主な操作（反転）は 1 画面に 1 つだけ。消す操作は ALERT の色で塗ります。押したら処理が終わるまで押せなくし、先頭にカーソルを点滅させます（二重送信はサーバー側でも防ぐこと）。文字だけのボタンは角括弧で囲み、押せないボタンは斜線を 1 本引きます。</p>
     <div class="sample-row">
       <button class="k-btn k-btn--primary" type="button" id="js-save">保存する</button>
-      <button class="k-btn" type="button"><span data-icon="line:download-simple"></span>書き出す</button>
+      <button class="k-btn" type="button"><span data-icon="dot:download"></span>書き出す</button>
       <button class="k-btn k-btn--ghost" type="button">取り消す</button>
-      <button class="k-btn k-btn--alert" type="button"><span data-icon="line:trash"></span>削除する</button>
+      <button class="k-btn k-btn--alert" type="button"><span data-icon="dot:trash"></span>削除する</button>
       <button class="k-btn" type="button" disabled>押せない</button>
       <button class="k-btn k-btn--primary" type="button" disabled>保存する（入力待ち）</button>
-      <button class="k-btn k-btn--icon" type="button" aria-label="設定"><span data-icon="line:gear-six"></span></button>
+      <button class="k-btn k-btn--icon" type="button" aria-label="設定"><span data-icon="dot:settings"></span></button>
       <button class="k-btn k-btn--sm" type="button">小さいボタン</button>
     </div>
   </section>
@@ -49,23 +49,23 @@
     <p>どの種類にも小さい版（高さ 28px・13px）があります。括弧のボタンの処理中は、括弧を残して [ の右にカーソルを点滅させます。状態で文言が変わるボタンは、すべての文言を同じマスに重ねて置き、幅を一番長い文言で決めます（押しても右の「止める」が動きません）。押すたびに文言とアイコンが入れ替わる切り替えは、押すとどうなるかを書き、目立たせない色にします。</p>
     <div class="sample-row">
       <button class="k-btn k-btn--primary k-btn--sm" type="button">保存する</button>
-      <button class="k-btn k-btn--sm" type="button"><span class="k-icon--16" data-icon="line:download-simple"></span>書き出す</button>
+      <button class="k-btn k-btn--sm" type="button"><span class="k-icon--15" data-icon="dot:download"></span>書き出す</button>
       <button class="k-btn k-btn--ghost k-btn--sm" type="button">取り消す</button>
-      <button class="k-btn k-btn--alert k-btn--sm" type="button"><span class="k-icon--16" data-icon="line:trash"></span>削除する</button>
+      <button class="k-btn k-btn--alert k-btn--sm" type="button"><span class="k-icon--15" data-icon="dot:trash"></span>削除する</button>
       <button class="k-btn k-btn--sm" type="button" disabled>押せない</button>
-      <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="設定"><span class="k-icon--16" data-icon="line:gear-six"></span></button>
+      <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="設定"><span class="k-icon--15" data-icon="dot:settings"></span></button>
       <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-ghost-busy">更新する</button>
     </div>
     <div class="sample-row">
-      <button class="k-btn k-btn--sm" type="button" id="js-steady-start"><span class="k-icon--16" data-icon="line:play" id="js-steady-icon"></span><span class="k-steady"><span class="is-current">開始</span><span aria-hidden="true">実行中</span></span></button>
+      <button class="k-btn k-btn--sm" type="button" id="js-steady-start"><span class="k-icon--15" data-icon="dot:play" id="js-steady-icon"></span><span class="k-steady"><span class="is-current">開始</span><span aria-hidden="true">実行中</span></span></button>
       <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-steady-stop" disabled>止める</button>
       <span class="k-muted" style="font-size: 12px;">「開始」を押すと「実行中」になり、押せなくなります。「止める」の位置は変わりません。</span>
     </div>
     <div class="sample-row">
-      <button class="k-btn k-btn--ghost k-btn--sm k-btn--quiet" type="button" id="js-toggle-meta" title="一覧の行の 2 段目（担当と日時）を隠す"><span class="k-icon--16" data-icon="line:eye-slash"></span><span>補足を隠す</span></button>
+      <button class="k-btn k-btn--ghost k-btn--sm k-btn--quiet" type="button" id="js-toggle-meta" title="一覧の行の 2 段目（担当と日時）を隠す"><span class="k-icon--15" data-icon="dot:eye-off"></span><span>補足を隠す</span></button>
       <span class="k-muted" style="font-size: 12px;" id="js-toggle-note">行の 2 段目を出しています。</span>
     </div>
-    <div style="max-width: 22rem;"><button class="k-btn k-btn--primary k-btn--block" type="button"><span data-icon="line:sign-in"></span>ログイン</button></div>
+    <div style="max-width: 22rem;"><button class="k-btn k-btn--primary k-btn--block" type="button"><span data-icon="dot:log-in"></span>ログイン</button></div>
   </section>
 
   <!-- 入力欄 -->
@@ -80,7 +80,7 @@
       <div class="k-field">
         <label for="js-mail">通知先のメール</label>
         <input class="k-input" id="js-mail" type="email" value="test@" aria-invalid="true" aria-describedby="js-mail-error">
-        <span class="k-field__error" id="js-mail-error"><span class="k-icon k-icon--16" data-icon="line:warning-octagon"></span>メールアドレスの形になっていません。例: test@example.com</span>
+        <span class="k-field__error" id="js-mail-error"><span class="k-icon k-icon--15" data-icon="dot:octagon-alert"></span>メールアドレスの形になっていません。例: test@example.com</span>
       </div>
       <div class="k-field">
         <label for="js-cycle">間隔</label>
@@ -155,7 +155,7 @@
       <span class="k-badge k-role-alert">Down</span>
       <span class="k-badge">Draft</span>
       <span class="k-catbadge" data-extra-color="ochre" title="倉庫"><span class="k-swatch-dot" aria-hidden="true"></span><span>倉庫</span></span>
-      <span class="k-catbadge" data-extra-color="blue" title="設備"><span data-icon="line:gear-six"></span><span>設備</span></span>
+      <span class="k-catbadge" data-extra-color="blue" title="設備"><span data-icon="dot:settings"></span><span>設備</span></span>
       <span class="k-catbadge" title="分類なし"><span>分類なし</span></span>
       <span class="k-chips" style="max-width: 18rem;" aria-label="タグ: 月末、棚卸し、とても長いタグの名前は省略する、ほか 2 個"><span class="k-chip" title="月末"><span>月末</span></span><span class="k-chip" title="棚卸し"><span>棚卸し</span></span><span class="k-chip" title="とても長いタグの名前は省略する"><span>とても長いタグの名前は省略する</span></span><span class="k-chip k-chip--rest" title="ほかに 2 個: 倉庫 B、確認待ち">+2</span></span>
     </div>
@@ -166,10 +166,10 @@
   <section class="sample-section" aria-labelledby="notice-title">
     <div class="k-heading"><h2 id="notice-title">知らせの欄</h2><span class="k-label">.k-notice</span></div>
     <div class="sample-stack">
-      <div class="k-notice k-role-success" role="status"><span data-icon="line:check-circle"></span><span class="k-notice__title">Success</span><span class="k-notice__body">3 件を保存しました。一覧に戻ると反映されています。</span></div>
-      <div class="k-notice k-role-info" role="status"><span data-icon="line:info"></span><span class="k-notice__title">Info</span><span class="k-notice__body">新しい版があります。開き直すと読み込みます。</span><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-notice__close" type="button" aria-label="閉じる"><span data-icon="line:x"></span></button></div>
-      <div class="k-notice k-role-warning" role="status"><span data-icon="line:warning"></span><span class="k-notice__title">Warning</span><span class="k-notice__body">残りの容量が 10% です。古い書き出しを消すと空きます。</span></div>
-      <div class="k-notice k-role-alert" role="alert"><span data-icon="line:warning-octagon"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">接続できませんでした。ネットワークを確かめてから「やり直す」を押してください。</span></div>
+      <div class="k-notice k-role-success" role="status"><span data-icon="dot:circle-check"></span><span class="k-notice__title">Success</span><span class="k-notice__body">3 件を保存しました。一覧に戻ると反映されています。</span></div>
+      <div class="k-notice k-role-info" role="status"><span data-icon="dot:info"></span><span class="k-notice__title">Info</span><span class="k-notice__body">新しい版があります。開き直すと読み込みます。</span><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-notice__close" type="button" aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
+      <div class="k-notice k-role-warning" role="status"><span data-icon="dot:triangle-alert"></span><span class="k-notice__title">Warning</span><span class="k-notice__body">残りの容量が 10% です。古い書き出しを消すと空きます。</span></div>
+      <div class="k-notice k-role-alert" role="alert"><span data-icon="dot:octagon-alert"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">接続できませんでした。ネットワークを確かめてから「やり直す」を押してください。</span></div>
     </div>
     <span class="sample-caption">トースト</span>
     <div class="toast-dock">
@@ -184,9 +184,9 @@
     <div class="two">
       <div>
         <ul class="k-list" id="js-list" role="listbox" aria-label="点検の一覧" tabindex="0">
-          <li><a class="k-row" href="#" role="option" aria-selected="true"><span data-icon="line:folder"></span><span class="k-row__main"><span class="k-row__title">週次の点検</span><span class="k-row__meta">毎週 月曜 09:00</span></span><span class="k-status k-role-success">Done</span></a></li>
-          <li><a class="k-row" href="#" role="option" aria-selected="false"><span data-icon="line:folder"></span><span class="k-row__main"><span class="k-row__title">倉庫 B の棚卸し</span><span class="k-row__meta">毎月 1 日</span></span><span class="k-status k-role-warning">Late</span></a></li>
-          <li><a class="k-row" href="#" role="option" aria-selected="false"><span data-icon="line:folder"></span><span class="k-row__main"><span class="k-row__title">設計の見直し</span><span class="k-row__meta">期限なし</span></span><span class="k-status">Idle</span></a></li>
+          <li><a class="k-row" href="#" role="option" aria-selected="true"><span data-icon="dot:folder"></span><span class="k-row__main"><span class="k-row__title">週次の点検</span><span class="k-row__meta">毎週 月曜 09:00</span></span><span class="k-status k-role-success">Done</span></a></li>
+          <li><a class="k-row" href="#" role="option" aria-selected="false"><span data-icon="dot:folder"></span><span class="k-row__main"><span class="k-row__title">倉庫 B の棚卸し</span><span class="k-row__meta">毎月 1 日</span></span><span class="k-status k-role-warning">Late</span></a></li>
+          <li><a class="k-row" href="#" role="option" aria-selected="false"><span data-icon="dot:folder"></span><span class="k-row__main"><span class="k-row__title">設計の見直し</span><span class="k-row__meta">期限なし</span></span><span class="k-status">Idle</span></a></li>
         </ul>
       </div>
       <div class="k-table-wrap">
@@ -235,10 +235,10 @@
     </div>
     <div class="two">
       <div class="k-empty">
-        <span class="k-icon k-icon--48" data-icon="solid:inbox"></span>
+        <span class="k-icon k-icon--45" data-icon="dot:inbox"></span>
         <h3>まだ何もありません</h3>
         <p style="font-size: 14px;">最初の点検を作ると、ここに並びます。</p>
-        <button class="k-btn k-btn--primary" type="button"><span data-icon="line:plus"></span>点検を作る</button>
+        <button class="k-btn k-btn--primary" type="button"><span data-icon="dot:plus"></span>点検を作る</button>
       </div>
       <div class="k-frame k-panel sample-stack">
         <span class="k-label k-bracket">Confirm</span>
@@ -248,7 +248,7 @@
       </div>
     </div>
     <dialog class="k-dialog" id="js-dialog" aria-labelledby="js-dialog-title">
-      <div class="k-dialog__head"><span class="k-role-alert" style="color: var(--k-role);" data-icon="line:warning-octagon"></span><h3 id="js-dialog-title">点検を削除しますか</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x"></span></button></div>
+      <div class="k-dialog__head"><span class="k-role-alert" style="color: var(--k-role);" data-icon="dot:octagon-alert"></span><h3 id="js-dialog-title">点検を削除しますか</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
       <div class="k-dialog__body"><p>「倉庫 B の棚卸し」と、その記録 24 件を削除します。元に戻せません。</p></div>
       <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>やめる</button><button class="k-btn k-btn--alert" type="button" data-close>削除する</button></div>
     </dialog>
@@ -317,7 +317,7 @@
     busy.setAttribute('aria-hidden', String(!running));
     steady.disabled = running;
     steady_stop.disabled = !running;
-    document.getElementById('js-steady-icon').innerHTML = window.keiso_sample.icon_svg(running ? 'line:hourglass' : 'line:play');
+    document.getElementById('js-steady-icon').innerHTML = window.keiso_sample.icon_svg(running ? 'dot:hourglass' : 'dot:play');
     (running ? steady_stop : steady).focus();
   };
   steady.addEventListener('click', () => set_running(true));
@@ -330,7 +330,7 @@
     meta_shown = !meta_shown;
     toggle.querySelector('span:last-child').textContent = meta_shown ? '補足を隠す' : '補足を出す';
     toggle.title = meta_shown ? '一覧の行の 2 段目（担当と日時）を隠す' : '一覧の行の 2 段目（担当と日時）を出す';
-    toggle.querySelector('[data-icon]').innerHTML = window.keiso_sample.icon_svg(meta_shown ? 'line:eye-slash' : 'line:eye');
+    toggle.querySelector('[data-icon]').innerHTML = window.keiso_sample.icon_svg(meta_shown ? 'dot:eye-off' : 'dot:eye');
     document.querySelectorAll('#js-list .k-row__meta').forEach((m) => { m.hidden = !meta_shown; });
     document.getElementById('js-toggle-note').textContent = meta_shown ? '行の 2 段目を出しています。' : '行の 2 段目を隠しています。';
   });

@@ -6,21 +6,31 @@
 |---|---|---|
 | 本文 | `--font-sans` | `"Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif` |
 | 等幅（ラベル・数字・コード・キー） | `--font-mono` | `ui-monospace, "SF Mono", "Cascadia Mono", "JetBrains Mono", Menlo, monospace` |
+| 見出し | `--font-heading` | `"DotGothic16", var(--font-sans)` |
 | ドットの数字 | `--font-dot` | `"Doto", var(--font-mono)` |
 
 ### 📖 本文と等幅
 
-- 本文は OS のゴシック体を名前で指すだけにする。Web フォントを読み込まない（外部の CDN に頼らない。表示が速く、通信のない環境でも同じに見える）
+- 本文は OS のゴシック体を名前で指すだけにする。外部の CDN から Web フォントを読み込まない（表示が速く、通信のない環境でも同じに見える）
 - 等幅も OS のものを使う。ラベル・表の見出し・数字・コード・キーの表示に使う
+
+### 🔲 見出し（DotGothic16）
+
+- DotGothic16 は点で描いたゴシック体（SIL Open Font License 1.1）。日本語の字形を持つ
+- **使うのはページの題名と、章・欄・ダイアログの見出しだけ**（`h1`・`h2`・`h3`）。本文・ボタン・ラベル・数字には使わない
+- 太さは 400 だけ（太字の字形を持たない）。見出しに `font-weight: 700` を付けない（ブラウザが字形を太らせて点が潰れる）
+- Markdown を描く本文の中の見出しは `--font-sans`・太さ 700 に戻す（長文の中では読みにくいため）
+- フォントは `fonts/dotgothic16/` に、文字の範囲ごとに分かれた woff2 を同梱して配る。画面に出た文字の分だけが読まれる。CDN から読まない
+- ライセンスと配布元は `docs/licenses.md`
 
 ### ⠿ ドットの数字（Doto）
 
 - Doto は点で描く等幅のフォント（SIL Open Font License 1.1）。太さ（`wght` 100〜900）と点の丸さ（`ROND` 0〜100）を変えられる
-- **使うのは英数字の主役の数字・時刻・件数だけ**（`.k-dot`）。見出しや本文、日本語には使わない（日本語の字形を持たず、長い文は読みにくい）
+- **使うのは英数字の主役の数字・時刻・件数だけ**（`.k-dot`）。見出し（DotGothic16 を使う）や本文、日本語には使わない（日本語の字形を持たず、長い文は読みにくい）
 - 指定は太さ 700、`font-variation-settings: "ROND" 100`（丸い点）、字間 `0.04em`、`font-variant-numeric: tabular-nums`、行間 1
 - 小さすぎると点が潰れる。**24px 以上**で使う。それより小さい数字は等幅（`.k-num`）にする
 - フォントは英数字と記号だけに絞った `fonts/doto-latin.woff2`（約 5.5KB）を同梱して配る。CDN から読まない
-- 見本の HTML はファイルを直接開いても表示できるよう、`samples/assets/fonts.css` に base64 で埋め込んである（`tools/build.py` が作る）
+- 見本の HTML はファイルを直接開いても表示できるよう、`samples/assets/fonts.css` に base64 で埋め込んである（`tools/build.py` が作る）。DotGothic16 は大きいので埋め込まず、同じ CSS から `fonts/dotgothic16/` を読む
 - 絞り直すとき・版を上げるときの手順は `docs/licenses.md` の「Doto を更新する」
 
 ## 📐 大きさと行間
@@ -28,8 +38,8 @@
 | 用途 | 大きさ | ほか |
 |---|---|---|
 | 本文 | 15px | 行間 1.7（`body` に指定） |
-| 章の見出し（`.k-heading h2`） | 18px | 太さ 700 |
-| 欄・ダイアログ・空の表示の見出し | 16px | |
+| 章の見出し（`.k-heading h2`） | 18px | DotGothic16、太さ 400 |
+| 欄・ダイアログ・空の表示の見出し | 16px | DotGothic16、太さ 400 |
 | ロゴ | 16px | 等幅、太さ 700、字間 `0.2em`、大文字 |
 | ボタン・トースト・一覧の行・表・値の一覧・知らせの本文 | 14px | 小さいボタンは 13px |
 | 入力欄のラベル | 13px | 太さ 500 |

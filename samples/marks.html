@@ -61,7 +61,7 @@
     <div class="k-heading"><h2 id="unread-title">未読・新着の印</h2><span class="k-label">.k-unread / .k-new</span></div>
     <p>差し色（朱）や ALERT（赤）にせず、文字の色の四角で出します。点滅させず、読んだら消します。点は読み上げないので、ボタンの名前と行に文で「新しい話があります」「未読」を入れます。</p>
     <div class="sample-row">
-      <button class="k-btn k-btn--icon k-unread" type="button" aria-label="メモを開く（新しい話があります）" id="js-unread-btn"><span data-icon="line:chat-text"></span></button>
+      <button class="k-btn k-btn--icon k-unread" type="button" aria-label="メモを開く（新しい話があります）" id="js-unread-btn"><span data-icon="dot:message-square-text"></span></button>
       <ul class="mx-list" style="flex: 1 1 18rem;" aria-label="知らせ">
         <li><span class="k-unread-dot" aria-hidden="true"></span><span class="k-visually-hidden">（未読）</span>倉庫 B の湿度が上限に近い<span class="k-new" style="margin-left: auto;">New</span></li>
         <li><span style="width: 7px;"></span>照明の交換の部品が届いた</li>
@@ -74,8 +74,8 @@
     <div class="k-heading"><h2 id="hover-title">なぞると出る小さな操作と、選んだ文字に添える操作</h2><span class="k-label">.k-hoverbtn / .k-selbtn</span></div>
     <p>段落や見出しをなぞる・中にフォーカスがあるときだけ、左上に小さなボタンを出します。なぞれない端末ではいつも出します。本文の文字を選ぶと、選んだ範囲の下に「メモに引く」を出します（浮かぶので影を付けます）。キーボードだけの人のために、同じ操作を書く欄からもできるようにします。</p>
     <div class="mx-doc" id="js-doc">
-      <div class="k-hoverable"><div class="k-hoverbtn-slot"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-hoverbtn" type="button" aria-label="この見出しへのリンクをコピー" title="この見出しへのリンクをコピー"><span data-icon="line:link" class="k-icon--16"></span></button></div><h3>棚卸しの手順</h3></div>
-      <div class="k-hoverable"><div class="k-hoverbtn-slot"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-hoverbtn" type="button" aria-label="この段落にメモを足す" title="この段落にメモを足す"><span data-icon="line:pencil-simple" class="k-icon--16"></span></button></div><p id="js-doc-text">上の段から順に箱を数え、数を記録に書きます。差が出たら、箱を開けずに写真を撮ってから、もう一度数え直します。</p></div>
+      <div class="k-hoverable"><div class="k-hoverbtn-slot"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-hoverbtn" type="button" aria-label="この見出しへのリンクをコピー" title="この見出しへのリンクをコピー"><span data-icon="dot:link" class="k-icon--15"></span></button></div><h3>棚卸しの手順</h3></div>
+      <div class="k-hoverable"><div class="k-hoverbtn-slot"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-hoverbtn" type="button" aria-label="この段落にメモを足す" title="この段落にメモを足す"><span data-icon="dot:pencil" class="k-icon--15"></span></button></div><p id="js-doc-text">上の段から順に箱を数え、数を記録に書きます。差が出たら、箱を開けずに写真を撮ってから、もう一度数え直します。</p></div>
       <span class="k-muted" id="js-sel-result" role="status" style="font-size: 13px;"></span>
     </div>
   </section>
@@ -87,7 +87,7 @@
     <div class="k-timer" id="js-timer">
       <div class="k-timer__main"><span class="k-label">Timer</span><span>倉庫 B の棚卸し</span><span class="k-status" id="js-timer-status">Idle</span></div>
       <span class="k-timer__time" id="js-timer-time"><span class="k-dot k-timer__digits" id="js-timer-digits">0:00:00</span></span>
-      <button class="k-btn k-bigbtn" type="button" id="js-timer-btn" aria-label="開始"><span data-icon="line:play"></span></button>
+      <button class="k-btn k-bigbtn" type="button" id="js-timer-btn" aria-label="開始"><span data-icon="dot:play"></span></button>
     </div>
   </section>
 
@@ -108,11 +108,11 @@
   <!-- スピードダイヤル -->
   <section class="sample-section" aria-labelledby="dial-title">
     <div class="k-heading"><h2 id="dial-title">スピードダイヤルのタイル</h2><span class="k-label">.k-dial</span></div>
-    <p>よく開くページを印と名前で並べます。印は、保存したページの画像 → 選んだ線のアイコン → 頭文字（反転の四角）の順に代えます。絵文字は使いません。右上の操作はなぞる・フォーカスのときだけ出し、メニューで前へ・後へ動かせます。</p>
+    <p>よく開くページを印と名前で並べます。印は、保存したページの画像 → 選んだアイコン → 頭文字（反転の四角）の順に代えます。絵文字は使いません。右上の操作はなぞる・フォーカスのときだけ出し、メニューで前へ・後へ動かせます。</p>
     <ul class="k-dial" id="js-dial" aria-label="よく開くページ"></ul>
     <div class="k-popover k-menu" id="js-dial-menu" role="menu" hidden>
-      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-dial="-1"><span data-icon="line:arrow-left"></span><span class="k-option__main">前へ</span></button>
-      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-dial="1"><span data-icon="line:arrow-right"></span><span class="k-option__main">後へ</span></button>
+      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-dial="-1"><span data-icon="dot:arrow-left"></span><span class="k-option__main">前へ</span></button>
+      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-dial="1"><span data-icon="dot:arrow-right"></span><span class="k-option__main">後へ</span></button>
     </div>
     <span class="k-visually-hidden" id="js-dial-live" aria-live="polite"></span>
   </section>
@@ -147,15 +147,15 @@
   <section class="sample-section" aria-labelledby="run-title">
     <div class="k-heading"><h2 id="run-title">ヘッダーの動いている処理の札・一覧の上の簡易な絞り込み</h2><span class="k-label">.k-runchip / .k-quickfilter</span></div>
     <p>動いている処理があるあいだだけ、ヘッダーに経過時間の札を出し、押すとそのページへ移ります。いつも出す状態の小ボタン（押すとその場で詳しく見せる）とは別のもので、並べるときは札を左に置きます。点は状態の印の「動いている最中」と同じく点滅させます。経過時間の書き換えは読み上げません。</p>
-    <div class="mx-head"><span class="k-logo"><span data-icon="solid:keiso"></span>keiso</span><a class="k-runchip" href="#timer-title" title="タイマーのページへ移る"><span class="k-visually-hidden">動いている処理 </span><span id="js-run">0:12:05</span></a><button class="k-statusbtn k-role-success" type="button"><span class="k-statusbtn__text">Sync 09:12</span></button></div>
+    <div class="mx-head"><span class="k-logo"><span data-icon="dot:cpu"></span>keiso</span><a class="k-runchip" href="#timer-title" title="タイマーのページへ移る"><span class="k-visually-hidden">動いている処理 </span><span id="js-run">0:12:05</span></a><button class="k-statusbtn k-role-success" type="button"><span class="k-statusbtn__text">Sync 09:12</span></button></div>
     <div class="k-quickfilter" role="search" aria-label="作業を絞り込む">
       <select class="k-select" id="js-qf-cat" aria-label="分類"></select>
-      <span class="k-quickfilter__search"><span data-icon="line:magnifying-glass"></span><input class="k-input" id="js-qf-q" type="search" placeholder="作業の名前" aria-label="作業の名前で絞り込む"></span>
+      <span class="k-quickfilter__search"><span data-icon="dot:search"></span><input class="k-input" id="js-qf-q" type="search" placeholder="作業の名前" aria-label="作業の名前で絞り込む"></span>
       <span class="k-quickfilter__count" id="js-qf-count" role="status"></span>
-      <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-qf-clear" hidden><span data-icon="line:x" class="k-icon--16"></span>条件を消す</button>
+      <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-qf-clear" hidden><span data-icon="dot:x" class="k-icon--15"></span>条件を消す</button>
     </div>
     <ul class="mx-list" id="js-qf-list" aria-label="作業"></ul>
-    <div class="k-empty k-empty--sm" id="js-qf-empty" hidden><span class="k-icon" data-icon="solid:search"></span><p id="js-qf-empty-text"></p></div>
+    <div class="k-empty k-empty--sm" id="js-qf-empty" hidden><span class="k-icon" data-icon="dot:search"></span><p id="js-qf-empty-text"></p></div>
   </section>
 
   <!-- すぐ出るツールチップ・見つからない -->
@@ -165,10 +165,10 @@
     <div class="mx-two">
       <div class="k-panel sample-row" style="justify-content: flex-end;">
         <span class="k-label" style="margin-right: auto;">Panel</span>
-        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="畳む" data-tip="畳む"><span data-icon="line:minus" class="k-icon--16"></span></button>
-        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="閉じる" data-tip="閉じる"><span data-icon="line:x" class="k-icon--16"></span></button>
+        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="畳む" data-tip="畳む"><span data-icon="dot:minus" class="k-icon--15"></span></button>
+        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="閉じる" data-tip="閉じる"><span data-icon="dot:x" class="k-icon--15"></span></button>
       </div>
-      <div class="k-empty"><span class="k-icon k-icon--48" data-icon="solid:question"></span><h1 style="font-size: 16px;">このページは見つかりません</h1><p>消されたか、アドレスが変わった可能性があります。</p><a class="k-btn" href="index.html"><span data-icon="line:house"></span>トップへ戻る</a></div>
+      <div class="k-empty"><span class="k-icon k-icon--45" data-icon="dot:circle-question-mark"></span><h1 style="font-size: 16px;">このページは見つかりません</h1><p>消されたか、アドレスが変わった可能性があります。</p><a class="k-btn" href="index.html"><span data-icon="dot:house"></span>トップへ戻る</a></div>
     </div>
   </section>
 </main>
@@ -192,7 +192,7 @@
     if (!sel_btn) {
       sel_btn = document.createElement('button');
       sel_btn.type = 'button'; sel_btn.className = 'k-selbtn';
-      sel_btn.innerHTML = '<span data-icon="line:pencil-simple"></span>メモに引く';
+      sel_btn.innerHTML = '<span data-icon="dot:pencil"></span>メモに引く';
       fill_icons(sel_btn);
       sel_btn.addEventListener('mousedown', (e) => e.preventDefault());
       sel_btn.addEventListener('click', () => { $('js-sel-result').textContent = `「${document.getSelection().toString().slice(0, 20)}」をメモに引きました`; document.getSelection().removeAllRanges(); hide_sel(); });
@@ -214,7 +214,7 @@
     timer.classList.toggle('is-running', run);
     btn.classList.toggle('k-btn--primary', run);
     btn.setAttribute('aria-label', run ? '停止' : '開始');
-    btn.innerHTML = `<span data-icon="line:${run ? 'stop' : 'play'}"></span>`;
+    btn.innerHTML = `<span data-icon="dot:${run ? 'square' : 'play'}"></span>`;
     fill_icons(btn);
     const status = $('js-timer-status');
     status.textContent = run ? 'Running' : 'Idle';
@@ -226,7 +226,7 @@
       const at = hhmm(new Date(started));
       fresh.type = 'button';
       fresh.setAttribute('aria-label', `経過時間。${at} 開始。押すと開始時刻を直せます`);
-      fresh.innerHTML = `<span class="k-dot k-timer__digits" id="js-timer-digits"></span><span class="k-timer__start" aria-hidden="true"><span data-icon="line:pencil-simple" style="width: 10px; height: 10px;"></span>${at} 開始</span>`;
+      fresh.innerHTML = `<span class="k-dot k-timer__digits" id="js-timer-digits"></span><span class="k-timer__start" aria-hidden="true"><span data-icon="dot:pencil"></span>${at} 開始</span>`;
     } else fresh.innerHTML = '<span class="k-dot k-timer__digits" id="js-timer-digits"></span>';
     time.replaceWith(fresh); fill_icons(fresh); draw_timer();
   });
@@ -246,8 +246,8 @@
   const dial_list = $('js-dial');
   let dial_index = -1;
   const draw_dial = (focus) => {
-    dial_list.innerHTML = dial.map((d, i) => `<li><a class="k-dial__link" href="#dial-title" title="${d.name}"><span class="k-dial__mark" aria-hidden="true">${d.icon ? `<span data-icon="line:${d.icon}"></span>` : `<span class="k-dial__initial">${escape_html(d.name[0])}</span>`}</span><span class="k-dial__name">${d.name}</span></a>
-      <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-dial__more" type="button" data-more="${i}" aria-label="${d.name}の操作"><span data-icon="line:dots-three" class="k-icon--16"></span></button></li>`).join('');
+    dial_list.innerHTML = dial.map((d, i) => `<li><a class="k-dial__link" href="#dial-title" title="${d.name}"><span class="k-dial__mark" aria-hidden="true">${d.icon ? `<span data-icon="dot:${d.icon}"></span>` : `<span class="k-dial__initial">${escape_html(d.name[0])}</span>`}</span><span class="k-dial__name">${d.name}</span></a>
+      <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-dial__more" type="button" data-more="${i}" aria-label="${d.name}の操作"><span data-icon="dot:ellipsis" class="k-icon--15"></span></button></li>`).join('');
     fill_icons(dial_list);
     if (focus !== undefined) dial_list.querySelector(`[data-more="${focus}"]`).focus();
   };
@@ -302,7 +302,7 @@
   // 縦のタブ
   const TABS = [['calendar', '日付の計算'], ['hash', '数の変換'], ['clock', '時刻の差'], ['key', '文字列を作る'], ['code', '形の変換'], ['terminal', 'コマンドの早見表']];
   const vlist = document.querySelector('#js-vtabs [role="tablist"]'), vpanel = $('js-vtab-panel');
-  vlist.innerHTML = TABS.map(([icon, name], i) => `<button type="button" role="tab" id="js-vtab-${i}" aria-controls="js-vtab-panel" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span data-icon="line:${icon}"></span>${name}</button>`).join('');
+  vlist.innerHTML = TABS.map(([icon, name], i) => `<button type="button" role="tab" id="js-vtab-${i}" aria-controls="js-vtab-panel" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span data-icon="dot:${icon}"></span>${name}</button>`).join('');
   fill_icons(vlist);
   const pick_tab = (i, focus) => {
     vlist.querySelectorAll('[role="tab"]').forEach((t, n) => { t.setAttribute('aria-selected', String(n === i)); t.tabIndex = n === i ? 0 : -1; });

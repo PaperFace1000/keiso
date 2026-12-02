@@ -3,7 +3,7 @@
 .sample-header .k-nav { flex: 1; }
 .sample-themes button { padding: 7px 10px; }
 .sample-intro { display: grid; gap: var(--space-3); }
-.sample-intro h1 { font-size: 28px; font-weight: 700; letter-spacing: 0.01em; }
+.sample-intro h1 { font-size: 28px; letter-spacing: 0.01em; }
 .sample-intro p { color: var(--color-muted); max-width: 44rem; }
 .sample-section { display: grid; gap: var(--space-4); }
 .sample-section > p { color: var(--color-muted); font-size: 14px; max-width: 48rem; }

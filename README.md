@@ -8,6 +8,20 @@
 
 **見本**: <https://paperface1000.github.io/keiso/> で開けます。手元で `samples/index.html` を開いても同じものが見られます（サーバーは要りません）。
 
+## ⠿ ドットのアイコンとフォント
+
+keiso は、点で描くアイコンとフォントと並べて見え方がそろうように作っています。見本もこれらで描いています。
+
+| 素材 | 使いどころ | 本家 |
+|---|---|---|
+| [dot-lucide](https://github.com/PaperFace1000/dot-lucide) | アイコン（[Lucide](https://lucide.dev) のアイコンを 15 × 15 の点に変換したもの） | <https://lucide.dev> |
+| [DotGothic16](https://github.com/fontworks-fonts/DotGothic16) | 見出し（ドットの日本語） | <https://fonts.google.com/specimen/DotGothic16> |
+| [Doto](https://github.com/oliverlalan/Doto) | 結論の数字・時刻・件数（ドットの英数字） | <https://fonts.google.com/specimen/Doto> |
+
+- **アイコンの形の著作権は、元の Lucide のアイコンの作者**（Lucide Icons and Contributors。Feather から引き継がれたアイコンは Cole Bemis）**にあります**。点に変換したもの・keiso で四角い点に描き直したものも、Lucide のライセンス（ISC License。Feather 由来の分は MIT License）に従います。dot-lucide も keiso も、Lucide が作成・公認したものではありません
+- DotGothic16 と Doto は SIL Open Font License 1.1 のフォントです。単体で売ることはできず、配るときは著作権表示とライセンスの全文を添えます
+- **ライセンスの条件は、必ずそれぞれの本家（配布元）の公式のページで確かめてください。** 本家がライセンスを変えることがあり、keiso にある写しや説明と食い違うときは、本家の記載が正です。写しと守ることは `THIRD_PARTY_LICENSES.md` と `docs/licenses.md` にあります
+
 ## 🗂️ 構成
 
 ```
@@ -17,8 +31,8 @@ THIRD_PARTY_LICENSES.md  第三者の素材（フォント・アイコン）と�
 docs/
   principles.md          デザインの原則
   color.md               配色（4 テーマ、役割の色、反転、点の格子、分類の色 12 色、コントラスト）
-  typography.md          フォント、文字の大きさ、ラベル、ドットの数字
-  icons.md               線のアイコンとソリッドのアイコンの使い分け・足し方
+  typography.md          フォント、文字の大きさ、ラベル、ドットの見出しと数字
+  icons.md               ドットのアイコンの大きさ・塗った形の使いどころ・足し方
   components.md          部品の決まり（ボタン、入力欄、選択、タグ、状態の印、知らせ、一覧、表、数字の欄、メニュー、欄、期日の印、スライダー、自動の印、一度だけ見せる値、未読の印、経過時間など）
   patterns.md            画面の組み立て（ヘッダー、パンくず、タブ、ダイアログ、空の表示、二重送信の防止、絞り込み、図、カレンダー、年表、時間軸の予定表、3 ペイン、会話、浮かぶパネル、録音など）
   layout.md              本文の幅、列の組み方、スマホ幅、余白の段階
@@ -31,16 +45,15 @@ tokens/
   themes.css             そのまま読み込める CSS 変数（palette.json から生成）
   extra-colors.json      分類の色 12 色 × 4 テーマ（正本）
   extra-colors.css       data-extra-color 属性で色を出す CSS（生成）
-  icons.json             ソリッドと線のアイコンの一覧（生成）
+  icons.json             ドットのアイコンの点の並びとライセンスの一覧（生成）
 icons/
-  solid/                 自作のソリッドのアイコン（24 格子、生成）
-  line/                  線のアイコン（Phosphor Icons の Light から選んだもの）
+  dot/                   ドットのアイコン（dot-lucide から写したもの）と Lucide のライセンス
 fonts/
   doto-latin.woff2       英数字だけに絞った Doto（ドットの数字用）
   Doto-OFL.txt           Doto のライセンス
+  dotgothic16/           DotGothic16（ドットの日本語、見出し用）とライセンス
 tools/
-  build.py               生成物を作り直し、色の決まりを確かめる
-  solid_icons.py         ソリッドのアイコンの図形の定義
+  build.py               生成物を作り直し、色とアイコンの決まりを確かめる
 samples/                 ブラウザで直接開ける見本（サーバー不要、外部の読み込みなし）
   index.html             目次
   palette.html           4 テーマの色とコントラスト比
@@ -80,7 +93,7 @@ samples/                 ブラウザで直接開ける見本（サーバー不�
 
 ### 🔧 値を変える
 
-色やアイコンを変えるときは、正本（`tokens/palette.json`・`tokens/extra-colors.json`・`tools/solid_icons.py`）を直してから、生成スクリプトを実行する。
+色やアイコンを変えるときは、正本（`tokens/palette.json`・`tokens/extra-colors.json`・`icons/dot/`）を直してから、生成スクリプトを実行する。
 
 ```sh
 python3 tools/build.py
@@ -88,7 +101,7 @@ python3 tools/build.py
 
 - Python 3.9 以上の標準ライブラリだけで動く（追加のパッケージは要らない）
 - 文字として使う色の組み合わせが 1 つでもコントラスト比 4.5 未満だと、何も書かずに止まる。値を直してからやり直すこと
-- `themes.css`・`extra-colors.css`・`icons.json`・`icons/solid/`・`samples/assets/fonts.css`・`samples/assets/icons.js` は生成物。手で直さない
+- `themes.css`・`extra-colors.css`・`icons.json`・`samples/assets/fonts.css`・`samples/assets/icons.js` は生成物。手で直さない
 
 ### 🧩 部品と決まりを取り込む
 
@@ -108,4 +121,4 @@ python3 tools/build.py
 
 - keiso 自身のライセンスは未定
 - フォント・アイコンなど第三者の素材は、それぞれのライセンスに従う。一覧と許諾文は `THIRD_PARTY_LICENSES.md`、守ることは `docs/licenses.md`
-- **ライセンスは配布元が変えることがある。最新の条件は、必ず配布元の公式のページで確かめること**（Phosphor Icons: npm の `@phosphor-icons/core` に入っている `LICENSE`、<https://github.com/phosphor-icons>。Doto: <https://github.com/google/fonts/blob/main/ofl/doto/OFL.txt>）
+- **ライセンスは配布元が変えることがある。最新の条件は、必ず配布元の公式のページで確かめること**（Lucide: <https://lucide.dev/license>。DotGothic16: <https://github.com/google/fonts/blob/main/ofl/dotgothic16/OFL.txt>。Doto: <https://github.com/google/fonts/blob/main/ofl/doto/OFL.txt>）

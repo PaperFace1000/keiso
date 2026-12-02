@@ -42,16 +42,16 @@
     <p>押すと下に開き、最初の項目（選んである値があればそれ）にフォーカスを移します。↑↓・Home・End で動き、Enter で選んで閉じ、Esc で閉じてボタンに戻ります。外側を押す・Tab でも閉じます。</p>
     <div class="sample-row">
       <div class="k-pop">
-        <button class="k-btn" type="button" id="js-menu-btn"><span data-icon="line:dots-three"></span>その他の操作</button>
+        <button class="k-btn" type="button" id="js-menu-btn"><span data-icon="dot:ellipsis"></span>その他の操作</button>
         <div class="k-popover k-menu" id="js-menu" role="menu" aria-label="倉庫 B の棚卸しの操作" hidden>
-          <button class="k-option" type="button" role="menuitem" tabindex="-1"><span data-icon="line:pencil-simple"></span><span class="k-option__main">編集する</span><span class="k-option__end">E</span></button>
-          <button class="k-option" type="button" role="menuitem" tabindex="-1"><span data-icon="line:copy"></span><span class="k-option__main">複製する</span></button>
+          <button class="k-option" type="button" role="menuitem" tabindex="-1"><span data-icon="dot:pencil"></span><span class="k-option__main">編集する</span><span class="k-option__end">E</span></button>
+          <button class="k-option" type="button" role="menuitem" tabindex="-1"><span data-icon="dot:copy"></span><span class="k-option__main">複製する</span></button>
           <hr class="k-menu__sep">
           <div class="k-menu__group k-label" role="presentation">Sort</div>
-          <button class="k-option" type="button" role="menuitemradio" aria-checked="true" tabindex="-1"><span data-icon="line:sort-ascending"></span><span class="k-option__main">新しい順</span></button>
-          <button class="k-option" type="button" role="menuitemradio" aria-checked="false" tabindex="-1"><span data-icon="line:sort-ascending"></span><span class="k-option__main">古い順</span></button>
+          <button class="k-option" type="button" role="menuitemradio" aria-checked="true" tabindex="-1"><span data-icon="dot:arrow-up-narrow-wide"></span><span class="k-option__main">新しい順</span></button>
+          <button class="k-option" type="button" role="menuitemradio" aria-checked="false" tabindex="-1"><span data-icon="dot:arrow-up-narrow-wide"></span><span class="k-option__main">古い順</span></button>
           <hr class="k-menu__sep">
-          <button class="k-option k-option--alert" type="button" role="menuitem" tabindex="-1"><span data-icon="line:trash"></span><span class="k-option__main">削除する</span></button>
+          <button class="k-option k-option--alert" type="button" role="menuitem" tabindex="-1"><span data-icon="dot:trash"></span><span class="k-option__main">削除する</span></button>
         </div>
       </div>
       <span class="k-muted" id="js-menu-result" role="status" style="font-size: 13px;"></span>
@@ -63,7 +63,7 @@
     <div class="k-heading"><h2 id="hs-title">ヘッダーの状態の小ボタン</h2><span class="k-label">.k-statusbtn</span></div>
     <p>同期などの状態を、四角い点と大文字の短い名前でヘッダーに出します。押すと、つなぎ先ごとの状態と「今すぐ更新」のポップオーバーを開きます。599px 以下では点だけにし、<code>aria-label</code> に状態の文を全部入れます。</p>
     <div class="mock-header">
-      <span class="k-logo"><span data-icon="solid:keiso"></span>keiso</span>
+      <span class="k-logo"><span data-icon="dot:cpu"></span>keiso</span>
       <div class="k-pop">
         <button class="k-statusbtn k-role-success" type="button" id="js-sync-btn" aria-label="同期の状態（同期 09:12）"><span class="k-statusbtn__text">Sync 09:12</span></button>
         <div class="k-popover k-popover--end k-statuspop" id="js-sync-pop" role="dialog" aria-label="同期の状態" hidden>
@@ -71,13 +71,13 @@
           <div class="k-statuspop__item">
             <strong>点検の記録</strong>
             <span class="k-statuspop__ok">最後に成功 11-26 09:12</span>
-            <button class="k-btn k-btn--sm" type="button" data-sync><span data-icon="line:arrow-clockwise"></span>今すぐ更新</button>
+            <button class="k-btn k-btn--sm" type="button" data-sync><span data-icon="dot:rotate-cw"></span>今すぐ更新</button>
           </div>
           <div class="k-statuspop__item">
             <strong>在庫の台帳</strong>
             <span class="k-statuspop__ok">最後に成功 11-25 17:40</span>
             <span class="k-statuspop__ng">接続できませんでした。ネットワークを確かめてください。</span>
-            <button class="k-btn k-btn--sm" type="button" data-sync><span data-icon="line:arrow-clockwise"></span>今すぐ更新</button>
+            <button class="k-btn k-btn--sm" type="button" data-sync><span data-icon="dot:rotate-cw"></span>今すぐ更新</button>
           </div>
           <span class="k-muted" id="js-sync-result" role="status" style="font-size: 12px;"></span>
         </div>
@@ -92,11 +92,11 @@
     <p>見出しの右の「フィルタ」に、効いている条件の数を件数の札で添えます。条件は変えたらすぐ一覧に反映します。「フィルタで n 件を除外」を押すと、外した行を今だけ点線の枠と薄い文字で戻します（覚えさせません）。</p>
     <div class="k-panel k-section">
       <div class="list-head">
-        <span data-icon="line:tray"></span><h3>今週の作業</h3><span class="k-count" id="js-filter-count">0</span>
+        <span data-icon="dot:inbox"></span><h3>今週の作業</h3><span class="k-count" id="js-filter-count">0</span>
         <div class="list-head__tools">
-          <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-exclude-btn" aria-pressed="false"><span data-icon="line:funnel"></span><span id="js-exclude-label"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-exclude-btn" aria-pressed="false"><span data-icon="dot:funnel"></span><span id="js-exclude-label"></span></button>
           <div class="k-pop">
-            <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-filter-btn"><span data-icon="line:sliders-horizontal"></span>フィルタ<span class="k-count" id="js-filter-active">2</span></button>
+            <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-filter-btn"><span data-icon="dot:sliders-horizontal"></span>フィルタ<span class="k-count" id="js-filter-active">2</span></button>
             <div class="k-popover k-popover--end" id="js-filter-pop" role="dialog" aria-label="フィルタ" hidden style="width: min(22rem, calc(100vw - 32px)); max-width: none;">
               <span class="k-label">Filters</span>
               <div class="sample-stack" id="js-filter-rows"></div>
@@ -119,10 +119,10 @@
     <p>候補が多く、検索や固定した候補があるときは、上に寄せた大きなダイアログで選びます。何の値を選ぶのかと今の値を中に出します。900px 以上では左に固定した候補、右に探す欄と残りの一覧の 2 段にし、それぞれの段の中でスクロールします。選ぶだけなので、外側を押しても Esc でも閉じます。</p>
     <div class="k-field" style="max-width: 24rem;">
       <span class="k-field__label" id="js-pick-label">記録を付ける棚</span>
-      <button class="k-picker-btn" type="button" id="js-pick-btn" aria-haspopup="dialog" aria-labelledby="js-pick-label js-pick-value"><span class="k-icon" data-icon="line:archive"></span><span class="k-picker-btn__value" id="js-pick-value">B-03 上段</span></button>
+      <button class="k-picker-btn" type="button" id="js-pick-btn" aria-haspopup="dialog" aria-labelledby="js-pick-label js-pick-value"><span class="k-icon" data-icon="dot:archive"></span><span class="k-picker-btn__value" id="js-pick-value">B-03 上段</span></button>
     </div>
     <dialog class="k-dialog k-dialog--picker" id="js-pick-dialog" aria-labelledby="js-pick-dialog-title">
-      <div class="k-dialog__head"><span data-icon="line:archive"></span><h3 id="js-pick-dialog-title">この記録を付ける棚</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:archive"></span><h3 id="js-pick-dialog-title">この記録を付ける棚</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
       <div class="k-dialog__body">
         <p class="k-picker__desc">倉庫 B の棚卸し（11-26 09:40）。帳簿との差が 2 件あった棚の記録です。</p>
         <div class="k-picker__current"><span class="k-label">Current</span><span id="js-pick-current">B-03 上段</span></div>
@@ -133,7 +133,7 @@
           </div>
           <div class="k-picker__col">
             <label class="k-prompt k-prompt--sm"><input type="text" id="js-pick-search" placeholder="棚を探す" aria-label="棚を探す"></label>
-            <div><button class="k-btn k-btn--sm" type="button" data-pick=""><span data-icon="line:x-circle"></span>なし</button></div>
+            <div><button class="k-btn k-btn--sm" type="button" data-pick=""><span data-icon="dot:circle-x"></span>なし</button></div>
             <div id="js-pick-groups" class="sample-stack"></div>
           </div>
         </div>
@@ -151,7 +151,7 @@
       <button class="k-btn" type="button" data-detail="error">失敗の例</button>
     </div>
     <dialog class="k-dialog k-dialog--wide" id="js-detail" aria-labelledby="js-detail-title">
-      <div class="k-dialog__head"><span data-icon="line:file-text"></span><h3 id="js-detail-title">#048 倉庫 B の棚卸しで、帳簿と数が合わなかった 2 件の確認</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:file-text"></span><h3 id="js-detail-title">#048 倉庫 B の棚卸しで、帳簿と数が合わなかった 2 件の確認</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
       <div class="k-dialog__body">
         <div class="sample-row"><span class="k-tag" data-extra-color="ochre">倉庫</span><span class="k-status k-role-warning">Review</span></div>
         <dl class="k-kv">
@@ -162,8 +162,8 @@
         <div id="js-detail-body"></div>
       </div>
       <div class="k-dialog__foot" style="flex-wrap: wrap;">
-        <button class="k-btn k-btn--ghost k-btn--sm" type="button" style="margin-right: auto;"><span data-icon="line:link"></span>棚の一覧</button>
-        <button class="k-btn" type="button"><span data-icon="line:arrow-square-out"></span>元のページで開く</button>
+        <button class="k-btn k-btn--ghost k-btn--sm" type="button" style="margin-right: auto;"><span data-icon="dot:link"></span>棚の一覧</button>
+        <button class="k-btn" type="button"><span data-icon="dot:external-link"></span>元のページで開く</button>
         <button class="k-btn k-btn--primary" type="button" data-close>閉じる</button>
       </div>
     </dialog>
@@ -174,28 +174,28 @@
     <div class="k-heading"><h2 id="form-dialog-title">入力フォームのダイアログ</h2><span class="k-label">.k-dialog</span></div>
     <p>入力が 1〜3 項目のものだけダイアログにし、それより長い入力はページにします。取り消しにくい操作（削除）は足の左に離して置き、押すと確認のダイアログを重ねます。幅は普通（32rem）と広い版（55rem）の 2 つ。中身が画面より高いときは本文だけをスクロールし、頭と足のボタンはいつも見えるようにします。外側を押しても閉じません。</p>
     <div class="sample-row">
-      <button class="k-btn" type="button" id="js-edit-open"><span data-icon="line:pencil-simple"></span>点検を編集する</button>
-      <button class="k-btn" type="button" id="js-tall-open"><span data-icon="line:clipboard-text"></span>中身の高いダイアログ</button>
+      <button class="k-btn" type="button" id="js-edit-open"><span data-icon="dot:pencil"></span>点検を編集する</button>
+      <button class="k-btn" type="button" id="js-tall-open"><span data-icon="dot:clipboard-list"></span>中身の高いダイアログ</button>
     </div>
     <dialog class="k-dialog" id="js-edit" aria-labelledby="js-edit-title">
-      <div class="k-dialog__head"><span data-icon="line:pencil-simple"></span><h3 id="js-edit-title">点検の編集</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:pencil"></span><h3 id="js-edit-title">点検の編集</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
       <form class="k-dialog__body" id="js-edit-form" novalidate>
-        <div class="k-field"><label for="js-edit-name">名前</label><input class="k-input" id="js-edit-name" value="倉庫 B の棚卸し" aria-describedby="js-edit-name-error"><span class="k-field__error" id="js-edit-name-error" hidden><span class="k-icon k-icon--16" data-icon="line:warning-octagon"></span>名前を入れてください。</span></div>
+        <div class="k-field"><label for="js-edit-name">名前</label><input class="k-input" id="js-edit-name" value="倉庫 B の棚卸し" aria-describedby="js-edit-name-error"><span class="k-field__error" id="js-edit-name-error" hidden><span class="k-icon k-icon--15" data-icon="dot:octagon-alert"></span>名前を入れてください。</span></div>
         <div class="k-field"><label for="js-edit-due">期日</label><input class="k-input" id="js-edit-due" type="date" value="2026-11-28"></div>
       </form>
       <div class="k-dialog__foot">
         <button class="k-btn k-btn--ghost k-btn--sm k-btn--ghost-alert k-dialog__aside" type="button" id="js-edit-delete">削除する</button>
         <button class="k-btn" type="button" data-close>やめる</button>
-        <button class="k-btn k-btn--primary" type="submit" form="js-edit-form" id="js-edit-save"><span data-icon="line:floppy-disk"></span>保存する</button>
+        <button class="k-btn k-btn--primary" type="submit" form="js-edit-form" id="js-edit-save"><span data-icon="dot:save"></span>保存する</button>
       </div>
     </dialog>
     <dialog class="k-dialog" id="js-edit-confirm" role="alertdialog" aria-labelledby="js-edit-confirm-title" aria-describedby="js-edit-confirm-body">
-      <div class="k-dialog__head"><span class="k-role-alert" style="color: var(--k-role);" data-icon="line:warning-octagon"></span><h3 id="js-edit-confirm-title">点検を削除しますか</h3></div>
+      <div class="k-dialog__head"><span class="k-role-alert" style="color: var(--k-role);" data-icon="dot:octagon-alert"></span><h3 id="js-edit-confirm-title">点検を削除しますか</h3></div>
       <div class="k-dialog__body"><p id="js-edit-confirm-body">「倉庫 B の棚卸し」と、その記録 24 件を削除します。元に戻せません。</p></div>
       <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>やめる</button><button class="k-btn k-btn--alert" type="button" id="js-edit-confirm-ok">削除する</button></div>
     </dialog>
     <dialog class="k-dialog" id="js-tall" aria-labelledby="js-tall-title">
-      <div class="k-dialog__head"><span data-icon="line:clipboard-text"></span><h3 id="js-tall-title">週次の点検の項目</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:clipboard-list"></span><h3 id="js-tall-title">週次の点検の項目</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
       <div class="k-dialog__body" tabindex="0" aria-label="点検の項目の一覧"><ol id="js-tall-list" style="margin: 0; padding-left: 1.6em; display: grid; gap: var(--space-2);"></ol></div>
       <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>閉じる</button><button class="k-btn k-btn--primary" type="button" data-close>この順で点検を始める</button></div>
     </dialog>
@@ -204,11 +204,11 @@
   <!-- トースト・画面の上の知らせ -->
   <section class="sample-section" aria-labelledby="toast-title">
     <div class="k-heading"><h2 id="toast-title">トーストと画面の上の知らせ</h2><span class="k-label">.k-toast / .k-topnotice</span></div>
-    <p>トーストは操作の結果を右下に重ねて知らせます。種類は成功・お知らせ・注意の 3 つで、ソリッドのアイコンの形（✓ の円・i の円・! のひし形）と、読み上げの頭の言葉で見分けます。4 秒で消し、操作の付いたものは 8 秒。なぞっている間と、中にフォーカスがある間は消しません。失敗はトーストにせず、その場所の知らせの欄に出します。画面の上の知らせは、利用者の操作なしに画面を書き直したことだけを伝える、押せない帯です。</p>
+    <p>トーストは操作の結果を右下に重ねて知らせます。種類は成功・お知らせ・注意の 3 つで、アイコンの形（✓ の円・i の円・! の三角）と、読み上げの頭の言葉で見分けます。4 秒で消し、操作の付いたものは 8 秒。なぞっている間と、中にフォーカスがある間は消しません。失敗はトーストにせず、その場所の知らせの欄に出します。画面の上の知らせは、利用者の操作なしに画面を書き直したことだけを伝える、押せない帯です。</p>
     <div class="toast-dock" aria-label="トーストの見た目（止めた見本）">
-      <div class="k-toast k-toast--card"><span class="k-icon" data-icon="solid:success"></span><span class="k-toast__title"><span class="k-visually-hidden">成功: </span>3 件を保存しました</span><span class="k-toast__tail"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span data-icon="line:x"></span></button></span></div>
-      <div class="k-toast k-toast--card"><span class="k-icon" data-icon="solid:info"></span><span class="k-toast__title"><span class="k-visually-hidden">お知らせ: </span>点検を複製しました</span><span class="k-toast__detail">元の点検はそのまま残っています。</span><span class="k-toast__tail"><button class="k-toast__action" type="button">Undo</button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span data-icon="line:x"></span></button></span></div>
-      <div class="k-toast k-toast--card"><span class="k-icon" data-icon="solid:warning"></span><span class="k-toast__title"><span class="k-visually-hidden">注意: </span>写真の 1 枚を読み込めませんでした</span><span class="k-toast__detail">本文は保存しています。写真は後から足せます。</span><span class="k-toast__tail"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span data-icon="line:x"></span></button></span></div>
+      <div class="k-toast k-toast--card"><span class="k-icon" data-icon="dot:circle-check"></span><span class="k-toast__title"><span class="k-visually-hidden">成功: </span>3 件を保存しました</span><span class="k-toast__tail"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span data-icon="dot:x"></span></button></span></div>
+      <div class="k-toast k-toast--card"><span class="k-icon" data-icon="dot:info"></span><span class="k-toast__title"><span class="k-visually-hidden">お知らせ: </span>点検を複製しました</span><span class="k-toast__detail">元の点検はそのまま残っています。</span><span class="k-toast__tail"><button class="k-toast__action" type="button">Undo</button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span data-icon="dot:x"></span></button></span></div>
+      <div class="k-toast k-toast--card"><span class="k-icon" data-icon="dot:triangle-alert"></span><span class="k-toast__title"><span class="k-visually-hidden">注意: </span>写真の 1 枚を読み込めませんでした</span><span class="k-toast__detail">本文は保存しています。写真は後から足せます。</span><span class="k-toast__tail"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span data-icon="dot:x"></span></button></span></div>
     </div>
     <div class="sample-row">
       <button class="k-btn k-btn--sm" type="button" data-toast="success">成功のトーストを出す</button>
@@ -222,16 +222,16 @@
   <section class="sample-section" aria-labelledby="history-title">
     <div class="k-heading"><h2 id="history-title">選択肢の一覧と中身を左右に並べる</h2><span class="k-label">Versions</span></div>
     <p>版の履歴のように、いくつかの中から 1 つを選んで中身を見比べます。左に一覧、右に選んだものの中身。選ぶまでは右に何が出るかを書き、読み込み中は順に灯る点。選んで中身を読み込むまで「この版に戻す」は押せません。640px 以下では一覧を上に重ねます。一覧は ↑↓ で選び直せます。</p>
-    <div><button class="k-btn" type="button" id="js-history-open"><span data-icon="line:clock-counter-clockwise"></span>書き直しの履歴を開く</button></div>
+    <div><button class="k-btn" type="button" id="js-history-open"><span data-icon="dot:rotate-ccw"></span>書き直しの履歴を開く</button></div>
     <dialog class="k-dialog k-dialog--wide" id="js-history" aria-labelledby="js-history-title">
-      <div class="k-dialog__head"><span data-icon="line:clock-counter-clockwise"></span><h3 id="js-history-title">点検の手順の書き直しの履歴</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:rotate-ccw"></span><h3 id="js-history-title">点検の手順の書き直しの履歴</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
       <div class="k-dialog__body">
         <div class="k-versions">
           <div class="k-versions__list" id="js-history-list" role="listbox" tabindex="0" aria-label="版の一覧"></div>
           <div class="k-versions__detail" id="js-history-detail" aria-live="polite"></div>
         </div>
       </div>
-      <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>閉じる</button><button class="k-btn k-btn--primary" type="button" id="js-history-restore" disabled><span data-icon="line:clock-counter-clockwise"></span>この版に戻す</button></div>
+      <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>閉じる</button><button class="k-btn k-btn--primary" type="button" id="js-history-restore" disabled><span data-icon="dot:rotate-ccw"></span>この版に戻す</button></div>
     </dialog>
   </section>
 </main>
@@ -282,19 +282,19 @@ document.addEventListener('DOMContentLoaded', () => {
     exclude_btn.hidden = excluded.length === 0;
     if (excluded.length === 0) show_excluded = false;
     exclude_btn.setAttribute('aria-pressed', String(show_excluded));
-    exclude_btn.querySelector('[data-icon]').innerHTML = icon_svg(show_excluded ? 'line:eye-slash' : 'line:funnel');
+    exclude_btn.querySelector('[data-icon]').innerHTML = icon_svg(show_excluded ? 'dot:eye-off' : 'dot:funnel');
     document.getElementById('js-exclude-label').textContent = show_excluded ? `除外した ${excluded.length} 件を隠す` : `フィルタで ${excluded.length} 件を除外`;
     document.getElementById('js-filter-list').innerHTML = visible.map((item) => {
       const reason = reason_of(item);
       const color = item.color ? ` data-extra-color="${item.color}"` : '';
-      const meta = reason ? `<span class="k-icon k-icon--16" aria-hidden="true">${icon_svg('line:funnel')}</span>除外: 「${escape_html(reason.word)}」を含む` : '今週';
+      const meta = reason ? `<span class="k-icon k-icon--15" aria-hidden="true">${icon_svg('dot:funnel')}</span>除外: 「${escape_html(reason.word)}」を含む` : '今週';
       return `<li class="k-cellrow${reason ? ' is-excluded' : ''}"${color}><span class="k-cellrow__key">${item.no}</span><span class="k-cellrow__main"><span class="k-cellrow__title">${escape_html(item.title)}</span><span class="k-cellrow__meta">${meta}</span></span></li>`;
     }).join('');
     document.getElementById('js-filter-rows').innerHTML = filters.map((f, i) => `
       <div class="filter-row">
         <label class="k-check"><input type="checkbox" data-filter-on="${i}" ${f.on ? 'checked' : ''}><span class="k-visually-hidden">「${escape_html(f.word)}」のフィルタを有効にする</span></label>
         <span>題名に「${escape_html(f.word)}」を含む</span>
-        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-filter-del="${i}" aria-label="「${escape_html(f.word)}」のフィルタを削除"><span class="k-icon k-icon--16" aria-hidden="true">${icon_svg('line:trash')}</span></button>
+        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-filter-del="${i}" aria-label="「${escape_html(f.word)}」のフィルタを削除"><span class="k-icon k-icon--15" aria-hidden="true">${icon_svg('dot:trash')}</span></button>
       </div>`).join('') || '<span class="k-muted" style="font-size: 13px;">フィルタはありません</span>';
     document.getElementById('js-filter-live').textContent = show_excluded ? `除外した ${excluded.length} 件を表示しています` : `${ITEMS.length - excluded.length} 件を表示しています`;
   };
@@ -360,7 +360,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const mode = btn.dataset.detail;
       if (mode === 'ok') detail_body.innerHTML = `<p style="white-space: pre-wrap;">${escape_html(BODY)}</p>`;
       if (mode === 'loading') detail_body.innerHTML = '<div class="k-section__state" role="status"><span class="k-loader" aria-hidden="true"><i></i><i></i><i></i><i></i></span>読み込み中</div>';
-      if (mode === 'error') detail_body.innerHTML = `<div class="k-notice k-role-alert" role="alert"><span data-icon="line:warning-octagon"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">本文を読み込めませんでした。接続を確かめてから、開き直してください。</span></div>`;
+      if (mode === 'error') detail_body.innerHTML = `<div class="k-notice k-role-alert" role="alert"><span data-icon="dot:octagon-alert"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">本文を読み込めませんでした。接続を確かめてから、開き直してください。</span></div>`;
       fill_icons(detail_body);
       detail.showModal();
     });
@@ -406,12 +406,12 @@ document.addEventListener('DOMContentLoaded', () => {
   toasts.className = 'k-toasts';
   toasts.setAttribute('aria-live', 'polite');
   document.body.append(toasts);
-  const KINDS = { success: ['solid:success', '成功'], info: ['solid:info', 'お知らせ'], warning: ['solid:warning', '注意'] };
+  const KINDS = { success: ['dot:circle-check', '成功'], info: ['dot:info', 'お知らせ'], warning: ['dot:triangle-alert', '注意'] };
   const show_toast = (kind, title, detail = '', action = null) => {
     const [icon, word] = KINDS[kind];
     const toast = document.createElement('div');
     toast.className = 'k-toast k-toast--card is-in';
-    toast.innerHTML = `<span class="k-icon" aria-hidden="true">${icon_svg(icon)}</span><span class="k-toast__title"><span class="k-visually-hidden">${word}: </span>${escape_html(title)}</span>${detail ? `<span class="k-toast__detail">${escape_html(detail)}</span>` : ''}<span class="k-toast__tail">${action ? '<button class="k-toast__action" type="button">Undo</button>' : ''}<button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span class="k-icon" aria-hidden="true">${icon_svg('line:x')}</span></button></span>`;
+    toast.innerHTML = `<span class="k-icon" aria-hidden="true">${icon_svg(icon)}</span><span class="k-toast__title"><span class="k-visually-hidden">${word}: </span>${escape_html(title)}</span>${detail ? `<span class="k-toast__detail">${escape_html(detail)}</span>` : ''}<span class="k-toast__tail">${action ? '<button class="k-toast__action" type="button">Undo</button>' : ''}<button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-toast__close" type="button" aria-label="このトーストを閉じる"><span class="k-icon" aria-hidden="true">${icon_svg('dot:x')}</span></button></span>`;
     let timer = 0;
     let left = action ? 8000 : 4000;
     let started = 0;
@@ -445,7 +445,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let top_timer = 0;
   document.getElementById('js-topnotice-btn').addEventListener('click', () => {
     clearTimeout(top_timer);
-    top_region.innerHTML = `<p class="k-topnotice"><span class="k-icon" aria-hidden="true">${icon_svg('line:arrow-clockwise')}</span>ほかの画面で変わったので、一覧を読み直しました</p>`;
+    top_region.innerHTML = `<p class="k-topnotice"><span class="k-icon" aria-hidden="true">${icon_svg('dot:rotate-cw')}</span>ほかの画面で変わったので、一覧を読み直しました</p>`;
     top_timer = setTimeout(() => { top_region.innerHTML = ''; }, 4000);
   });
 

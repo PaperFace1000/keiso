@@ -32,9 +32,9 @@
     <div class="k-heading"><h2 id="due-title">期日の印</h2><span class="k-label">.k-due</span></div>
     <p>1 段目にアイコンと日付、2 段目に残りの日数。どの状態も 2 段にして、列の幅と行の高さをそろえます。色だけに頼らず、2 段目の文字で状態を伝えます。年が今年でないときだけ年を付けます。</p>
     <div class="due-demo">
-      <div><span class="k-label">Overdue</span><span class="k-due k-role-alert"><span class="k-due__date"><span data-icon="line:warning-octagon"></span>11-24</span><span class="k-due__rest">2 日超過</span></span></div>
-      <div><span class="k-label">Today</span><span class="k-due k-role-warning"><span class="k-due__date"><span data-icon="line:warning"></span>11-26</span><span class="k-due__rest">今日</span></span></div>
-      <div><span class="k-label">Upcoming</span><span class="k-due"><span class="k-due__date"><span data-icon="line:calendar"></span>2027-01-08</span><span class="k-due__rest">あと 43 日</span></span></div>
+      <div><span class="k-label">Overdue</span><span class="k-due k-role-alert"><span class="k-due__date"><span data-icon="dot:octagon-alert"></span>11-24</span><span class="k-due__rest">2 日超過</span></span></div>
+      <div><span class="k-label">Today</span><span class="k-due k-role-warning"><span class="k-due__date"><span data-icon="dot:triangle-alert"></span>11-26</span><span class="k-due__rest">今日</span></span></div>
+      <div><span class="k-label">Upcoming</span><span class="k-due"><span class="k-due__date"><span data-icon="dot:calendar"></span>2027-01-08</span><span class="k-due__rest">あと 43 日</span></span></div>
       <div><span class="k-label">None</span><span class="k-due"><span class="k-due__date" aria-hidden="true">—</span><span class="k-due__rest k-visually-hidden">期日なし</span></span></div>
     </div>
   </section>
@@ -47,9 +47,9 @@
       <div class="k-periodbar">
         <div class="k-periodbar__title"><strong id="js-day-title" aria-live="polite"></strong><span class="k-periodbar__sub" id="js-day-sub"></span></div>
         <div class="k-periodbar__nav">
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-day-prev" aria-label="前の日"><span data-icon="line:caret-left"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-day-prev" aria-label="前の日"><span data-icon="dot:chevron-left"></span></button>
           <button class="k-btn k-btn--sm" type="button" id="js-day-today">今日</button>
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-day-next" aria-label="次の日"><span data-icon="line:caret-right"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-day-next" aria-label="次の日"><span data-icon="dot:chevron-right"></span></button>
         </div>
       </div>
     </div>
@@ -63,9 +63,9 @@
       <div class="k-periodbar">
         <div class="k-periodbar__title"><h3 id="js-cal-title" aria-live="polite"></h3><span class="k-periodbar__sub" id="js-cal-era"></span></div>
         <div class="k-periodbar__nav">
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-cal-prev" aria-label="前の月"><span data-icon="line:caret-left"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-cal-prev" aria-label="前の月"><span data-icon="dot:chevron-left"></span></button>
           <button class="k-btn k-btn--sm" type="button" id="js-cal-today">今月</button>
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-cal-next" aria-label="次の月"><span data-icon="line:caret-right"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-cal-next" aria-label="次の月"><span data-icon="dot:chevron-right"></span></button>
         </div>
       </div>
       <table class="k-cal" id="js-cal" aria-labelledby="js-cal-title">
@@ -103,7 +103,7 @@
         <textarea class="k-textarea" id="js-tl-text" rows="3" placeholder="いまの様子を書く"></textarea>
         <div class="k-composer__foot">
           <span class="k-field__hint">今の時刻で記録します。</span>
-          <button class="k-btn k-btn--primary k-btn--sm" type="submit" id="js-tl-send" disabled><span data-icon="line:plus"></span>記録</button>
+          <button class="k-btn k-btn--primary k-btn--sm" type="submit" id="js-tl-send" disabled><span data-icon="dot:plus"></span>記録</button>
         </div>
       </form>
       <ol class="k-timeline" id="js-tl-list" aria-label="今日の記録"></ol>
@@ -112,7 +112,7 @@
       <div class="sample-row"><button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-tl-clear">空の状態を見る</button></div>
     </div>
     <dialog class="k-dialog" id="js-tl-dialog" role="alertdialog" aria-labelledby="js-tl-dialog-title" aria-describedby="js-tl-dialog-body">
-      <div class="k-dialog__head"><span class="k-role-alert" style="color: var(--k-role);" data-icon="line:warning-octagon"></span><h3 id="js-tl-dialog-title"></h3></div>
+      <div class="k-dialog__head"><span class="k-role-alert" style="color: var(--k-role);" data-icon="dot:octagon-alert"></span><h3 id="js-tl-dialog-title"></h3></div>
       <div class="k-dialog__body"><p id="js-tl-dialog-body">消した記録は元に戻せません。</p></div>
       <div class="k-dialog__foot"><button class="k-btn" type="button" value="cancel" id="js-tl-cancel">やめる</button><button class="k-btn k-btn--alert" type="button" id="js-tl-delete">削除する</button></div>
     </dialog>
@@ -121,7 +121,7 @@
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const { icon_svg } = window.keiso_sample;
-  const svg = (name) => `<span class="k-icon k-icon--16" aria-hidden="true">${icon_svg(`line:${name}`)}</span>`;
+  const svg = (name) => `<span class="k-icon k-icon--15" aria-hidden="true">${icon_svg(`dot:${name}`)}</span>`;
   const pad = (n) => String(n).padStart(2, '0');
   const ymd = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
   const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -215,13 +215,13 @@ document.addEventListener('DOMContentLoaded', () => {
         return `<li><time datetime="${e.at}">${hm(e.at)}</time><div class="k-timeline__body">
           <label class="k-visually-hidden" for="js-tl-edit">${hm(e.at)} の記録の本文</label>
           <textarea class="k-textarea" id="js-tl-edit" rows="3">${escape_html(e.text)}</textarea>
-          <span class="k-field__error" id="js-tl-edit-error" role="alert" hidden>${svg('warning-octagon')}本文を入れてください（消すときは削除のボタンを使ってください）</span>
+          <span class="k-field__error" id="js-tl-edit-error" role="alert" hidden>${svg('octagon-alert')}本文を入れてください（消すときは削除のボタンを使ってください）</span>
           <div class="k-timeline__edit-foot"><label class="k-label" for="js-tl-edit-at">Time</label><input class="k-input" type="datetime-local" id="js-tl-edit-at" value="${e.at}">
-          <button class="k-btn k-btn--sm" type="button" data-cancel="${e.id}">やめる</button><button class="k-btn k-btn--primary k-btn--sm" type="button" data-save="${e.id}">${svg('floppy-disk')}保存</button></div>
+          <button class="k-btn k-btn--sm" type="button" data-cancel="${e.id}">やめる</button><button class="k-btn k-btn--primary k-btn--sm" type="button" data-save="${e.id}">${svg('save')}保存</button></div>
         </div><span></span></li>`;
       }
       return `<li><time datetime="${e.at}">${hm(e.at)}</time><div class="k-timeline__body"><p>${escape_html(e.text)}</p></div>
-        <span class="k-timeline__actions"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-edit="${e.id}" aria-label="${hm(e.at)} の記録を編集">${svg('pencil-simple')}</button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-del="${e.id}" aria-label="${hm(e.at)} の記録を削除">${svg('trash')}</button></span></li>`;
+        <span class="k-timeline__actions"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-edit="${e.id}" aria-label="${hm(e.at)} の記録を編集">${svg('pencil')}</button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-del="${e.id}" aria-label="${hm(e.at)} の記録を削除">${svg('trash')}</button></span></li>`;
     }).join('');
     document.getElementById('js-tl-empty').hidden = entries.length > 0;
     list.hidden = entries.length === 0;

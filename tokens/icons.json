@@ -1,165 +1,432 @@
 {
-  "solid": {
-    "grid": 24,
-    "baseSize": 24,
+  "dot": {
+    "source": "dot-lucide（Lucide のアイコンを 15 × 15 の点に変換したもの）",
+    "grid": 15,
     "sizes": [
-      16,
-      20,
-      24,
-      32,
-      48,
-      64
+      15,
+      30,
+      45,
+      60,
+      90
     ],
-    "groups": {
-      "状態": [
-        "alert",
-        "warning",
-        "info",
-        "success",
-        "error",
-        "question"
-      ],
-      "操作": [
-        "check",
-        "close",
-        "plus",
-        "search",
-        "refresh",
-        "download",
-        "upload",
-        "power"
-      ],
-      "もの": [
-        "home",
-        "file",
-        "folder",
-        "inbox",
-        "image",
-        "mail",
-        "user",
-        "lock",
-        "bell",
-        "clock",
-        "calendar",
-        "gear",
-        "star",
-        "heart",
-        "wifi",
-        "wifi-off",
-        "battery",
-        "signal",
-        "terminal",
-        "empty"
-      ],
-      "印": [
-        "keiso"
-      ]
+    "bitmap": "1 行 15 ビット × 15 行を、上の行から 16 進 4 桁ずつ並べたもの。左の列が上位のビット",
+    "licenses": {
+      "ISC": {
+        "name": "ISC License",
+        "copyright": "Copyright (c) 2026 Lucide Icons and Contributors",
+        "icons": 60
+      },
+      "MIT": {
+        "name": "MIT License",
+        "copyright": "Copyright (c) 2013-present Cole Bemis",
+        "icons": 41
+      }
+    },
+    "icons": {
+      "archive": {
+        "bitmap": "00007fff400140017fff2002200221c2200220022002200220023ffe0000",
+        "license": "ISC"
+      },
+      "arrow-down-up": {
+        "bitmap": "000000000410043804540492041004100410249015100e10041000000000",
+        "license": "ISC"
+      },
+      "arrow-down": {
+        "bitmap": "000000000080008000800080008010840888049002a001c0008000000000",
+        "license": "MIT"
+      },
+      "arrow-left": {
+        "bitmap": "00000000008001000200040008001ffc0800040002000100008000000000",
+        "license": "MIT"
+      },
+      "arrow-right": {
+        "bitmap": "00000000008000400020001000081ffc0008001000200040008000000000",
+        "license": "MIT"
+      },
+      "arrow-up-narrow-wide": {
+        "bitmap": "0000000004000e0015002480040005e00400040005f80400040001fe0000",
+        "license": "ISC"
+      },
+      "arrow-up": {
+        "bitmap": "00000000008001c002a00490088810840080008000800080008000000000",
+        "license": "MIT"
+      },
+      "badge-check": {
+        "bitmap": "01c00e38180c300620022012402144414281210220023006180c0e3801c0",
+        "license": "ISC"
+      },
+      "battery-medium": {
+        "bitmap": "0000000000003ff820082008290929092909200820083ff8000000000000",
+        "license": "ISC"
+      },
+      "bell-off": {
+        "bitmap": "43e02230101808080c080a080908188c104420207ff800080004014201c1",
+        "license": "ISC"
+      },
+      "bell": {
+        "bitmap": "03e006300c180808080808080808180c100420023ffe00000000014001c0",
+        "license": "ISC"
+      },
+      "bookmark": {
+        "bitmap": "00001ffc10041004100410041004100410041004108413641c1c10040000",
+        "license": "ISC"
+      },
+      "box": {
+        "bitmap": "008003600c1830062002380e263221c220822082208230860c9803e00080",
+        "license": "ISC"
+      },
+      "calendar": {
+        "bitmap": "04103ffe2412200220023ffe20022002200220022002200220023ffe0000",
+        "license": "MIT"
+      },
+      "camera": {
+        "bitmap": "0000000003e002207c1f400141c142214221422141c140017fff00000000",
+        "license": "ISC"
+      },
+      "check": {
+        "bitmap": "000000000000000400080010002010400880050002000000000000000000",
+        "license": "MIT"
+      },
+      "chevron-down": {
+        "bitmap": "000000000000000000000808041002200140008000000000000000000000",
+        "license": "MIT"
+      },
+      "chevron-left": {
+        "bitmap": "000000000000002000400080010002000100008000400020000000000000",
+        "license": "MIT"
+      },
+      "chevron-right": {
+        "bitmap": "000000000000020001000080004000200040008001000200000000000000",
+        "license": "MIT"
+      },
+      "chevron-up": {
+        "bitmap": "000000000000000000000080014002200410080800000000000000000000",
+        "license": "MIT"
+      },
+      "circle-check": {
+        "bitmap": "03e00c18100420022002401140214441428141012002200210040c1803e0",
+        "license": "ISC"
+      },
+      "circle-dashed": {
+        "bitmap": "01c0180c10042002000000004001400140010000000020021004180c01c0",
+        "license": "ISC"
+      },
+      "circle-question-mark": {
+        "bitmap": "03e00c181004200221c243614021406140c140012002208210040c1803e0",
+        "license": "MIT"
+      },
+      "circle-user": {
+        "bitmap": "03e00c181004200221c242214221422141c1400127f2241214140c1803e0",
+        "license": "ISC"
+      },
+      "circle-x": {
+        "bitmap": "03e00c18100420022002422141414081414142212002200210040c1803e0",
+        "license": "MIT"
+      },
+      "clipboard-list": {
+        "bitmap": "07e01c3c17e410041004100414f410041004100414f41004100410041ffc",
+        "license": "ISC"
+      },
+      "clock": {
+        "bitmap": "03e00c181004208220824081408140c1403140012002200210040c1803e0",
+        "license": "MIT"
+      },
+      "cloud": {
+        "bitmap": "000000000f8018c020206030401e400340016001200138030ffe00000000",
+        "license": "ISC"
+      },
+      "code": {
+        "bitmap": "000000000000041008081004200240012002100408080410000000000000",
+        "license": "MIT"
+      },
+      "command": {
+        "bitmap": "00001c1c3636222232261ffc0220022002201ffc3226222236361c1c0000",
+        "license": "MIT"
+      },
+      "contrast": {
+        "bitmap": "03e00c18100420e220b24099408940894089409920b220e210040c1803e0",
+        "license": "ISC"
+      },
+      "copy": {
+        "bitmap": "7fe040104000400047ff44014401440144014401240104010401040107ff",
+        "license": "ISC"
+      },
+      "cpu": {
+        "bitmap": "08883ffe2002600327f22412241264132412241227f2600320023ffe0888",
+        "license": "ISC"
+      },
+      "database": {
+        "bitmap": "0ff8380e2002380e2ffa200220022002380e2ffa200220022002380e0ff8",
+        "license": "MIT"
+      },
+      "download": {
+        "bitmap": "000000800080008000800080049002a001c020822002200220023ffe0000",
+        "license": "MIT"
+      },
+      "ellipsis-vertical": {
+        "bitmap": "000001c001c001c00000000001c001c001c00000000001c001c001c00000",
+        "license": "MIT"
+      },
+      "ellipsis": {
+        "bitmap": "00000000000000000000000039ce39ce39ce000000000000000000000000",
+        "license": "MIT"
+      },
+      "external-link": {
+        "bitmap": "0000003e00063f0a2012202220402080210820082008200820083ff80000",
+        "license": "MIT"
+      },
+      "eye-off": {
+        "bitmap": "4000200011f008181404220263034281624321e210100c1807f400020001",
+        "license": "ISC"
+      },
+      "eye": {
+        "bitmap": "0000000007f00c18100421c262234221622321c210040c1807f000000000",
+        "license": "ISC"
+      },
+      "file-text": {
+        "bitmap": "1fe0105010481044107c17041004100417f41004100417f4100410041ffc",
+        "license": "ISC"
+      },
+      "file": {
+        "bitmap": "1fe0105010481044107c1004100410041004100410041004100410041ffc",
+        "license": "ISC"
+      },
+      "files": {
+        "bitmap": "002003f0022c0222323f2202220222022202220223fe2000200020203fe0",
+        "license": "ISC"
+      },
+      "folder-open": {
+        "bitmap": "00007e00410041fc4004400447ff440148024002400240047ffc00000000",
+        "license": "ISC"
+      },
+      "folder": {
+        "bitmap": "00007e00410041ff400140014001400140014001400140017fff00000000",
+        "license": "ISC"
+      },
+      "funnel": {
+        "bitmap": "00007ffe2003100208040408021001200140014001400140014001c00040",
+        "license": "ISC"
+      },
+      "globe": {
+        "bitmap": "03e00dd8136422222632441144117fff441144112632222213640dd803e0",
+        "license": "ISC"
+      },
+      "grip-vertical": {
+        "bitmap": "000007700770077000000000077007700770000000000770077007700000",
+        "license": "ISC"
+      },
+      "hash": {
+        "bitmap": "000001200120012001201ffc0120014002401ffc02400240024002400000",
+        "license": "MIT"
+      },
+      "heart": {
+        "bitmap": "000000001f7c31c660034001400140012002100408080410022001400080",
+        "license": "ISC"
+      },
+      "hourglass": {
+        "bitmap": "1ffc08080808080804100220014000800140022004100808080808081ffc",
+        "license": "ISC"
+      },
+      "house": {
+        "bitmap": "008001400220041008081004200223e2222222222222222222223ffe0000",
+        "license": "ISC"
+      },
+      "image": {
+        "bitmap": "00003ffe20022002270225022712202a204620822102220224023ffe0000",
+        "license": "ISC"
+      },
+      "inbox": {
+        "bitmap": "000000000ff810041004200220027c1f422141c1400140017fff00000000",
+        "license": "ISC"
+      },
+      "info": {
+        "bitmap": "03e00c18100420022082400140014081408140812082200210040c1803e0",
+        "license": "MIT"
+      },
+      "key": {
+        "bitmap": "00000078008401020102010201820184027804000c00120031004a000400",
+        "license": "MIT"
+      },
+      "keyboard": {
+        "bitmap": "000000007fff400145514001400142a14001400147f140017fff00000000",
+        "license": "ISC"
+      },
+      "link": {
+        "bitmap": "003c006600830001000107830c421004211860f040004000608033001e00",
+        "license": "MIT"
+      },
+      "loader": {
+        "bitmap": "0080008010840888041000000000780f0000000004100888108400800080",
+        "license": "MIT"
+      },
+      "lock-open": {
+        "bitmap": "01c0022004100410040004003ffe20022002200220022002200220023ffe",
+        "license": "ISC"
+      },
+      "lock": {
+        "bitmap": "01c0022004100410041004103ffe20022002200220022002200220023ffe",
+        "license": "MIT"
+      },
+      "log-in": {
+        "bitmap": "0000003e000200020102008200423fe200420082010200020002003e0000",
+        "license": "MIT"
+      },
+      "log-out": {
+        "bitmap": "00003e002000200020102008200423fe200420082010200020003e000000",
+        "license": "MIT"
+      },
+      "mail": {
+        "bitmap": "000000007fff4001400170074c19436140814001400140017fff00000000",
+        "license": "ISC"
+      },
+      "map-pin": {
+        "bitmap": "03e006300808180c11c412241224122419cc08080c180630022001400080",
+        "license": "ISC"
+      },
+      "menu": {
+        "bitmap": "000000001ffc00000000000000001ffc00000000000000001ffc00000000",
+        "license": "ISC"
+      },
+      "message-square-text": {
+        "bitmap": "7fff4001400147e14001400147f14001400147c140014fff500060004000",
+        "license": "ISC"
+      },
+      "mic": {
+        "bitmap": "01c00360022002200220022012241224136419cc08080e3803e000800080",
+        "license": "ISC"
+      },
+      "minus": {
+        "bitmap": "00000000000000000000000000001ffc0000000000000000000000000000",
+        "license": "MIT"
+      },
+      "moon": {
+        "bitmap": "000003800f801980110031802080206e203e30061004180c0e3803e00000",
+        "license": "MIT"
+      },
+      "octagon-alert": {
+        "bitmap": "07f0080810042002408140814081408140014001408120021004080807f0",
+        "license": "MIT"
+      },
+      "panel-left": {
+        "bitmap": "00003ffe220222022202220222022202220222022202220222023ffe0000",
+        "license": "MIT"
+      },
+      "pause": {
+        "bitmap": "00001f7c114411441144114411441144114411441144114411441f7c0000",
+        "license": "ISC"
+      },
+      "pencil": {
+        "bitmap": "000e001b00210053008a010402080410082010402080210022005c006000",
+        "license": "ISC"
+      },
+      "play": {
+        "bitmap": "10001c00130010801060101810061001100610181060108013001c001000",
+        "license": "ISC"
+      },
+      "plus": {
+        "bitmap": "00000000008000800080008000801ffc0080008000800080008000000000",
+        "license": "MIT"
+      },
+      "power": {
+        "bitmap": "0080008000800080088810842082208220022002200210040808041003e0",
+        "license": "MIT"
+      },
+      "rotate-ccw": {
+        "bitmap": "000023e02c18280c3c06000200022002200230061004180c0e3803e00000",
+        "license": "ISC"
+      },
+      "rotate-cw": {
+        "bitmap": "000003e20c1a180a301e200020002002200230061004180c0e3803e00000",
+        "license": "ISC"
+      },
+      "save": {
+        "bitmap": "00003fe02410240827e420062002200227f224122412241224123ffe0000",
+        "license": "ISC"
+      },
+      "search": {
+        "bitmap": "000003c00c30100810082004200420042004100810180c3803c400020000",
+        "license": "MIT"
+      },
+      "settings": {
+        "bitmap": "01c0036002203e3e200221c212241224122421c220023e3e0220036001c0",
+        "license": "ISC"
+      },
+      "share-2": {
+        "bitmap": "001c00220022002200dc1d003600220036001d0000dc002200220022001c",
+        "license": "ISC"
+      },
+      "shield-check": {
+        "bitmap": "01c003601e3c1004100410041044128411041004180c08080c18077001c0",
+        "license": "ISC"
+      },
+      "signal": {
+        "bitmap": "000000000002000200120012001200920092009204920492249200000000",
+        "license": "ISC"
+      },
+      "sliders-horizontal": {
+        "bitmap": "000000403f7e00400000000004003cfe04000000000000103f9e00100000",
+        "license": "ISC"
+      },
+      "square-terminal": {
+        "bitmap": "00003ffe20022002240226022402200221e220022002200220023ffe0000",
+        "license": "ISC"
+      },
+      "square": {
+        "bitmap": "00003ffe200220022002200220022002200220022002200220023ffe0000",
+        "license": "MIT"
+      },
+      "star": {
+        "bitmap": "00800080014001400e3870072002100408080808080809c80e3808080000",
+        "license": "ISC"
+      },
+      "sun": {
+        "bitmap": "008000801084080801c00220041074170410022001c00808108400800080",
+        "license": "ISC"
+      },
+      "tag": {
+        "bitmap": "7f8040404020401044084004400240012002100408080410022001400080",
+        "license": "ISC"
+      },
+      "terminal": {
+        "bitmap": "00000000100008000400020001000200040008001000000000fc00000000",
+        "license": "MIT"
+      },
+      "timer": {
+        "bitmap": "01c00000000003e004100808102410441084100410040808041003e00000",
+        "license": "ISC"
+      },
+      "trash": {
+        "bitmap": "07f004103ffe100410041004114411441144114411441004100410041ffc",
+        "license": "MIT"
+      },
+      "triangle-alert": {
+        "bitmap": "00000080014002200220049004900888088810041084200220027fff0000",
+        "license": "MIT"
+      },
+      "upload": {
+        "bitmap": "0000008001c002a00490008000800080008020822002200220023ffe0000",
+        "license": "MIT"
+      },
+      "user": {
+        "bitmap": "000001c00220041004100410022001c000000ff8180c1004100410040000",
+        "license": "ISC"
+      },
+      "users": {
+        "bitmap": "000007b0084808480848084807b0000000003fe660334011401140110000",
+        "license": "ISC"
+      },
+      "wifi-off": {
+        "bitmap": "4000200011f0181c3406420107100c88104401e002300008000400820001",
+        "license": "ISC"
+      },
+      "wifi": {
+        "bitmap": "0000000007f01c1c3006400107f00c18100401c002200000008000000000",
+        "license": "ISC"
+      },
+      "x": {
+        "bitmap": "000000000000080804100220014000800140022004100808000000000000",
+        "license": "MIT"
+      }
     }
-  },
-  "line": {
-    "source": "Phosphor Icons (Light)",
-    "license": "MIT",
-    "baseSize": 20,
-    "names": [
-      "archive",
-      "arrow-clockwise",
-      "arrow-down",
-      "arrow-left",
-      "arrow-right",
-      "arrow-square-out",
-      "arrow-up",
-      "arrows-down-up",
-      "battery-medium",
-      "bell",
-      "bell-slash",
-      "bookmark-simple",
-      "calendar",
-      "camera",
-      "caret-down",
-      "caret-left",
-      "caret-right",
-      "caret-up",
-      "chat-text",
-      "check",
-      "check-circle",
-      "circle-half",
-      "clipboard-text",
-      "clock",
-      "clock-counter-clockwise",
-      "cloud",
-      "code",
-      "command",
-      "copy",
-      "cpu",
-      "cube",
-      "database",
-      "dots-six-vertical",
-      "dots-three",
-      "dots-three-vertical",
-      "download-simple",
-      "envelope",
-      "eye",
-      "eye-slash",
-      "file",
-      "file-text",
-      "files",
-      "floppy-disk",
-      "folder",
-      "folder-open",
-      "funnel",
-      "gear-six",
-      "globe",
-      "hash",
-      "heart",
-      "hourglass",
-      "house",
-      "image",
-      "info",
-      "key",
-      "keyboard",
-      "link",
-      "list",
-      "lock",
-      "lock-open",
-      "magnifying-glass",
-      "map-pin",
-      "microphone",
-      "minus",
-      "moon",
-      "pause",
-      "pencil-simple",
-      "play",
-      "plus",
-      "power",
-      "question",
-      "seal-check",
-      "share-network",
-      "shield-check",
-      "sidebar",
-      "sign-in",
-      "sign-out",
-      "sliders-horizontal",
-      "sort-ascending",
-      "spinner-gap",
-      "star",
-      "stop",
-      "sun",
-      "tag",
-      "terminal",
-      "timer",
-      "trash",
-      "tray",
-      "upload-simple",
-      "user",
-      "user-circle",
-      "users",
-      "warning",
-      "warning-diamond",
-      "warning-octagon",
-      "wifi-high",
-      "wifi-slash",
-      "x",
-      "x-circle"
-    ]
   }
 }

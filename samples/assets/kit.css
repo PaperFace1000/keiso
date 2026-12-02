@@ -9,6 +9,8 @@
   --font-sans: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "JetBrains Mono", Menlo, monospace;
   --font-dot: "Doto", var(--font-mono);
+  /* 見出し（ページの題名・章・欄・ダイアログ）の字体。ドットの日本語。太字が無いので太さは 400 にすること */
+  --font-heading: "DotGothic16", var(--font-sans);
   --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px;
   --line: 1px;
   --radius: 6px;           /* 箱（欄・カード・知らせ・ダイアログ）の角。ターミナルの丸い罫線くらい */
@@ -40,6 +42,8 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
   animation: k-lock-on .18s steps(3, end), k-focus-blink 1.2s steps(1, end) .18s infinite;
 }
 h1, h2, h3, h4 { margin: 0; line-height: 1.4; text-wrap: balance; }
+/* 見出しはドットの日本語。本文を描く所（Markdown の仕上がり）の見出しは、その部品の側で --font-sans に戻すこと */
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 400; }
 p { margin: 0; }
 code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 /* hidden を付けたものは、display を持つ部品でも必ず隠す */
@@ -87,19 +91,19 @@ code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 .k-muted { color: var(--color-muted); }
 
 /* ── アイコン ─────────────────────────── */
-.k-icon { display: inline-block; width: 20px; height: 20px; flex: none; vertical-align: -0.25em; color: inherit; }
+.k-icon { display: inline-block; width: 15px; height: 15px; flex: none; vertical-align: -0.15em; color: inherit; }
 .k-icon svg { display: block; width: 100%; height: 100%; }
-.k-icon--16 { width: 16px; height: 16px; }
-.k-icon--24 { width: 24px; height: 24px; }
-.k-icon--32 { width: 32px; height: 32px; }
-.k-icon--48 { width: 48px; height: 48px; }
-.k-icon--64 { width: 64px; height: 64px; }
-.k-icon--96 { width: 96px; height: 96px; }
+/* ドットのアイコンは 15 × 15 の点。一辺は 15 の倍数だけにする（点が画面の画素に乗り、ぼやけない） */
+.k-icon--15 { width: 15px; height: 15px; }
+.k-icon--30 { width: 30px; height: 30px; }
+.k-icon--45 { width: 45px; height: 45px; }
+.k-icon--60 { width: 60px; height: 60px; }
+.k-icon--90 { width: 90px; height: 90px; }
 
 /* ── 見出しの段 ───────────────────────── */
 /* 番号つきの章の見出し。番号は本当に順番があるときだけ付ける */
 .k-heading { display: flex; align-items: baseline; gap: var(--space-3); padding-bottom: var(--space-2); border-bottom: var(--line) solid var(--color-border); }
-.k-heading h2 { font-size: 18px; font-weight: 700; }
+.k-heading h2 { font-size: 18px; }
 .k-heading .k-label { margin-left: auto; }
 
 /* 区切りの線。真ん中に小さな四角を置く（機械の画面のメニューにある区切り） */
@@ -310,7 +314,7 @@ code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 .k-loader i:nth-child(3) { animation-delay: .4s; }
 .k-loader i:nth-child(4) { animation-delay: .6s; }
 
-/* 空の表示: ソリッドのアイコン（48px） + 説明 + 次の操作 */
+/* 空の表示: アイコン（45px） + 説明 + 次の操作 */
 .k-empty { display: grid; justify-items: center; text-align: center; gap: var(--space-3); padding: var(--space-7) var(--space-4); border: var(--line) dashed var(--color-border-strong); color: var(--color-muted); border-radius: var(--radius); }
 .k-empty h3 { color: var(--color-text); font-size: 16px; }
 
@@ -318,7 +322,7 @@ code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 .k-header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--color-base); border-bottom: var(--line) solid var(--color-border); }
 .k-header__inner { display: flex; align-items: center; gap: var(--space-4); min-height: 52px; max-width: 76rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .k-logo { display: inline-flex; align-items: center; gap: 8px; font: 700 16px/1 var(--font-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--color-text); }
-.k-logo .k-icon { width: 22px; height: 22px; color: var(--color-accent); }
+.k-logo .k-icon { width: 15px; height: 15px; color: var(--color-accent); }
 .k-logo:hover { text-decoration: none; }
 .k-nav { display: flex; gap: var(--space-1); flex-wrap: wrap; }
 .k-nav a { font: 500 12px/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; padding: 8px 10px; color: var(--color-muted); }
@@ -335,7 +339,7 @@ code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 /* タブのアイコン・小さい版。フォーカスの輪は帯の中で欠けないよう内側に出す */
 .k-tabs button { display: inline-flex; align-items: center; gap: 6px; --k-focus-offset: -2px; }
 .k-tabs button:hover { color: var(--color-text); }
-.k-tabs .k-icon { width: 16px; height: 16px; }
+.k-tabs .k-icon { width: 15px; height: 15px; }
 .k-tabs--sm { gap: var(--space-3); padding: 0 var(--space-2); container-type: inline-size; }
 .k-tabs--sm button { padding: 8px 0; font-size: 11px; gap: 4px; }
 /* 小さいタブは、帯の幅が 480px 以下ならアイコンを外して詰める */
@@ -346,7 +350,7 @@ code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 .k-nav--icons { flex-wrap: nowrap; min-width: 0; overflow-x: auto; scrollbar-width: none; padding-block: 4px; }
 .k-nav--icons::-webkit-scrollbar { display: none; }
 .k-nav--icons a { display: inline-flex; align-items: center; gap: 6px; flex: none; --k-focus-offset: -2px; }
-.k-nav--icons .k-icon { width: 16px; height: 16px; }
+.k-nav--icons .k-icon { width: 15px; height: 15px; }
 .k-header__actions { margin-left: auto; display: flex; align-items: center; gap: var(--space-1); flex: none; }
 @media (max-width: 599px) {
   .k-nav--icons .k-nav__text, .k-header__actions .k-nav__text { display: none; }
@@ -414,7 +418,7 @@ code, kbd, .k-mono { font-family: var(--font-mono); font-size: 0.9em; }
 /* 分類のバッジ: 分類の名前（日本語でよい）に、分類の色の四角い点かアイコンを添える */
 .k-catbadge { display: inline-flex; align-items: center; gap: 6px; max-width: 12em; height: 22px; padding: 0 8px; font-size: 12px; line-height: 1; color: var(--extra-text, var(--color-muted)); background: var(--extra-bg, transparent); border: var(--line) solid var(--extra-border, var(--color-border)); border-radius: var(--radius-sm); }
 .k-catbadge > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.k-catbadge .k-icon { width: 14px; height: 14px; }
+.k-catbadge .k-icon { width: 15px; height: 15px; }
 .k-catbadge .k-swatch-dot { background: currentColor; }
 /* チップ: 利用者が付けたタグ。1 行に並べ、入りきらない分は +N にまとめる */
 .k-chips { display: flex; align-items: center; gap: var(--space-1); min-width: 0; flex-wrap: nowrap; overflow: hidden; }

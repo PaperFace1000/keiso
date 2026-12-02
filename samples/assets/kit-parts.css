@@ -38,6 +38,7 @@
 .k-mdedit__input { min-height: 11rem; font-size: 14px; tab-size: 2; }
 .k-mdedit__preview { min-height: 11rem; padding: 6px var(--space-3); border: var(--line) dashed var(--color-border-strong); border-radius: var(--radius-sm); font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; display: grid; gap: var(--space-2); align-content: start; --k-focus-offset: 2px; }
 .k-mdedit__preview h3, .k-mdedit__preview h4, .k-mdedit__preview h5 { font-size: 15px; }
+.k-mdedit__preview :is(h1, h2, h3) { font-family: var(--font-sans); font-weight: 700; }
 .k-mdedit__preview ul { margin: 0; padding-left: 1.2em; list-style: square; }
 .k-mdedit__preview li::marker { color: var(--color-muted); }
 .k-mdedit__preview code { font-size: 13px; }

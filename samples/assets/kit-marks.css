@@ -9,7 +9,7 @@
 /* ── 分類のベタ塗りの印 ─────────────────── */
 /* 分類の色を反転して塗った四角（地が --extra-text、中が --extra-bg）。比は分類の色の文字と地の組と同じ */
 .k-catmark { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: var(--radius-sm); background: var(--extra-text, transparent); color: var(--extra-bg, var(--color-text)); border: var(--line) solid var(--extra-text, var(--color-border-strong)); font: 600 13px/1 var(--font-mono); font-variant-numeric: tabular-nums; }
-.k-catmark .k-icon { width: 16px; height: 16px; }
+.k-catmark .k-icon { width: 15px; height: 15px; }
 .k-catmark--lg { width: 32px; height: 32px; font-size: 14px; }
 /* 淡い版: 同じ画面に 10 個以上並ぶとき。地・枠・中を分類の色の淡い組にする */
 .k-catmark--soft { background: var(--extra-bg, transparent); color: var(--extra-text, var(--color-text)); border-color: var(--extra-border, var(--color-border-strong)); }
@@ -29,7 +29,7 @@
 @media (hover: none) { .k-hoverbtn { opacity: 1; } }
 /* 浮かぶものなので影を付ける */
 .k-selbtn { position: absolute; z-index: 2; display: inline-flex; align-items: center; gap: 4px; min-height: 28px; padding: 0 10px; font-size: 13px; color: var(--color-text); background: var(--color-surface); border: var(--line) solid var(--color-border-strong); border-radius: var(--radius-sm); box-shadow: var(--shadow-float); cursor: pointer; }
-.k-selbtn .k-icon { width: 14px; height: 14px; }
+.k-selbtn .k-icon { width: 15px; height: 15px; }
 .k-selbtn:hover { background: var(--color-sunken); }
 
 /* ── 経過時間の欄と、開始・停止のボタン ─────────── */
@@ -44,7 +44,7 @@ button.k-timer__time:hover { border-color: var(--color-border); background: var(
 .k-timer__note { flex-basis: 100%; font-size: 12px; color: var(--color-muted); }
 /* 開始・停止の大きいボタン: 48px の四角。止まっている間は普通のボタン、動いている間は反転 */
 .k-bigbtn { width: 48px; height: 48px; padding: 0; flex: none; }
-.k-bigbtn .k-icon { width: 22px; height: 22px; }
+.k-bigbtn .k-icon { width: 15px; height: 15px; }
 
 /* ── 設定の横にその場で変わる見本 ─────────── */
 .k-preview-pair { display: flex; flex-wrap: wrap; gap: var(--space-5); align-items: start; }
@@ -57,7 +57,7 @@ button.k-timer__time:hover { border-color: var(--color-border); background: var(
 .k-dial__link { display: grid; justify-items: center; gap: 6px; padding: 10px 4px 8px; border: var(--line) solid transparent; border-radius: var(--radius); color: var(--color-text); }
 .k-dial__link:hover, .k-dial__link:focus-visible { border-color: var(--color-border); background: var(--color-surface); text-decoration: none; }
 .k-dial__mark { display: grid; place-items: center; width: 52px; height: 52px; border: var(--line) solid var(--color-border); border-radius: var(--radius); background: var(--color-base); }
-.k-dial__mark .k-icon { width: 28px; height: 28px; }
+.k-dial__mark .k-icon { width: 30px; height: 30px; }
 /* 頭文字: 反転の 32px の四角 */
 .k-dial__initial { display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--radius-sm); background: var(--color-text); color: var(--color-base); font: 700 16px/1 var(--font-mono); }
 .k-dial__name { font-size: 12px; line-height: 1.35; text-align: center; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -90,7 +90,7 @@ button.k-timer__time:hover { border-color: var(--color-border); background: var(
 .k-vtabs__list { position: sticky; top: 16px; display: grid; gap: 2px; padding: 4px; background: var(--color-surface); border: var(--line) solid var(--color-border); border-radius: var(--radius); }
 .k-vtabs__list button { display: flex; align-items: center; gap: var(--space-2); min-height: 36px; padding: 6px var(--space-3) 6px var(--space-2); font: 14px/1.5 var(--font-sans); color: var(--color-muted); background: transparent; border: 0; border-radius: var(--radius-sm); cursor: pointer; text-align: left; --k-focus-offset: -2px; }
 .k-vtabs__list button::before { content: "▸"; font-family: var(--font-mono); width: 1ch; flex: none; visibility: hidden; }
-.k-vtabs__list button .k-icon { width: 16px; height: 16px; }
+.k-vtabs__list button .k-icon { width: 15px; height: 15px; }
 .k-vtabs__list button:hover { background: var(--color-sunken); color: var(--color-text); }
 /* 選んだタブは反転し、先頭に ▸ */
 .k-vtabs__list button[aria-selected="true"] { background: var(--color-selection-bg); color: var(--color-selection-text); }
@@ -115,7 +115,7 @@ button.k-timer__time:hover { border-color: var(--color-border); background: var(
 .k-quickfilter { display: flex; align-items: center; flex-wrap: wrap; gap: 6px var(--space-2); font-size: 14px; }
 .k-quickfilter .k-select { width: auto; }
 .k-quickfilter__search { position: relative; flex: 1 1 14rem; max-width: 24rem; min-width: 0; }
-.k-quickfilter__search .k-icon { position: absolute; left: 10px; top: 10px; width: 16px; height: 16px; color: var(--color-muted); pointer-events: none; }
+.k-quickfilter__search .k-icon { position: absolute; left: 10px; top: 10px; width: 15px; height: 15px; color: var(--color-muted); pointer-events: none; }
 .k-quickfilter__search .k-input { padding-left: 32px; }
 .k-quickfilter__count { font: 12px/1 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--color-muted); }
 

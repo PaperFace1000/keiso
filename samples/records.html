@@ -38,7 +38,7 @@
     <p>見出し・件数・「3 分前に更新」を 1 行に並べます。取得に失敗したら中身を出さずに知らせの欄だけ、更新に失敗したら前の中身を残して上に知らせの欄を足します。空なら枠なしの小さい空の表示です。</p>
     <div class="panels">
       <div class="k-panel k-section">
-        <div class="k-section__head"><span data-icon="line:tray"></span><h3>今日の点検</h3><span class="k-count">3</span><span class="k-section__time">3 分前に更新</span></div>
+        <div class="k-section__head"><span data-icon="dot:inbox"></span><h3>今日の点検</h3><span class="k-count">3</span><span class="k-section__time">3 分前に更新</span></div>
         <ul class="panel-rows">
           <li class="panel-row"><span class="k-status k-role-success">Done</span>倉庫 A の温度の確認</li>
           <li class="panel-row"><span class="k-status k-role-warning">Review</span>倉庫 B の棚卸し</li>
@@ -46,28 +46,28 @@
         </ul>
       </div>
       <div class="k-panel k-section" aria-busy="true">
-        <div class="k-section__head"><span data-icon="line:clock"></span><h3>今週の予定</h3></div>
+        <div class="k-section__head"><span data-icon="dot:clock"></span><h3>今週の予定</h3></div>
         <div class="k-section__state" role="status"><span class="k-loader" aria-hidden="true"><i></i><i></i><i></i><i></i></span>読み込み中</div>
       </div>
       <div class="k-panel k-section">
-        <div class="k-section__head"><span data-icon="line:database"></span><h3>在庫の台帳</h3></div>
-        <div class="k-notice k-role-alert" role="alert"><span data-icon="line:warning-octagon"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">台帳を読み込めませんでした。接続を確かめてから、読み込み直してください。</span></div>
+        <div class="k-section__head"><span data-icon="dot:database"></span><h3>在庫の台帳</h3></div>
+        <div class="k-notice k-role-alert" role="alert"><span data-icon="dot:octagon-alert"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">台帳を読み込めませんでした。接続を確かめてから、読み込み直してください。</span></div>
       </div>
       <div class="k-panel k-section">
-        <div class="k-section__head"><span data-icon="line:bell"></span><h3>知らせ</h3><span class="k-count">2</span><span class="k-section__time">11-26 08:10 に更新</span></div>
-        <div class="k-notice k-role-alert" role="alert"><span data-icon="line:warning-octagon"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">新しい知らせを取れませんでした。下は 08:10 の時点の中身です。</span></div>
+        <div class="k-section__head"><span data-icon="dot:bell"></span><h3>知らせ</h3><span class="k-count">2</span><span class="k-section__time">11-26 08:10 に更新</span></div>
+        <div class="k-notice k-role-alert" role="alert"><span data-icon="dot:octagon-alert"></span><span class="k-notice__title">Alert</span><span class="k-notice__body">新しい知らせを取れませんでした。下は 08:10 の時点の中身です。</span></div>
         <ul class="panel-rows">
           <li class="panel-row">倉庫 B の湿度が上限に近い</li>
           <li class="panel-row">照明の交換の部品が届いた</li>
         </ul>
       </div>
       <div class="k-panel k-section">
-        <div class="k-section__head"><span data-icon="line:archive"></span><h3>しまった記録</h3><span class="k-count">0</span></div>
-        <div class="k-empty k-empty--sm"><span class="k-icon" data-icon="solid:inbox"></span><p>しまった記録はありません。終わった点検は、ここに移せます。</p></div>
+        <div class="k-section__head"><span data-icon="dot:archive"></span><h3>しまった記録</h3><span class="k-count">0</span></div>
+        <div class="k-empty k-empty--sm"><span class="k-icon" data-icon="dot:inbox"></span><p>しまった記録はありません。終わった点検は、ここに移せます。</p></div>
       </div>
       <div class="k-panel k-section">
-        <div class="k-section__head"><span data-icon="line:magnifying-glass"></span><h3>探した結果</h3><span class="k-count">0</span><span class="k-section__time">「倉庫 C」で絞り込み中</span></div>
-        <div class="k-empty k-empty--sm" role="status"><span class="k-icon" data-icon="solid:search"></span><p>「倉庫 C」に合う作業はありません。言葉を短くするか、見出しの絞り込みを外してください。</p></div>
+        <div class="k-section__head"><span data-icon="dot:search"></span><h3>探した結果</h3><span class="k-count">0</span><span class="k-section__time">「倉庫 C」で絞り込み中</span></div>
+        <div class="k-empty k-empty--sm" role="status"><span class="k-icon" data-icon="dot:search"></span><p>「倉庫 C」に合う作業はありません。言葉を短くするか、見出しの絞り込みを外してください。</p></div>
       </div>
     </div>
   </section>
@@ -79,10 +79,10 @@
     <p>下書きの行は枠を点線にして <code>[ DRAFT ]</code> を添えます。同じ作業を何度も記録した行は 1 行にまとめ、先頭の件数のボタンで個別の行を 24px 下げて開きます。行ごとの <code>…</code> は「その他の操作」のメニューです。</p>
     <ul class="k-gridlist" id="js-gridlist" aria-label="今週の作業"></ul>
     <div class="k-popover k-popover--end k-menu" id="js-row-menu" role="menu" hidden>
-      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-row-act="編集"><span data-icon="line:pencil-simple"></span><span class="k-option__main">編集する</span></button>
-      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-row-act="複製"><span data-icon="line:copy"></span><span class="k-option__main">複製する</span></button>
+      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-row-act="編集"><span data-icon="dot:pencil"></span><span class="k-option__main">編集する</span></button>
+      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-row-act="複製"><span data-icon="dot:copy"></span><span class="k-option__main">複製する</span></button>
       <hr class="k-menu__sep">
-      <button class="k-option k-option--alert" type="button" role="menuitem" tabindex="-1" data-row-act="削除"><span data-icon="line:trash"></span><span class="k-option__main">削除する</span></button>
+      <button class="k-option k-option--alert" type="button" role="menuitem" tabindex="-1" data-row-act="削除"><span data-icon="dot:trash"></span><span class="k-option__main">削除する</span></button>
     </div>
     <span class="k-muted" id="js-row-result" role="status" style="font-size: 13px;"></span>
   </section>
@@ -92,9 +92,9 @@
     <div class="k-heading"><h2 id="fav-title">上へ・下へで並べ替えるカードの一覧</h2><span class="k-label">Favorites</span></div>
     <p>先頭の「上へ」と末尾の「下へ」は押せない形にしますが、<code>disabled</code> ではなく <code>aria-disabled</code> にして、押したあともフォーカスを同じボタンに残します（キーボードで続けて押せます）。動かしたことは読み上げます。</p>
     <div class="k-panel k-section" style="max-width: 40rem;">
-      <div class="k-section__head"><span data-icon="line:star"></span><h3>よく使う作業</h3><span class="k-count" id="js-fav-count">0</span></div>
+      <div class="k-section__head"><span data-icon="dot:star"></span><h3>よく使う作業</h3><span class="k-count" id="js-fav-count">0</span></div>
       <ul class="k-cellrows" id="js-fav-list" aria-label="よく使う作業"></ul>
-      <div class="k-empty k-empty--sm" id="js-fav-empty" hidden><span class="k-icon" data-icon="solid:star"></span><p>よく使う作業はまだありません。一覧の行の星から置けます。</p></div>
+      <div class="k-empty k-empty--sm" id="js-fav-empty" hidden><span class="k-icon" data-icon="dot:star"></span><p>よく使う作業はまだありません。一覧の行の星から置けます。</p></div>
       <span class="k-visually-hidden" id="js-fav-live" aria-live="polite"></span>
     </div>
   </section>
@@ -106,8 +106,8 @@
     <ol class="k-reorder" id="js-reorder" aria-label="点検の手順" aria-describedby="js-reorder-help"></ol>
     <span class="k-visually-hidden" id="js-reorder-help">つかむ所で Enter を押すと持ち上げ、上下の矢印で動かし、Enter で置きます。Esc で元に戻します。</span>
     <div class="k-popover k-popover--end k-menu" id="js-reorder-menu" role="menu" hidden>
-      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-step="-1"><span data-icon="line:arrow-up"></span><span class="k-option__main">上へ</span></button>
-      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-step="1"><span data-icon="line:arrow-down"></span><span class="k-option__main">下へ</span></button>
+      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-step="-1"><span data-icon="dot:arrow-up"></span><span class="k-option__main">上へ</span></button>
+      <button class="k-option" type="button" role="menuitem" tabindex="-1" data-step="1"><span data-icon="dot:arrow-down"></span><span class="k-option__main">下へ</span></button>
     </div>
     <span class="k-visually-hidden" id="js-reorder-live" aria-live="assertive"></span>
   </section>
@@ -143,8 +143,8 @@
     <p>作った値を番号つきで並べ、1 つずつかまとめてコピーします。押すと 1.5 秒だけ「コピーした」か「コピーできなかった」に変え、読み上げます。行ごとのボタンは <code>aria-label</code> を「n 行目をコピー」にします。</p>
     <div class="sample-stack" style="max-width: 40rem;">
       <div class="sample-row">
-        <button class="k-btn k-btn--primary k-btn--sm" type="button" id="js-gen"><span data-icon="line:arrow-clockwise"></span>作る</button>
-        <button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" id="js-copy-all"><span data-icon="line:copy"></span><span class="js-copy-label" aria-live="polite">すべてコピー</span></button>
+        <button class="k-btn k-btn--primary k-btn--sm" type="button" id="js-gen"><span data-icon="dot:rotate-cw"></span>作る</button>
+        <button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" id="js-copy-all"><span data-icon="dot:copy"></span><span class="js-copy-label" aria-live="polite">すべてコピー</span></button>
       </div>
       <ol class="k-copylist" id="js-copylist" aria-label="作った棚の番号"></ol>
     </div>
@@ -157,21 +157,21 @@
     <div class="cheat-note">見本の記録の付け方の早見表です。コマンドは架空のものです。</div>
     <div class="cheat-card">
       <strong style="font-size: 15px;">棚の番号を振り直す</strong>
-      <div class="cheat-card__cmd"><code>renum</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="renum" aria-label="renum をコピー"><span data-icon="line:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
+      <div class="cheat-card__cmd"><code>renum</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="renum" aria-label="renum をコピー"><span data-icon="dot:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
       <p class="k-muted" style="font-size: 13px;">左から順に 01 から振り直します。番号を飛ばした棚も詰めます。</p>
     </div>
     <ul class="k-cheats">
       <li>
-        <div class="k-cheats__cmd"><code>rec</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="rec" aria-label="rec をコピー"><span data-icon="line:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
+        <div class="k-cheats__cmd"><code>rec</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="rec" aria-label="rec をコピー"><span data-icon="dot:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
         <div class="k-cheats__desc"><span>今の時刻で記録を 1 件足す。<span class="k-code-inline">-t 09:30</span> で時刻を決める。</span><span class="k-cheats__eg">例: <span class="k-code-inline">rec 倉庫 B 18.2℃</span></span></div>
       </li>
       <li>
-        <div class="k-cheats__cmd"><code>sub</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="sub" aria-label="sub をコピー"><span data-icon="line:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
-        <div class="k-cheats__desc"><span>記録の中の言葉を置き換える。</span><span class="k-cheats__eg"><span class="k-chip-before"><span class="k-visually-hidden">前: </span>倉庫Ｂ</span><span class="k-icon k-icon--16" data-icon="line:arrow-right"></span><span class="k-chip-after"><span class="k-visually-hidden">後: </span>倉庫 B</span></span></div>
+        <div class="k-cheats__cmd"><code>sub</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="sub" aria-label="sub をコピー"><span data-icon="dot:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
+        <div class="k-cheats__desc"><span>記録の中の言葉を置き換える。</span><span class="k-cheats__eg"><span class="k-chip-before"><span class="k-visually-hidden">前: </span>倉庫Ｂ</span><span class="k-icon k-icon--15" data-icon="dot:arrow-right"></span><span class="k-chip-after"><span class="k-visually-hidden">後: </span>倉庫 B</span></span></div>
       </li>
       <li>
-        <div class="k-cheats__cmd"><code>find</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="find" aria-label="find をコピー"><span data-icon="line:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
-        <div class="k-cheats__desc"><span>記録を言葉で探す。</span><span class="k-cheats__eg"><span class="k-code-inline">湿度</span><span class="k-icon k-icon--16" data-icon="line:arrow-right"></span><span>倉庫 B の<mark>湿度</mark>が上限に近い</span></span></div>
+        <div class="k-cheats__cmd"><code>find</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-copy="find" aria-label="find をコピー"><span data-icon="dot:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></div>
+        <div class="k-cheats__desc"><span>記録を言葉で探す。</span><span class="k-cheats__eg"><span class="k-code-inline">湿度</span><span class="k-icon k-icon--15" data-icon="dot:arrow-right"></span><span>倉庫 B の<mark>湿度</mark>が上限に近い</span></span></div>
       </li>
     </ul>
   </section>
@@ -179,16 +179,16 @@
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const { icon_svg, copy_button, fill_icons } = window.keiso_sample;
-  const svg = (name) => `<span class="k-icon k-icon--16" aria-hidden="true">${icon_svg(`line:${name}`)}</span>`;
+  const svg = (name) => `<span class="k-icon k-icon--15" aria-hidden="true">${icon_svg(`dot:${name}`)}</span>`;
 
   // 一覧と、ピンで置く「よく使う作業」
   const ITEMS = [
-    { id: 'a', no: '041', title: '倉庫 A の棚卸し', cat: ['倉庫', 'ochre', 'archive'], due: ['alert', 'warning-octagon', '11-24', '2 日超過'], time: '1:20' },
-    { id: 'b', no: '042', title: '倉庫 B の棚卸しと、帳簿の数え直し', cat: ['倉庫', 'ochre', 'archive'], due: ['warning', 'warning', '11-26', '今日'], time: '0:45' },
-    { id: 'c', no: '044', title: '空調の点検', cat: ['設備', 'blue', 'gear-six'], due: ['', 'calendar', '12-03', 'あと 7 日'], time: '2:05' },
+    { id: 'a', no: '041', title: '倉庫 A の棚卸し', cat: ['倉庫', 'ochre', 'archive'], due: ['alert', 'octagon-alert', '11-24', '2 日超過'], time: '1:20' },
+    { id: 'b', no: '042', title: '倉庫 B の棚卸しと、帳簿の数え直し', cat: ['倉庫', 'ochre', 'archive'], due: ['warning', 'triangle-alert', '11-26', '今日'], time: '0:45' },
+    { id: 'c', no: '044', title: '空調の点検', cat: ['設備', 'blue', 'settings'], due: ['', 'calendar', '12-03', 'あと 7 日'], time: '2:05' },
     { id: 'd', no: '046', title: '発注の控えの整理', cat: null, due: null, time: '0:10' },
-    { id: 'e', no: '047', title: '照明の交換の手順を書く', cat: ['設備', 'blue', 'gear-six'], due: null, time: '0:30', draft: true },
-    { id: 'g', no: '049', title: '週次の点検', cat: ['点検', 'teal', 'clipboard-text'], due: ['', 'calendar', '12-03', 'あと 7 日'], time: '1:45',
+    { id: 'e', no: '047', title: '照明の交換の手順を書く', cat: ['設備', 'blue', 'settings'], due: null, time: '0:30', draft: true },
+    { id: 'g', no: '049', title: '週次の点検', cat: ['点検', 'teal', 'clipboard-list'], due: ['', 'calendar', '12-03', 'あと 7 日'], time: '1:45',
       children: [['11-12', '0:35'], ['11-19', '0:40'], ['11-26', '0:30']] },
   ];
   let favorites = ['b', 'c'];
@@ -202,14 +202,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const meta_html = (item) => `<span class="k-cellrow__meta">${cat_html(item)}</span>`;
   const color_attr = (item) => (item.cat ? ` data-extra-color="${item.cat[1]}"` : '');
 
-  const more_html = (title) => `<span class="k-pop"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-more data-title="${title}" aria-haspopup="menu" aria-expanded="false" aria-label="「${title}」のその他の操作" title="その他の操作">${svg('dots-three')}</button></span>`;
+  const more_html = (title) => `<span class="k-pop"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-more data-title="${title}" aria-haspopup="menu" aria-expanded="false" aria-label="「${title}」のその他の操作" title="その他の操作">${svg('ellipsis')}</button></span>`;
   const render_grid = () => {
     document.getElementById('js-gridlist').innerHTML = ITEMS.map((item) => {
       const on = favorites.includes(item.id);
       const label = on ? `${item.title}をよく使う作業から外す` : `${item.title}をよく使う作業に加える`;
-      const group = item.children ? `<button class="k-btn k-btn--sm k-cellrow__group" type="button" data-group="${item.id}" aria-expanded="false" aria-label="${item.title}の ${item.children.length} 回分を開く">${svg('caret-right')}<span class="k-num">${item.children.length}</span></button>` : '';
+      const group = item.children ? `<button class="k-btn k-btn--sm k-cellrow__group" type="button" data-group="${item.id}" aria-expanded="false" aria-label="${item.title}の ${item.children.length} 回分を開く">${svg('chevron-right')}<span class="k-num">${item.children.length}</span></button>` : '';
       const draft = item.draft ? '<span class="k-label k-bracket">Draft</span>' : '';
-      const row = `<li><div class="k-cellrow${item.draft ? ' is-draft' : ''}"${color_attr(item)}>${key_html(item)}<span class="k-cellrow__main"><span class="k-cellrow__title-row">${group}<span class="k-cellrow__title" title="${item.title}">${item.title}</span></span><span class="k-cellrow__meta">${draft}${cat_html(item)}</span></span>${due_html(item.due)}<span class="k-gridlist__time">${item.time}</span><span class="k-cellrow__actions"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-pin="${item.id}" aria-pressed="${on}" aria-label="${label}" title="${label}">${svg('star')}</button>${more_html(item.title)}</span></div></li>`;
+      const row = `<li><div class="k-cellrow${item.draft ? ' is-draft' : ''}"${color_attr(item)}>${key_html(item)}<span class="k-cellrow__main"><span class="k-cellrow__title-row">${group}<span class="k-cellrow__title" title="${item.title}">${item.title}</span></span><span class="k-cellrow__meta">${draft}${cat_html(item)}</span></span>${due_html(item.due)}<span class="k-gridlist__time">${item.time}</span><span class="k-cellrow__actions"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-pin="${item.id}" aria-pressed="${on}" aria-label="${label}" title="${label}"><span class="k-icon" aria-hidden="true">${icon_svg(on ? 'fill:star' : 'dot:star')}</span></button>${more_html(item.title)}</span></div></li>`;
       const children = (item.children || []).map(([date, time]) => `<li class="is-child" data-child-of="${item.id}" hidden><div class="k-cellrow"${color_attr(item)}><span class="k-cellrow__key">${date}</span><span class="k-cellrow__main"><span class="k-cellrow__title">${item.title}（${date} の回）</span></span><span class="k-due" aria-hidden="true"></span><span class="k-gridlist__time">${time}</span><span class="k-cellrow__actions">${more_html(`${item.title}（${date} の回）`)}</span></div></li>`).join('');
       return row + children;
     }).join('');
@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const reorder = document.getElementById('js-reorder');
   const reorder_live = document.getElementById('js-reorder-live');
   const render_steps = (focus_index = null, grabbed = -1) => {
-    reorder.innerHTML = steps.map(([name, time], i) => `<li${i === grabbed ? ' class="is-grabbed"' : ''}><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-reorder__grip" type="button" data-grip="${i}" aria-label="「${name}」を動かす" aria-describedby="js-reorder-help"${i === grabbed ? ' aria-pressed="true"' : ''}>${svg('dots-six-vertical')}</button><span class="k-reorder__name">${name}</span><span class="k-reorder__meta">${time}</span><span class="k-pop"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-step-menu="${i}" aria-haspopup="menu" aria-expanded="false" aria-label="「${name}」のメニュー">${svg('dots-three')}</button></span></li>`).join('');
+    reorder.innerHTML = steps.map(([name, time], i) => `<li${i === grabbed ? ' class="is-grabbed"' : ''}><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-reorder__grip" type="button" data-grip="${i}" aria-label="「${name}」を動かす" aria-describedby="js-reorder-help"${i === grabbed ? ' aria-pressed="true"' : ''}>${svg('grip-vertical')}</button><span class="k-reorder__name">${name}</span><span class="k-reorder__meta">${time}</span><span class="k-pop"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-step-menu="${i}" aria-haspopup="menu" aria-expanded="false" aria-label="「${name}」のメニュー">${svg('ellipsis')}</button></span></li>`).join('');
     if (focus_index !== null) reorder.querySelector(`[data-grip="${focus_index}"]`).focus();
   };
   const move_step = (from, to) => {
@@ -404,7 +404,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const make_values = () => Array.from({ length: 4 }, () => `B-${String(Math.floor(Math.random() * 90) + 10)}-${Math.random().toString(16).slice(2, 8)}`);
   let values = ['B-03-4f1a9c', 'B-04-0d72e5', 'B-05-a39b11', 'B-07-6c08f2'];
   const render_copy = () => {
-    copylist.innerHTML = values.map((value, i) => `<li><code>${value}</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-index="${i}" aria-label="${i + 1} 行目をコピー"><span data-icon="line:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></li>`).join('');
+    copylist.innerHTML = values.map((value, i) => `<li><code>${value}</code><button class="k-btn k-btn--ghost k-btn--sm k-copy" type="button" data-index="${i}" aria-label="${i + 1} 行目をコピー"><span data-icon="dot:copy"></span><span class="js-copy-label" aria-live="polite">コピー</span></button></li>`).join('');
     fill_icons(copylist);
     copylist.querySelectorAll('.k-copy').forEach((btn) => copy_button(btn, () => values[Number(btn.dataset.index)]));
     document.getElementById('js-copy-all').hidden = values.length < 2;

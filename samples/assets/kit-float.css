@@ -111,4 +111,4 @@
 /* 画面の上の知らせ: 利用者の操作なしに画面を書き直したことを伝えるだけ。押せない */
 .k-topnotice-region { position: fixed; top: calc(64px + env(safe-area-inset-top, 0px)); left: 0; right: 0; z-index: 40; display: flex; justify-content: center; pointer-events: none; padding: 0 16px; }
 .k-topnotice { display: inline-flex; align-items: center; gap: var(--space-2); width: max-content; max-width: calc(100vw - 32px); padding: 4px var(--space-3); font-size: 13px; color: var(--color-info); background: var(--color-info-bg); border: var(--line) solid var(--color-info-border); border-radius: var(--radius-sm); box-shadow: var(--shadow-float); }
-.k-topnotice .k-icon { width: 16px; height: 16px; }
+.k-topnotice .k-icon { width: 15px; height: 15px; }

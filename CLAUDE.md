@@ -9,6 +9,7 @@ keiso は**どのアプリからでも読んで使える汎用の決まり**を�
 - **個別のアプリ名・リポジトリ名・製品名・ブランド名を書かないこと。** 対象はファイルの中身・ファイル名・コミットメッセージ・README・`docs/` のすべて。見た目の参考にしたものも、製品名ではなく「ドットで描く表示」「タイル型のウィンドウ管理」のように一般の言葉で書く
 - あるアプリで得た知見を書き戻すときは、**名前を伏せて決まりだけを書く**（「あるアプリでは〜」ではなく「〜する」と決まりの形にする）
 - 見本に出すダミーの文言も、実在のアプリやサービスを指さない身近な言葉にする
+- 例外は、keiso に同梱している第三者の素材（アイコンの dot-lucide と元の Lucide、フォントの DotGothic16・Doto）の名前。ライセンスの表示と本家への案内に要るので、README・`docs/licenses.md`・`docs/icons.md`・`docs/typography.md`・`THIRD_PARTY_LICENSES.md`・見本の説明に書いてよい。**コミットメッセージには書かず**、「ドットのアイコン」「見出しのフォント」のように一般の言葉で書く
 
 ## 🔒 個人情報を書かない
 
@@ -27,19 +28,20 @@ keiso は**どのアプリからでも読んで使える汎用の決まり**を�
 
 ## ✏️ 直すときの順番
 
-1. 正本を直す: 色は `tokens/palette.json`・`tokens/extra-colors.json`、ソリッドのアイコンは `tools/solid_icons.py`、線のアイコンは `icons/line/`
+1. 正本を直す: 色は `tokens/palette.json`・`tokens/extra-colors.json`、アイコンは `icons/dot/`（dot-lucide から写した SVG。中身は変えない）
 2. `python3 tools/build.py` を実行する（生成物を作り直し、コントラスト比を確かめる）。止まったら値を直してやり直す
 3. `samples/` の見本を更新する
 4. 変えた決まりを `docs/` に書く
 
-生成物（`tokens/themes.css`・`tokens/extra-colors.css`・`tokens/icons.json`・`icons/solid/`・`samples/assets/fonts.css`・`samples/assets/icons.js`）は手で直さないこと。次に生成したときに消える。
+生成物（`tokens/themes.css`・`tokens/extra-colors.css`・`tokens/icons.json`・`samples/assets/fonts.css`・`samples/assets/icons.js`）は手で直さないこと。次に生成したときに消える。
 
 ## 📐 守ること
 
 - 文字として使う色は、4 テーマすべてで背景に対しコントラスト比 **4.5 以上**（`tools/build.py` が検査する）
 - アクセント（`--color-accent`）を文字に使うのは、ベースとの比が 4.5 以上あるテーマだけ。迷ったら文字には `--color-accent-strong` を使う
 - 色だけで意味を伝えない。状態は必ず印と名前（`SUCCESS` など）を添える
-- **画面に絵文字を使わない。** アイコンは線（Phosphor Icons の Light）とソリッド（自作）にそろえる（`docs/icons.md`）
+- **画面に絵文字を使わない。** アイコンはドットのアイコン（dot-lucide。Lucide を点に変換したもの）だけを使い、一辺は 15 の倍数にする（`docs/icons.md`）
+- 見出しは DotGothic16、結論の数字は Doto（どちらもドットのフォント。`docs/typography.md`）
 - `samples/` は外部の読み込みを持たない。サーバー無しでブラウザから直接開けること。見本の共通の CSS・JS は `samples/assets/` に置く
 - ビルドもパッケージ管理も持ち込まない。素の HTML / CSS / JSON と、標準ライブラリだけの Python で完結させる
 - 文書は日本語で、見出しの先頭に絵文字を 1 つ付ける（既存の `docs/` に合わせる）

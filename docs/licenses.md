@@ -9,21 +9,21 @@ keiso とアプリで使うフォント・アイコンは、どれも配布元�
 
 | 素材 | 用途 | ライセンス | 入手元 | 置き場所 |
 |---|---|---|---|---|
-| Phosphor Icons（Light） | 線のアイコン | MIT | npm の `@phosphor-icons/core`（2.1.1） | `icons/line/` |
+| dot-lucide | アイコン | ISC（Feather 由来の分は MIT） | GitHub の `PaperFace1000/dot-lucide` | `icons/dot/` |
 | Doto | ドットの数字 | SIL Open Font License 1.1 | GitHub の `google/fonts` の `ofl/doto` | `fonts/doto-latin.woff2` |
+| DotGothic16 | 見出し（ドットの日本語） | SIL Open Font License 1.1 | npm の `@fontsource/dotgothic16`（5.3.1） | `fonts/dotgothic16/` |
 | OS のゴシック体・等幅フォント | 本文・ラベル・コード | OS の使用許諾 | — | 配らない（名前で指すだけ） |
 
-ソリッドのアイコン（`icons/solid/`）は keiso の自作で、第三者の素材を含まない。
+## 🔣 アイコン（Lucide を点に変換した dot-lucide）
 
-## 🧷 Phosphor Icons（MIT）
-
-- 著作権表示: `Copyright (c) 2023 Phosphor Icons`
-- 使ってよい・変えてよい・配ってよい（商用も可）。**配るときは著作権表示と許諾文を添える**
-- アプリでは、使っている版のパッケージに入っている `LICENSE` から写して、第三者のライセンスの一覧に入れる
-- SVG を HTML に直接書き写すときも、同じ版の許諾文を一覧に入れる
-- 形を変えて使うときも、MIT の条件はそのまま残る
-- 取得は公式の npm からだけ行い、`npm view @phosphor-icons/core dist.shasum` と取得した `.tgz` の `sha1sum` を照合する
-- アイコンを足すたびに、取得した版の `package/LICENSE` と `THIRD_PARTY_LICENSES.md` の写しを比べる。最後に確かめた日と版は `THIRD_PARTY_LICENSES.md` に書く
+- dot-lucide は、[Lucide](https://lucide.dev) のアイコンを 15 × 15 の点に変換したアイコン集。keiso はこの点のアイコンと並べて見え方がそろうように作っている
+- **アイコンの形の著作権は、元の Lucide のアイコンの作者にある**（Lucide Icons and Contributors。Feather から引き継がれたアイコンは Cole Bemis）。点に変換したものも、四角い点に描き直したもの（`tokens/icons.json`・`samples/assets/icons.js`）も、元のアイコンのライセンスに従う
+- ほとんどは ISC License（`Copyright (c) 2026 Lucide Icons and Contributors`）、Feather 由来の分は MIT License（`Copyright (c) 2013-present Cole Bemis`）。どれがどちらかは、各 SVG の先頭のコメントと `tokens/icons.json` の `license` にある
+- どちらも、使う・変える・配る（商用も可）ことができる。**配るときは著作権表示と許諾文を添える**。全文は `icons/dot/LICENSE-lucide.txt`
+- 適用されるのは **Lucide が公開している最新のライセンス**（<https://lucide.dev/license>）。Lucide が利用規約やガイドラインを定めていれば、それにも従う。keiso の写しや説明と食い違うときは、Lucide の公式の記載が正
+- dot-lucide も keiso も、Lucide のプロジェクトとは関係がなく、Lucide が作成・公認したものではない。アプリの画面や説明で、Lucide の公式のものと受け取られる書き方をしない
+- アプリでは、使ったアイコンについて `LICENSE-lucide.txt` を第三者のライセンスの一覧に入れる
+- 取得は dot-lucide の公開リポジトリからだけ行う。足すときの手順は `docs/icons.md`。Lucide の版が上がって `LICENSE-lucide.txt` が変わったら、`icons/dot/LICENSE-lucide.txt` と `THIRD_PARTY_LICENSES.md` も直す
 
 ## 🖋️ Doto（OFL 1.1）
 
@@ -48,6 +48,21 @@ pyftsubset 'Doto[ROND,wght].ttf' \
 
 4. `fonts/doto-latin.woff2` と `fonts/Doto-OFL.txt` を置き換え、`python3 tools/build.py` を実行する
 5. `OFL.txt` が変わっていたら `THIRD_PARTY_LICENSES.md` も直す
+
+## 🖋️ DotGothic16（OFL 1.1）
+
+- 点で描く日本語のフォント。見出しに使う（`docs/typography.md`）
+- 著作権表示: `Copyright 2020 The DotGothic16 Project Authors`（全文は `fonts/dotgothic16/OFL.txt`）
+- 条件は Doto と同じ OFL 1.1（上の「Doto」の節）。単体で売らない、同梱するときは著作権表示と OFL の全文を添える、改変したものも OFL のまま配る
+- `fonts/dotgothic16/` のファイルは、npm の `@fontsource/dotgothic16` に入っている woff2 を変えずに写したもの。文字の範囲ごとに分かれていて、画面に出た文字の分だけが読まれる
+- 最新の条件は配布元で確かめる: 作者の公開ページ（GitHub の `fontworks-fonts/DotGothic16`）と、Google Fonts の `ofl/dotgothic16/OFL.txt`
+
+### DotGothic16 を更新する
+
+1. `npm pack @fontsource/dotgothic16@<版>` で取得し、`npm view @fontsource/dotgothic16@<版> dist.shasum` と、取得した `.tgz` の `shasum` が一致することを確かめる
+2. `package/files/*.woff2` を `fonts/dotgothic16/` に写し、`package/LICENSE` を `fonts/dotgothic16/OFL.txt` に写す
+3. `package/400.css` を、woff2 だけを読む形に直して `fonts/dotgothic16/dotgothic16.css` にする（`url(./files/…woff2)` を `url("…woff2")` にし、woff の指定を消す）
+4. `python3 tools/build.py` を実行し、`THIRD_PARTY_LICENSES.md` の版と許諾文を直す
 
 ## 🖥️ OS のフォント
 

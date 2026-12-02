@@ -44,7 +44,7 @@
     <div class="ax-two">
       <div class="k-chat">
         <ol class="k-chat__log" id="js-chat-log" role="log" aria-label="倉庫の係との会話" tabindex="0"></ol>
-        <button class="k-btn k-btn--icon k-btn--sm k-chat__latest k-tip--up" type="button" id="js-chat-latest" aria-label="最新へ送る" data-tip="最新へ送る" hidden><span data-icon="line:arrow-down" class="k-icon--16"></span></button>
+        <button class="k-btn k-btn--icon k-btn--sm k-chat__latest k-tip--up" type="button" id="js-chat-latest" aria-label="最新へ送る" data-tip="最新へ送る" hidden><span data-icon="dot:arrow-down" class="k-icon--15"></span></button>
         <div class="k-chat__typing" id="js-chat-typing" aria-live="polite"></div>
         <form class="k-chat__form" id="js-chat-form">
           <label class="k-visually-hidden" for="js-chat-input">送る文</label>
@@ -77,10 +77,10 @@
     <dialog class="k-dialog k-zoom" id="js-zoom" aria-labelledby="js-zoom-h">
       <div class="k-zoom__bar">
         <h3 id="js-zoom-h">点検の流れの図</h3>
-        <button class="k-btn k-btn--icon k-btn--sm" type="button" id="js-zoom-out" aria-label="小さくする"><span data-icon="line:minus" class="k-icon--16"></span></button>
+        <button class="k-btn k-btn--icon k-btn--sm" type="button" id="js-zoom-out" aria-label="小さくする"><span data-icon="dot:minus" class="k-icon--15"></span></button>
         <button class="k-btn k-btn--sm k-zoom__pct" type="button" id="js-zoom-pct">100%</button>
-        <button class="k-btn k-btn--icon k-btn--sm" type="button" id="js-zoom-in" aria-label="大きくする"><span data-icon="line:plus" class="k-icon--16"></span></button>
-        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-zoom-close" aria-label="閉じる"><span data-icon="line:x" class="k-icon--16"></span></button>
+        <button class="k-btn k-btn--icon k-btn--sm" type="button" id="js-zoom-in" aria-label="大きくする"><span data-icon="dot:plus" class="k-icon--15"></span></button>
+        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-zoom-close" aria-label="閉じる"><span data-icon="dot:x" class="k-icon--15"></span></button>
       </div>
       <div class="k-zoom__stage ax-figure" id="js-zoom-stage"></div>
     </dialog>
@@ -91,7 +91,7 @@
     <div class="k-heading"><h2 id="batch-title">まとめて実行する操作の下見と結果</h2><span class="k-label">.k-batch</span></div>
     <p>下見 → 確認 → 実行 → 結果の順に進めます。下見は区分（作る・変える・飛ばす）ごとに件数を出し、飛ばすものには理由とどうすれば送れるかを書きます。送る前にその場の確認を出し、実行中は行ごとに状態を変えます。一部が断られたら WARNING の欄に件数と理由を出します。見出しの横の小さな表示は反映の状態です。</p>
     <div class="k-batch" id="js-batch">
-      <div class="sample-row"><button class="k-btn" type="button" id="js-batch-preview"><span data-icon="line:eye"></span>下見する</button><button class="k-syncmark is-none" type="button" id="js-batch-mark">未反映</button></div>
+      <div class="sample-row"><button class="k-btn" type="button" id="js-batch-preview"><span data-icon="dot:eye"></span>下見する</button><button class="k-syncmark is-none" type="button" id="js-batch-mark">未反映</button></div>
       <div id="js-batch-body" class="k-batch"></div>
     </div>
   </section>
@@ -105,8 +105,8 @@
         <span class="k-dot k-rec__time" id="js-rec-time">0:00</span>
         <span class="k-rec__state" id="js-rec-state" role="status">押すと録音を始めます</span>
         <div class="k-meter k-rec__level" id="js-rec-level" aria-hidden="true" hidden><div class="k-meter__track"><div class="k-meter__fill" id="js-rec-fill" style="width: 0%;"></div></div><span class="k-meter__value">LV</span></div>
-        <button class="k-btn k-btn--primary k-rec__btn" type="button" id="js-rec-btn" aria-label="録音を始める"><span data-icon="line:microphone"></span></button>
-        <button class="k-btn k-btn--ghost" type="button" id="js-rec-cancel" hidden><span data-icon="line:x" class="k-icon--16"></span>取り消す</button>
+        <button class="k-btn k-btn--primary k-rec__btn" type="button" id="js-rec-btn" aria-label="録音を始める"><span data-icon="dot:mic"></span></button>
+        <button class="k-btn k-btn--ghost" type="button" id="js-rec-cancel" hidden><span data-icon="dot:x" class="k-icon--15"></span>取り消す</button>
       </div>
       <div class="sample-stack">
         <label class="k-switch"><input type="checkbox" id="js-rec-offline"><span>送れない状態にする</span><span class="k-switch__state" id="js-rec-offline-state">OFF</span></label>
@@ -116,7 +116,7 @@
       </div>
     </div>
     <dialog class="k-dialog" id="js-rec-confirm" role="alertdialog" aria-labelledby="js-rec-confirm-h" aria-describedby="js-rec-confirm-d">
-      <div class="k-dialog__head"><span data-icon="line:warning-octagon"></span><h3 id="js-rec-confirm-h">録音を取り消しますか</h3></div>
+      <div class="k-dialog__head"><span data-icon="dot:octagon-alert"></span><h3 id="js-rec-confirm-h">録音を取り消しますか</h3></div>
       <div class="k-dialog__body"><p id="js-rec-confirm-d">録っている声を捨てます。元に戻せません。</p></div>
       <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>続ける</button><button class="k-btn k-btn--alert" type="button" id="js-rec-discard">捨てる</button></div>
     </dialog>
@@ -126,10 +126,10 @@
 <div class="k-dock" id="js-dock">
   <div class="k-dock__panel" id="js-dock-panel" role="region" aria-labelledby="js-dock-h" hidden>
     <button class="k-corner" type="button" id="js-dock-corner" aria-label="パネルの大きさを変える" title="ドラッグか矢印キーで大きさを変える。ダブルクリックで既定に戻す"></button>
-    <div class="k-dock__head"><h3 id="js-dock-h">メモ</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-dock-fold" aria-label="畳む" data-tip="畳む"><span data-icon="line:minus" class="k-icon--16"></span></button></div>
+    <div class="k-dock__head"><h3 id="js-dock-h">メモ</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-dock-fold" aria-label="畳む" data-tip="畳む"><span data-icon="dot:minus" class="k-icon--15"></span></button></div>
     <div class="k-dock__body"><p class="k-muted" id="js-dock-news-text" style="font-size: 13px;">新しい話はありません。</p><label class="k-visually-hidden" for="js-dock-memo">メモ</label><textarea class="k-textarea" id="js-dock-memo" placeholder="書き留めること"></textarea></div>
   </div>
-  <button class="k-btn k-dock__open" type="button" id="js-dock-open" aria-expanded="false" aria-controls="js-dock-panel" aria-label="メモを開く"><span data-icon="line:chat-text"></span></button>
+  <button class="k-btn k-dock__open" type="button" id="js-dock-open" aria-expanded="false" aria-controls="js-dock-panel" aria-label="メモを開く"><span data-icon="dot:message-square-text"></span></button>
 </div>
 <script>
 (() => {
@@ -150,7 +150,7 @@
   const near_bottom = () => log.scrollHeight - log.scrollTop - log.clientHeight <= 48;
   const draw_chat = (force_bottom) => {
     const stick = force_bottom || near_bottom();
-    log.innerHTML = msgs.map((m, i) => `<li class="k-chat__msg${m.mine ? ' is-mine' : ''}${m.failed ? ' is-failed' : ''}"><span class="k-visually-hidden">${m.mine ? '自分' : '倉庫の係'}: </span><span class="k-chat__bubble">${escape_html(m.text)}</span><time>${m.at}</time>${m.failed ? `<span class="k-chat__fail" role="alert"><span data-icon="line:warning-octagon" class="k-icon--16"></span>送れませんでした<button class="k-btn k-btn--ghost k-btn--sm" type="button" data-retry="${i}">もう一度送る</button></span>` : ''}</li>`).join('');
+    log.innerHTML = msgs.map((m, i) => `<li class="k-chat__msg${m.mine ? ' is-mine' : ''}${m.failed ? ' is-failed' : ''}"><span class="k-visually-hidden">${m.mine ? '自分' : '倉庫の係'}: </span><span class="k-chat__bubble">${escape_html(m.text)}</span><time>${m.at}</time>${m.failed ? `<span class="k-chat__fail" role="alert"><span data-icon="dot:octagon-alert" class="k-icon--15"></span>送れませんでした<button class="k-btn k-btn--ghost k-btn--sm" type="button" data-retry="${i}">もう一度送る</button></span>` : ''}</li>`).join('');
     fill_icons(log);
     if (stick) log.scrollTop = log.scrollHeight;
     latest.hidden = near_bottom();
@@ -294,7 +294,7 @@
         set_row(no, no === '#132' ? 'ng' : 'done');
         if (i === nos.length - 1) {
           $('js-batch-preview').disabled = false;
-          bbody.insertAdjacentHTML('beforeend', `<div class="k-notice k-role-warning" role="status"><span data-icon="line:warning"></span><span class="k-notice__title">Warning</span><span class="k-notice__body">3 件のうち 2 件を送りました。1 件は断られました。<ul style="margin: 4px 0 0; padding-left: 24px; font-size: 13px;"><li>#132: 送った先に同じ名前の作業があります</li></ul></span></div>`);
+          bbody.insertAdjacentHTML('beforeend', `<div class="k-notice k-role-warning" role="status"><span data-icon="dot:triangle-alert"></span><span class="k-notice__title">Warning</span><span class="k-notice__body">3 件のうち 2 件を送りました。1 件は断られました。<ul style="margin: 4px 0 0; padding-left: 24px; font-size: 13px;"><li>#132: 送った先に同じ名前の作業があります</li></ul></span></div>`);
           fill_icons(bbody);
           mark.className = 'k-syncmark k-role-success'; mark.textContent = `反映済み ${hhmm(new Date())}`;
         }
@@ -308,12 +308,12 @@
   let mode = 'idle', sec = 0, tick = 0, pending = [];
   const set_btn = (icon, label, cls) => {
     rec_btn.className = `k-btn k-rec__btn ${cls}`;
-    rec_btn.innerHTML = icon ? `<span data-icon="line:${icon}"></span>` : '<span class="k-loader" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+    rec_btn.innerHTML = icon ? `<span data-icon="dot:${icon}"></span>` : '<span class="k-loader" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
     rec_btn.setAttribute('aria-label', label); fill_icons(rec_btn);
   };
   const fmt = (s) => (s >= 3600 ? `${Math.floor(s / 3600)}:${String(Math.floor(s / 60) % 60).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
   const draw_pending = () => {
-    $('js-rec-pending').innerHTML = pending.map((p, i) => `<li><span><span class="k-num">${p.at}</span>・${fmt(p.sec)}</span><span class="k-num k-muted" style="font-size: 12px;">${p.id}</span><button class="k-btn k-btn--sm" type="button" data-resend="${i}"><span data-icon="line:arrow-clockwise" class="k-icon--16"></span>送り直す</button></li>`).join('');
+    $('js-rec-pending').innerHTML = pending.map((p, i) => `<li><span><span class="k-num">${p.at}</span>・${fmt(p.sec)}</span><span class="k-num k-muted" style="font-size: 12px;">${p.id}</span><button class="k-btn k-btn--sm" type="button" data-resend="${i}"><span data-icon="dot:rotate-cw" class="k-icon--15"></span>送り直す</button></li>`).join('');
     fill_icons($('js-rec-pending'));
     $('js-rec-none').hidden = pending.length > 0;
   };
@@ -325,14 +325,14 @@
   }, 700);
   const to_idle = (msg) => {
     mode = 'idle'; sec = 0; rec_time.textContent = '0:00'; rec_state.textContent = msg;
-    set_btn('microphone', '録音を始める', 'k-btn--primary');
+    set_btn('mic', '録音を始める', 'k-btn--primary');
     // 送り終えた直後の 1 秒は押せなくする
     rec_btn.disabled = true; setTimeout(() => { rec_btn.disabled = false; }, 1000);
   };
   rec_btn.addEventListener('click', () => {
     if (mode === 'idle') {
       mode = 'rec'; sec = 0; rec_state.textContent = '録音中';
-      set_btn('stop', '録音を止めて送る', 'k-btn--alert');
+      set_btn('square', '録音を止めて送る', 'k-btn--alert');
       cancel.hidden = false; level_el.hidden = false;
       tick = setInterval(() => { sec += 1; rec_time.textContent = fmt(sec); }, 1000);
       level_el.dataset.timer = setInterval(() => { $('js-rec-fill').style.width = `${20 + Math.floor(Math.random() * 6) * 12}%`; }, 250);

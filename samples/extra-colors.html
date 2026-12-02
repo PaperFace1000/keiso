@@ -64,9 +64,9 @@
       <div class="sample-row" id="js-marks"></div>
       <span class="sample-caption">淡い版・色なし・順位の印</span>
       <div class="sample-row">
-        <span class="k-catmark k-catmark--soft" data-extra-color="blue" aria-hidden="true"><span data-icon="line:cube"></span></span><span>設備</span>
-        <span class="k-catmark k-catmark--soft" data-extra-color="ochre" aria-hidden="true"><span data-icon="line:archive"></span></span><span>倉庫</span>
-        <span class="k-catmark" aria-hidden="true"><span data-icon="line:tag"></span></span><span>分類なし</span>
+        <span class="k-catmark k-catmark--soft" data-extra-color="blue" aria-hidden="true"><span data-icon="dot:box"></span></span><span>設備</span>
+        <span class="k-catmark k-catmark--soft" data-extra-color="ochre" aria-hidden="true"><span data-icon="dot:archive"></span></span><span>倉庫</span>
+        <span class="k-catmark" aria-hidden="true"><span data-icon="dot:tag"></span></span><span>分類なし</span>
         <span class="k-catmark k-catmark--lg" data-extra-color="teal">1</span><span class="k-catmark k-catmark--lg" data-extra-color="teal">2</span><span class="k-catmark k-catmark--lg k-catmark--soft" data-extra-color="teal">3</span>
       </div>
     </div>
@@ -90,7 +90,7 @@
   document.querySelectorAll('[data-compare]').forEach((grid) => {
     grid.innerHTML = COLORS.map(([key, label]) => `<div class="compare__row" data-extra-color="${key}"><span class="k-cellrow__key" style="margin: 0; padding: 4px 8px; border-radius: var(--radius-sm); align-self: auto; min-width: 5.5em;">${key}</span><span class="k-catbadge"><span class="k-swatch-dot" aria-hidden="true"></span><span>${label}</span></span></div>`).join('');
   });
-  document.getElementById('js-marks').innerHTML = COLORS.map(([key, label]) => `<span class="sample-row" style="gap: 6px;"><span class="k-catmark" data-extra-color="${key}" aria-hidden="true"><span data-icon="line:folder"></span></span><span style="font-size: 13px;">${label}</span></span>`).join('');
+  document.getElementById('js-marks').innerHTML = COLORS.map(([key, label]) => `<span class="sample-row" style="gap: 6px;"><span class="k-catmark" data-extra-color="${key}" aria-hidden="true"><span data-icon="dot:folder"></span></span><span style="font-size: 13px;">${label}</span></span>`).join('');
   window.keiso_sample.fill_icons(document.getElementById('js-marks'));
   document.getElementById('js-tags').innerHTML = COLORS.map(([key, label]) => `<span class="k-tag" data-extra-color="${key}">${key}</span>`).join('');
 })();

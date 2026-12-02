@@ -36,7 +36,7 @@
     <div class="k-periodbar">
       <div class="k-periodbar__title"><strong>2026-11-26 THU</strong><span class="k-periodbar__sub">今日</span></div>
       <div class="k-segment" role="group" aria-label="刻み" id="js-step"><button type="button" data-step="30">30 min</button><button type="button" data-step="15">15 min</button><button type="button" data-step="5">5 min</button></div>
-      <button class="k-btn k-btn--sm" type="button" id="js-day-add"><span data-icon="line:plus" class="k-icon--16"></span>作る</button>
+      <button class="k-btn k-btn--sm" type="button" id="js-day-add"><span data-icon="dot:plus" class="k-icon--15"></span>作る</button>
     </div>
     <div class="k-daygrid" id="js-day"><div class="k-daygrid__inner" id="js-day-inner"><div class="k-daygrid__scale" aria-hidden="true" id="js-day-scale"></div><div class="k-daygrid__col" role="group" aria-label="2026-11-26 の予定" id="js-day-col"></div></div></div>
     <p class="wx-live" id="js-day-live" aria-live="polite"></p>
@@ -56,7 +56,7 @@
     <div class="k-heading"><h2 id="panes-title">一覧・中身・補助の 3 ペインと、上に残る帯</h2><span class="k-label">.k-panes / .k-stickybar</span></div>
     <p>左の一覧で選んだものを真ん中に出し、右に補助（メモ）を置きます。一覧は見出しのボタンか <kbd>[</kbd> で 44px の帯に畳みます。補助の幅は間のつまみで変えます（左へ引くと広がる。280〜720px）。中身の上の帯は送っても残り、今押せない操作は隠さずに押せない形にします。899px 以下は 1 ペインにし、選ぶと「中身・補助」のタブと「一覧へ戻る」を出します。</p>
     <div class="k-panes" id="js-panes">
-      <div class="k-panes__bar"><button class="k-btn k-btn--ghost k-btn--sm" type="button" data-back><span data-icon="line:arrow-left" class="k-icon--16"></span>一覧へ戻る</button>
+      <div class="k-panes__bar"><button class="k-btn k-btn--ghost k-btn--sm" type="button" data-back><span data-icon="dot:arrow-left" class="k-icon--15"></span>一覧へ戻る</button>
         <div class="k-tabs k-panes__tabs" role="tablist" aria-label="表示"><button type="button" role="tab" aria-selected="true" data-tab="main" aria-controls="js-panes-main">中身</button><button type="button" role="tab" aria-selected="false" data-tab="aside" aria-controls="js-panes-aside" tabindex="-1">補助</button></div></div>
       <div class="k-pane k-pane--list" id="js-panes-list"></div>
       <div class="k-pane k-pane--main" id="js-panes-main" tabindex="-1"></div>
@@ -74,7 +74,7 @@
         <span class="k-editsplit__state" id="js-ed-state" role="status">保存済み（09:12）</span>
         <span class="k-label">Preview</span>
         <div class="k-segment" role="group" aria-label="仕上がりの位置" id="js-ed-pos"><button type="button" data-pos="left">Left</button><button type="button" data-pos="right" aria-pressed="true">Right</button><button type="button" data-pos="none">Off</button></div>
-        <button class="k-btn k-btn--primary k-btn--sm" type="button" id="js-ed-save" disabled><span data-icon="line:floppy-disk" class="k-icon--16"></span>保存</button>
+        <button class="k-btn k-btn--primary k-btn--sm" type="button" id="js-ed-save" disabled><span data-icon="dot:save" class="k-icon--15"></span>保存</button>
       </div>
       <div class="k-editsplit__cols" id="js-ed-cols">
         <div class="k-field"><label class="k-visually-hidden" for="js-ed-in">本文</label><textarea class="k-textarea k-editsplit__in" id="js-ed-in">## 月の点検の手引き
@@ -254,7 +254,7 @@
 
   // ══ ダッシュボード ══
   const SECTIONS = {
-    today: ['tray', '今日の要約', '<ul class="wx-rows"><li>点検 3 件のうち 1 件が済み</li><li>期日を過ぎた作業が 1 件</li></ul>'],
+    today: ['inbox', '今日の要約', '<ul class="wx-rows"><li>点検 3 件のうち 1 件が済み</li><li>期日を過ぎた作業が 1 件</li></ul>'],
     alerts: ['bell', '知らせ', '<ul class="wx-rows"><li>倉庫 B の湿度が上限に近い</li></ul>'],
     stock: ['database', '在庫', '<p class="k-muted" style="font-size: 13px;">棚 42 か所・差 2 件</p>'],
     temp: ['cpu', '温度', '<p class="k-num">倉庫 A 18.2°C</p>'],
@@ -268,8 +268,8 @@
   const find = (id) => { for (let c = 0; c < board.cols.length; c += 1) { const i = board.cols[c].findIndex((s) => s.id === id); if (i >= 0) return [c, i]; } return null; };
   const section_html = (s, can_move) => {
     const [icon, title, body] = SECTIONS[s.id];
-    return `<div class="k-panel k-section${s.half ? ' is-half' : ''}" data-sec="${s.id}">${can_move ? `<button class="k-btn k-board__grip" type="button" draggable="true" data-grip="${s.id}" aria-haspopup="menu" aria-expanded="false" aria-label="${title}を動かす"><span data-icon="line:dots-six-vertical"></span></button>` : ''}
-      <div class="k-section__head"><span data-icon="line:${icon}"></span><h3>${title}</h3></div>${body}</div>`;
+    return `<div class="k-panel k-section${s.half ? ' is-half' : ''}" data-sec="${s.id}">${can_move ? `<button class="k-btn k-board__grip" type="button" draggable="true" data-grip="${s.id}" aria-haspopup="menu" aria-expanded="false" aria-label="${title}を動かす"><span data-icon="dot:grip-vertical"></span></button>` : ''}
+      <div class="k-section__head"><span data-icon="dot:${icon}"></span><h3>${title}</h3></div>${body}</div>`;
   };
   const pair = (list) => { const out = list.map((s) => ({ ...s, paired: false })); for (let i = 0; i < out.length - 1; i += 1) { if (out[i].half && out[i + 1].half) { out[i].paired = out[i + 1].paired = true; i += 1; } } return out; };
   const col_html = (list, can_move, flex) => `<div class="k-board__col" style="flex: ${flex};">${pair(list).map((s) => section_html(s, can_move).replace('k-section', `k-section${s.paired ? ' is-paired' : ''}`)).join('')}</div>`;
@@ -304,8 +304,8 @@
     if (!g) return;
     menu_id = g.dataset.grip; menu_btn = g;
     const [c, i] = find(menu_id), s = board.cols[c][i];
-    const acts = [['up', 'arrow-up', '上へ', i === 0], ['down', 'arrow-down', '下へ', i === board.cols[c].length - 1], ['left', 'arrow-left', '左の列へ', c === 0], ['right', 'arrow-right', '右の列へ', c === 2], ['half', 'sidebar', s.half ? '全幅にする' : '半分の幅にする', false]];
-    bmenu.innerHTML = acts.map(([k, ic, t, off]) => `<button class="k-option" type="button" role="menuitem" tabindex="-1" data-act="${k}" aria-disabled="${off}"><span data-icon="line:${ic}"></span><span class="k-option__main">${t}</span></button>`).join('');
+    const acts = [['up', 'arrow-up', '上へ', i === 0], ['down', 'arrow-down', '下へ', i === board.cols[c].length - 1], ['left', 'arrow-left', '左の列へ', c === 0], ['right', 'arrow-right', '右の列へ', c === 2], ['half', 'panel-left', s.half ? '全幅にする' : '半分の幅にする', false]];
+    bmenu.innerHTML = acts.map(([k, ic, t, off]) => `<button class="k-option" type="button" role="menuitem" tabindex="-1" data-act="${k}" aria-disabled="${off}"><span data-icon="dot:${ic}"></span><span class="k-option__main">${t}</span></button>`).join('');
     fill_icons(bmenu);
     g.closest('.k-section').append(bmenu);
     bmenu.style.top = '12px'; bmenu.style.left = 'calc(50% - 6rem)';
@@ -397,8 +397,8 @@
   const draw_list = () => {
     panes.classList.toggle('is-folded', folded);
     plist.innerHTML = folded
-      ? `<div class="k-pane__fold"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-pane__foldbtn" type="button" aria-expanded="false" aria-controls="js-panes-list" aria-label="一覧を開く" title="一覧を開く（[）"><span data-icon="line:caret-right" class="k-icon--16"></span></button><span class="k-pane__fold-count">${ITEMS.length} 件</span></div>`
-      : `<div class="k-pane__head"><span class="k-label">Tasks ${ITEMS.length}</span><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-pane__foldbtn" type="button" aria-expanded="true" aria-controls="js-panes-list" aria-label="一覧を畳む" title="一覧を畳む（[）"><span data-icon="line:caret-left" class="k-icon--16"></span></button></div>
+      ? `<div class="k-pane__fold"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-pane__foldbtn" type="button" aria-expanded="false" aria-controls="js-panes-list" aria-label="一覧を開く" title="一覧を開く（[）"><span data-icon="dot:chevron-right" class="k-icon--15"></span></button><span class="k-pane__fold-count">${ITEMS.length} 件</span></div>`
+      : `<div class="k-pane__head"><span class="k-label">Tasks ${ITEMS.length}</span><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-pane__foldbtn" type="button" aria-expanded="true" aria-controls="js-panes-list" aria-label="一覧を畳む" title="一覧を畳む（[）"><span data-icon="dot:chevron-left" class="k-icon--15"></span></button></div>
         <ul class="k-list" role="listbox" aria-label="作業" tabindex="0" aria-activedescendant="js-pi-${current}">${ITEMS.map(([no, t, , st], i) => `<li><div class="k-row" id="js-pi-${i}" role="option" aria-selected="${i === current}"><span class="k-row__main"><span class="k-row__title">${t}</span><span class="k-row__meta">${no}・${st}</span></span></div></li>`).join('')}</ul>`;
     fill_icons(plist);
   };
@@ -407,7 +407,7 @@
     const done = st === 'Done';
     pmain.innerHTML = `<div class="k-stickybar"><h3><span class="k-num">${no}</span>${t}</h3><span class="k-badge${role ? ` k-role-${role}` : ' k-badge--none'}">${st}</span>
         <div class="k-stickybar__actions"><button class="k-btn k-btn--sm" type="button" data-hold ${done ? 'disabled title="済んだ作業は保留にできません"' : ''}>${held ? '再開' : '保留'}</button><button class="k-btn k-btn--primary k-btn--sm" type="button" ${done ? 'disabled title="もう済んでいます"' : ''}>済みにする</button></div>
-        <div class="k-stickybar__nav"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-go="-1" aria-label="前の項目へ" ${current === 0 ? 'disabled' : ''}><span data-icon="line:arrow-up" class="k-icon--16"></span></button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-go="1" aria-label="次の項目へ" ${current === ITEMS.length - 1 ? 'disabled' : ''}><span data-icon="line:arrow-down" class="k-icon--16"></span></button></div>
+        <div class="k-stickybar__nav"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-go="-1" aria-label="前の項目へ" ${current === 0 ? 'disabled' : ''}><span data-icon="dot:arrow-up" class="k-icon--15"></span></button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-go="1" aria-label="次の項目へ" ${current === ITEMS.length - 1 ? 'disabled' : ''}><span data-icon="dot:arrow-down" class="k-icon--15"></span></button></div>
         ${done ? '<p class="k-stickybar__note">済んだ作業なので、保留と「済みにする」は押せません。</p>' : ''}</div>
       ${Array.from({ length: 16 }, (_, i) => `<p style="font-size: 14px; margin-top: 12px;">${i + 1}. 手順の説明がここに続きます。中身を送っても、上の帯は残ります。</p>`).join('')}`;
     fill_icons(pmain); pmain.scrollTop = 0;

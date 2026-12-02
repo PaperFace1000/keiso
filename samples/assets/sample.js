@@ -76,7 +76,7 @@
     header.className = 'k-header';
     header.innerHTML = `
       <div class="k-header__inner sample-header">
-        <a class="k-logo" href="index.html"><span data-icon="solid:keiso"></span>keiso</a>
+        <a class="k-logo" href="index.html"><span data-icon="dot:cpu"></span>keiso</a>
         <nav class="k-nav" aria-label="見本">${nav_links}</nav>
         <div class="k-segment sample-themes" role="group" aria-label="テーマ">${theme_buttons}</div>
       </div>`;
@@ -168,11 +168,11 @@
       button.classList.toggle('is-done', ok);
       button.classList.toggle('is-failed', !ok);
       label.textContent = ok ? 'コピーした' : 'コピーできなかった';
-      icon.innerHTML = icon_svg(ok ? 'line:check' : 'line:warning');
+      icon.innerHTML = icon_svg(ok ? 'dot:check' : 'dot:triangle-alert');
       timer = setTimeout(() => {
         button.classList.remove('is-done', 'is-failed');
         label.textContent = initial;
-        icon.innerHTML = icon_svg('line:copy');
+        icon.innerHTML = icon_svg('dot:copy');
       }, 1500);
     };
     button.addEventListener('click', () => {

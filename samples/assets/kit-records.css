@@ -5,14 +5,14 @@
 /* ── 欄（見出し・件数・更新の時刻と、読み込み中・失敗・空） ─────── */
 .k-section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); align-content: start; min-width: 0; }
 .k-section__head { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; padding-bottom: var(--space-2); border-bottom: var(--line) solid var(--color-border); }
-.k-section__head h3 { font-size: 16px; font-weight: 700; }
+.k-section__head h3 { font-size: 16px; }
 .k-section__head > .k-icon { color: var(--color-muted); }
 .k-section__time { margin-left: auto; font: 12px/1 var(--font-mono); color: var(--color-muted); }
 .k-section__state { display: flex; align-items: center; gap: var(--space-2); font-size: 13px; color: var(--color-muted); padding: var(--space-2) 0; }
 .k-section .k-list { border-top: 0; }
 /* 欄の中の小さい空の表示（枠なし、ボタンなし） */
 .k-empty--sm { border: 0; padding: var(--space-5) var(--space-4); gap: var(--space-2); font-size: 13px; }
-.k-empty--sm .k-icon { width: 32px; height: 32px; }
+.k-empty--sm .k-icon { width: 30px; height: 30px; }
 
 /* ── 分類の色のマスの行 ──────────────────── */
 /* 行の左のマスだけを分類の色で塗る。塗りは分類の色を反転させ（地が文字の色、文字が地の色）、比 4.5 以上を保つ */
@@ -24,7 +24,7 @@
   border-right: var(--line) solid var(--extra-text, var(--color-border));
   border-radius: calc(var(--radius) - 1px) 0 0 calc(var(--radius) - 1px);
 }
-.k-cellrow__key .k-icon { width: 16px; height: 16px; }
+.k-cellrow__key .k-icon { width: 15px; height: 15px; }
 .k-cellrow__main { flex: 1; min-width: 0; display: grid; gap: 2px; }
 .k-cellrow__title { font-size: 14px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .k-cellrow__meta { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; font-size: 12px; color: var(--color-muted); }
@@ -34,7 +34,7 @@
 /* ── 期日の印 ─────────────────────────── */
 .k-due { display: inline-grid; gap: 2px; font: 13px/1.2 var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--k-role, var(--color-muted)); }
 .k-due__date { display: inline-flex; align-items: center; gap: var(--space-1); }
-.k-due__date .k-icon { width: 16px; height: 16px; }
+.k-due__date .k-icon { width: 15px; height: 15px; }
 .k-due__rest { font: 12px/1.2 var(--font-sans); }
 .k-due.k-role-alert, .k-due.k-role-warning { font-weight: 600; }
 
@@ -109,7 +109,7 @@ body.is-reordering, body.is-reordering * { cursor: grabbing !important; user-sel
 .k-copylist li::before { content: counter(copy, decimal-leading-zero); font: 11px/1 var(--font-mono); color: var(--color-muted); }
 .k-copylist code { flex: 1; min-width: 0; font-size: 13.5px; overflow-wrap: anywhere; }
 .k-copy { font-size: 12px; color: var(--color-muted); }
-.k-copy .k-icon { width: 14px; height: 14px; }
+.k-copy .k-icon { width: 15px; height: 15px; }
 .k-copy.is-done { color: var(--color-success); }
 .k-copy.is-failed { color: var(--color-alert); }
 

@@ -41,18 +41,18 @@
     <p>リンクにアイコンを添えておき、599px 以下では文言を隠してアイコンだけにします（名前は <code>aria-label</code> と <code>title</code> に残します）。それでも入りきらないリンクは、右の操作に重ねず、リンクの並びの中だけ横にスクロールします。</p>
     <div class="nx-header">
       <div class="k-header__inner">
-        <a class="k-logo" href="#header-title"><span data-icon="solid:keiso"></span>keiso</a>
+        <a class="k-logo" href="#header-title"><span data-icon="dot:cpu"></span>keiso</a>
         <nav class="k-nav k-nav--icons" aria-label="主なページ">
-          <a href="#header-title" aria-current="page" aria-label="概要" title="概要"><span data-icon="line:house"></span><span class="k-nav__text">Home</span></a>
-          <a href="#header-title" aria-label="作業の一覧" title="作業の一覧"><span data-icon="line:list"></span><span class="k-nav__text">Tasks</span></a>
-          <a href="#header-title" aria-label="予定" title="予定"><span data-icon="line:calendar"></span><span class="k-nav__text">Plan</span></a>
-          <a href="#header-title" aria-label="記録" title="記録"><span data-icon="line:file-text"></span><span class="k-nav__text">Notes</span></a>
-          <a href="#header-title" aria-label="在庫の台帳" title="在庫の台帳"><span data-icon="line:database"></span><span class="k-nav__text">Stock</span></a>
-          <a href="#header-title" aria-label="知らせ" title="知らせ"><span data-icon="line:bell"></span><span class="k-nav__text">Alerts</span></a>
+          <a href="#header-title" aria-current="page" aria-label="概要" title="概要"><span data-icon="dot:house"></span><span class="k-nav__text">Home</span></a>
+          <a href="#header-title" aria-label="作業の一覧" title="作業の一覧"><span data-icon="dot:menu"></span><span class="k-nav__text">Tasks</span></a>
+          <a href="#header-title" aria-label="予定" title="予定"><span data-icon="dot:calendar"></span><span class="k-nav__text">Plan</span></a>
+          <a href="#header-title" aria-label="記録" title="記録"><span data-icon="dot:file-text"></span><span class="k-nav__text">Notes</span></a>
+          <a href="#header-title" aria-label="在庫の台帳" title="在庫の台帳"><span data-icon="dot:database"></span><span class="k-nav__text">Stock</span></a>
+          <a href="#header-title" aria-label="知らせ" title="知らせ"><span data-icon="dot:bell"></span><span class="k-nav__text">Alerts</span></a>
         </nav>
         <div class="k-header__actions">
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="探す" title="探す"><span class="k-icon--16" data-icon="line:magnifying-glass"></span></button>
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="ユーザーのメニュー" title="ユーザーのメニュー"><span class="k-icon--16" data-icon="line:user-circle"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="探す" title="探す"><span class="k-icon--15" data-icon="dot:search"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" aria-label="ユーザーのメニュー" title="ユーザーのメニュー"><span class="k-icon--15" data-icon="dot:circle-user"></span></button>
         </div>
       </div>
     </div>
@@ -64,13 +64,13 @@
     <p>今のページがどの階層のどこかを、本文の先頭、ページの見出しの上に出します。区切りは右向きの線の矢印で、文字の <code>/</code> や <code>&gt;</code> は使いません。今いるページはリンクにせず太くし、<code>aria-current="page"</code> を付けます。折り返し、横には送りません。4 階層を超えたら、間を <code>…</code> にまとめて先頭と末尾の 2 つずつを残します。1 階層目でも出します（出したり消したりすると本文の位置が動くため）。</p>
     <div class="k-panel sample-stack">
       <nav class="k-crumbs" aria-label="パンくず"><ol>
-        <li><a href="#crumb-title"><span data-icon="line:house"></span>ホーム</a></li>
+        <li><a href="#crumb-title"><span data-icon="dot:house"></span>ホーム</a></li>
         <li><a href="#crumb-title"><span class="k-crumbs__text">倉庫</span></a></li>
         <li><a href="#crumb-title"><span class="k-crumbs__text">倉庫 B</span></a></li>
         <li><span aria-current="page"><span class="k-crumbs__text">11 月の棚卸し</span></span></li>
       </ol></nav>
       <nav class="k-crumbs" aria-label="パンくず（長い例）"><ol>
-        <li><a href="#crumb-title"><span data-icon="line:house"></span>ホーム</a></li>
+        <li><a href="#crumb-title"><span data-icon="dot:house"></span>ホーム</a></li>
         <li><a href="#crumb-title"><span class="k-crumbs__text">記録</span></a></li>
         <li><span class="k-crumbs__gap" title="2026 年・11 月">…</span></li>
         <li><a href="#crumb-title" title="倉庫 B の上の段の箱をすべて数え直した記録"><span class="k-crumbs__text">倉庫 B の上の段の箱をすべて数え直した記録</span></a></li>
@@ -85,8 +85,8 @@
     <p>サイドバーの右端のつまみをドラッグするか、フォーカスして ←→（Shift で 4 倍）・Home・End で幅を 200〜560px（枠の幅の半分まで）に変えます。ダブルクリックで 280px に戻し、幅は保存します。899px 以下では左から出る引き出しにし、幕・Esc・ページを選んだときに閉じます。ツリーの行は深さごとに 14px 下げ、ページは「ファイル名・最初の見出し」の 2 段、フォルダの「+」はなぞったときとフォーカスがあるときだけ出します。</p>
     <div class="nx-frame">
       <div class="nx-bar">
-        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-drawer-toggle" type="button" id="js-drawer-btn" aria-expanded="false" aria-controls="js-sidebar" aria-label="記録の一覧を開く"><span class="k-icon--16" data-icon="line:list"></span></button>
-        <span class="k-logo"><span data-icon="solid:keiso"></span>keiso</span>
+        <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-drawer-toggle" type="button" id="js-drawer-btn" aria-expanded="false" aria-controls="js-sidebar" aria-label="記録の一覧を開く"><span class="k-icon--15" data-icon="dot:menu"></span></button>
+        <span class="k-logo"><span data-icon="dot:cpu"></span>keiso</span>
         <span class="k-label" style="margin-left: auto;" id="js-side-width"></span>
       </div>
       <div class="k-shell" id="js-shell">
@@ -108,10 +108,10 @@
     <p>←→ で移り、Home・End で端へ（選んだタブだけが Tab で止まります）。選んだタブは URL に残し（<code>?tab=</code>）、読み込み直しても同じタブを開きます。小さいタブは横の欄の中の切り替えに使い、帯の幅が 480px 以下ならアイコンを外します。入りきらないときは帯の中だけ横にスクロールします。</p>
     <div class="k-panel" style="display: grid;">
       <div class="k-tabs" role="tablist" aria-label="点検の表示" data-tabs data-url-key="tab">
-        <button type="button" role="tab" id="js-tab-overview" aria-controls="js-tp-overview" data-key="overview"><span data-icon="line:house"></span>Overview</button>
-        <button type="button" role="tab" id="js-tab-tasks" aria-controls="js-tp-tasks" data-key="tasks"><span data-icon="line:list"></span>Tasks <span class="k-count">12</span></button>
-        <button type="button" role="tab" id="js-tab-history" aria-controls="js-tp-history" data-key="history"><span data-icon="line:clock-counter-clockwise"></span>History</button>
-        <button type="button" role="tab" id="js-tab-settings" aria-controls="js-tp-settings" data-key="settings"><span data-icon="line:gear-six"></span>Settings</button>
+        <button type="button" role="tab" id="js-tab-overview" aria-controls="js-tp-overview" data-key="overview"><span data-icon="dot:house"></span>Overview</button>
+        <button type="button" role="tab" id="js-tab-tasks" aria-controls="js-tp-tasks" data-key="tasks"><span data-icon="dot:menu"></span>Tasks <span class="k-count">12</span></button>
+        <button type="button" role="tab" id="js-tab-history" aria-controls="js-tp-history" data-key="history"><span data-icon="dot:rotate-ccw"></span>History</button>
+        <button type="button" role="tab" id="js-tab-settings" aria-controls="js-tp-settings" data-key="settings"><span data-icon="dot:settings"></span>Settings</button>
       </div>
       <div class="k-tabpanel" role="tabpanel" id="js-tp-overview" aria-labelledby="js-tab-overview" tabindex="0">週次の点検の概要。倉庫 B の在庫の確認は 3 件が残っています。</div>
       <div class="k-tabpanel" role="tabpanel" id="js-tp-tasks" aria-labelledby="js-tab-tasks" tabindex="0" hidden>今週の作業は 12 件。期日を過ぎたものが 1 件あります。</div>
@@ -122,10 +122,10 @@
       <div class="k-panel nx-tabs-wide" style="display: grid; padding-inline: var(--space-2);">
         <span class="sample-caption" style="padding: 0 var(--space-2) var(--space-2);">小さいタブ（帯が広い）</span>
         <div class="k-tabs k-tabs--sm" role="tablist" aria-label="倉庫 B の記録" data-tabs>
-          <button type="button" role="tab" id="js-tab-s1" aria-controls="js-tp-s1"><span data-icon="line:clipboard-text"></span>Notes</button>
-          <button type="button" role="tab" id="js-tab-s2" aria-controls="js-tp-s2"><span data-icon="line:image"></span>Photos</button>
-          <button type="button" role="tab" id="js-tab-s3" aria-controls="js-tp-s3"><span data-icon="line:chat-text"></span>Comments</button>
-          <button type="button" role="tab" id="js-tab-s4" aria-controls="js-tp-s4"><span data-icon="line:clock"></span>Log</button>
+          <button type="button" role="tab" id="js-tab-s1" aria-controls="js-tp-s1"><span data-icon="dot:clipboard-list"></span>Notes</button>
+          <button type="button" role="tab" id="js-tab-s2" aria-controls="js-tp-s2"><span data-icon="dot:image"></span>Photos</button>
+          <button type="button" role="tab" id="js-tab-s3" aria-controls="js-tp-s3"><span data-icon="dot:message-square-text"></span>Comments</button>
+          <button type="button" role="tab" id="js-tab-s4" aria-controls="js-tp-s4"><span data-icon="dot:clock"></span>Log</button>
         </div>
         <div class="k-tabpanel" role="tabpanel" id="js-tp-s1" aria-labelledby="js-tab-s1" tabindex="0" style="padding-inline: var(--space-2);">帳簿との差は 2 件。</div>
         <div class="k-tabpanel" role="tabpanel" id="js-tp-s2" aria-labelledby="js-tab-s2" tabindex="0" hidden style="padding-inline: var(--space-2);">写真は 4 枚。</div>
@@ -135,11 +135,11 @@
       <div class="k-panel nx-tabs-narrow" style="display: grid; padding-inline: var(--space-2);">
         <span class="sample-caption" style="padding: 0 var(--space-2) var(--space-2);">小さいタブ（480px 以下でアイコンを外す）</span>
         <div class="k-tabs k-tabs--sm" role="tablist" aria-label="空調の記録" data-tabs>
-          <button type="button" role="tab" id="js-tab-n1" aria-controls="js-tp-n1"><span data-icon="line:clipboard-text"></span>Notes</button>
-          <button type="button" role="tab" id="js-tab-n2" aria-controls="js-tp-n2"><span data-icon="line:image"></span>Photos</button>
-          <button type="button" role="tab" id="js-tab-n3" aria-controls="js-tp-n3"><span data-icon="line:chat-text"></span>Comments</button>
-          <button type="button" role="tab" id="js-tab-n4" aria-controls="js-tp-n4"><span data-icon="line:clock"></span>Log</button>
-          <button type="button" role="tab" id="js-tab-n5" aria-controls="js-tp-n5"><span data-icon="line:gear-six"></span>Settings</button>
+          <button type="button" role="tab" id="js-tab-n1" aria-controls="js-tp-n1"><span data-icon="dot:clipboard-list"></span>Notes</button>
+          <button type="button" role="tab" id="js-tab-n2" aria-controls="js-tp-n2"><span data-icon="dot:image"></span>Photos</button>
+          <button type="button" role="tab" id="js-tab-n3" aria-controls="js-tp-n3"><span data-icon="dot:message-square-text"></span>Comments</button>
+          <button type="button" role="tab" id="js-tab-n4" aria-controls="js-tp-n4"><span data-icon="dot:clock"></span>Log</button>
+          <button type="button" role="tab" id="js-tab-n5" aria-controls="js-tp-n5"><span data-icon="dot:settings"></span>Settings</button>
         </div>
         <div class="k-tabpanel" role="tabpanel" id="js-tp-n1" aria-labelledby="js-tab-n1" tabindex="0" style="padding-inline: var(--space-2);">風の音が少し大きい。</div>
         <div class="k-tabpanel" role="tabpanel" id="js-tp-n2" aria-labelledby="js-tab-n2" tabindex="0" hidden style="padding-inline: var(--space-2);">写真は 1 枚。</div>
@@ -157,7 +157,7 @@
     <div class="k-doc">
       <div class="k-doc__toc">
         <nav class="k-toc k-toc--box" aria-label="目次">
-          <button class="k-toc__toggle" type="button" id="js-toc-btn" aria-expanded="false"><span data-icon="line:caret-right"></span>目次</button>
+          <button class="k-toc__toggle" type="button" id="js-toc-btn" aria-expanded="false"><span data-icon="dot:chevron-right"></span>目次</button>
           <ol class="k-toc__list" id="js-toc-list" hidden></ol>
         </nav>
       </div>
@@ -184,11 +184,11 @@
   <section class="sample-section" aria-labelledby="search-title">
     <div class="k-heading"><h2 id="search-title">検索のダイアログ</h2><span class="k-label">.k-search</span></div>
     <p>上から 10vh に寄せて開き、結果が増えても入力欄が動かないようにします。状態の文に件数・「探しています」・「上位 5 件（全 9 件）」を出し、次の言葉を探している間は前の結果を薄い文字で残します。一致した語は <code>mark</code>。599px 以下では全画面にし、キーの説明を隠します。選ぶだけで消えて困る入力が無いので、外側を押しても閉じます。<kbd>/</kbd> か <kbd>Ctrl</kbd> + <kbd>K</kbd> でも開きます。</p>
-    <div class="sample-row"><button class="k-btn" type="button" id="js-search-open"><span data-icon="line:magnifying-glass"></span>記録を探す</button><span class="k-muted" id="js-search-result" role="status" style="font-size: 13px;"></span></div>
+    <div class="sample-row"><button class="k-btn" type="button" id="js-search-open"><span data-icon="dot:search"></span>記録を探す</button><span class="k-muted" id="js-search-result" role="status" style="font-size: 13px;"></span></div>
     <dialog class="k-dialog k-search" id="js-search" aria-label="記録を探す">
       <div class="k-search__input">
         <label class="k-prompt"><input type="text" id="js-search-input" role="combobox" aria-expanded="true" aria-controls="js-search-list" aria-autocomplete="list" aria-describedby="js-search-status" placeholder="題名・本文から探す" aria-label="探す言葉" autocomplete="off"></label>
-        <button class="k-btn k-btn--ghost k-btn--icon" type="button" data-close aria-label="検索を閉じる"><span data-icon="line:x"></span></button>
+        <button class="k-btn k-btn--ghost k-btn--icon" type="button" data-close aria-label="検索を閉じる"><span data-icon="dot:x"></span></button>
       </div>
       <p class="k-search__status" id="js-search-status" role="status"></p>
       <ul class="k-search__results" id="js-search-list" role="listbox" aria-label="探した結果"></ul>
@@ -199,7 +199,7 @@
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const { icon_svg } = window.keiso_sample;
-  const svg = (name) => `<span class="k-icon" aria-hidden="true">${icon_svg(`line:${name}`)}</span>`;
+  const svg = (name) => `<span class="k-icon" aria-hidden="true">${icon_svg(`dot:${name}`)}</span>`;
   const escape_html = (text) => text.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const read_store = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
   const write_store = (key, value) => { try { localStorage.setItem(key, value); } catch { /* 保存できなくても、このページの中では効く */ } };
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let current = 'stock-b.md';
   const tree_html = (nodes, depth) => nodes.map((node) => {
     if (node.folder) {
-      return `<li class="k-tree__item"><button class="k-tree__row" type="button" style="--depth: ${depth};" aria-expanded="${node.open}" data-folder="${node.folder}"><span class="k-tree__caret">${svg('caret-right')}</span>${svg(node.open ? 'folder-open' : 'folder')}<span class="k-tree__title">${node.folder}</span></button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-tree__add" type="button" data-add="${node.folder}" aria-label="${node.folder}に新しいページを作る" title="${node.folder}に新しいページを作る">${svg('plus')}</button>${node.open ? `<ul class="k-tree" role="group">${tree_html(node.children, depth + 1)}</ul>` : ''}</li>`;
+      return `<li class="k-tree__item"><button class="k-tree__row" type="button" style="--depth: ${depth};" aria-expanded="${node.open}" data-folder="${node.folder}"><span class="k-tree__caret">${svg('chevron-right')}</span>${svg(node.open ? 'folder-open' : 'folder')}<span class="k-tree__title">${node.folder}</span></button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm k-tree__add" type="button" data-add="${node.folder}" aria-label="${node.folder}に新しいページを作る" title="${node.folder}に新しいページを作る">${svg('plus')}</button>${node.open ? `<ul class="k-tree" role="group">${tree_html(node.children, depth + 1)}</ul>` : ''}</li>`;
     }
     const names = node.title ? `<span class="k-tree__names"><span class="k-tree__file">${node.file}</span><span class="k-tree__title">${node.title}</span></span>` : `<span class="k-tree__names"><span class="k-tree__title">${node.file}</span></span>`;
     return `<li class="k-tree__item"><a class="k-tree__row" href="#side-title" style="--depth: ${depth};" data-file="${node.file}"${node.file === current ? ' aria-current="page"' : ''} aria-label="${node.title ? `${node.file} ${node.title}` : node.file}"><span class="k-tree__spacer"></span>${svg('file-text')}${names}</a></li>`;
@@ -294,7 +294,7 @@ document.addEventListener('DOMContentLoaded', () => {
     scrim.hidden = false;
     drawer_btn.setAttribute('aria-expanded', 'true');
     drawer_btn.setAttribute('aria-label', '記録の一覧を閉じる');
-    drawer_btn.querySelector('[data-icon]').innerHTML = icon_svg('line:x');
+    drawer_btn.querySelector('[data-icon]').innerHTML = icon_svg('dot:x');
     const first = sidebar.querySelector('[aria-current="page"]') || sidebar.querySelector('.k-tree__row');
     setTimeout(() => first.focus(), 0);
   };
@@ -304,7 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
     scrim.hidden = true;
     drawer_btn.setAttribute('aria-expanded', 'false');
     drawer_btn.setAttribute('aria-label', '記録の一覧を開く');
-    drawer_btn.querySelector('[data-icon]').innerHTML = icon_svg('line:list');
+    drawer_btn.querySelector('[data-icon]').innerHTML = icon_svg('dot:menu');
     if (return_focus) drawer_btn.focus();
   }
   drawer_btn.addEventListener('click', () => (sidebar.classList.contains('is-open') ? close_drawer(true) : open_drawer()));

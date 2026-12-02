@@ -33,11 +33,11 @@ body.is-resizing, body.is-resizing * { cursor: col-resize !important; user-selec
 .k-tree__item { position: relative; }
 .k-tree__row { display: flex; align-items: center; gap: 6px; width: 100%; min-height: 32px; padding: 4px var(--space-2) 4px calc(var(--space-2) + var(--depth, 0) * 14px); font: 14px/1.4 var(--font-sans); color: inherit; text-align: left; background: transparent; border: 0; border-radius: var(--radius-sm); cursor: pointer; --k-focus-offset: -2px; }
 .k-tree__row:hover { background: var(--color-sunken); text-decoration: none; }
-.k-tree__row .k-icon { width: 16px; height: 16px; color: var(--color-muted); }
+.k-tree__row .k-icon { width: 15px; height: 15px; color: var(--color-muted); }
 .k-tree__caret { transition: transform .12s steps(2, end); }
 .k-tree__row[aria-expanded="true"] .k-tree__caret { transform: rotate(90deg); }
 /* 矢印の無いページの行は、矢印の分の空きを入れて名前の位置をそろえる */
-.k-tree__spacer { width: 16px; flex: none; }
+.k-tree__spacer { width: 15px; flex: none; }
 .k-tree__names { display: grid; min-width: 0; }
 .k-tree__file { font: 12px/1.3 var(--font-mono); color: var(--color-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .k-tree__title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -56,7 +56,7 @@ body.is-resizing, body.is-resizing * { cursor: col-resize !important; user-selec
 .k-toc { font-size: 14px; }
 .k-toc__toggle { display: flex; align-items: center; gap: 6px; padding: 0; min-height: 28px; font: 600 13px/1 var(--font-sans); color: var(--color-muted); background: transparent; border: 0; cursor: pointer; }
 .k-toc__toggle:hover { color: var(--color-text); }
-.k-toc__toggle .k-icon { width: 16px; height: 16px; transition: transform .12s steps(2, end); }
+.k-toc__toggle .k-icon { width: 15px; height: 15px; transition: transform .12s steps(2, end); }
 .k-toc__toggle[aria-expanded="true"] .k-icon { transform: rotate(90deg); }
 .k-toc__list { list-style: none; margin: var(--space-2) 0 0; padding: 0 0 0 var(--space-3); display: grid; gap: 6px; border-left: var(--line) solid var(--color-border); counter-reset: toc; }
 .k-toc__list li { padding-left: calc(var(--depth, 0) * 12px); }
@@ -103,13 +103,13 @@ body.is-resizing, body.is-resizing * { cursor: col-resize !important; user-selec
 }
 
 /* ── パンくず ─────────────────────── */
-/* 区切りは右向きの線のアイコン。今いるページはリンクにせず太くする。折り返し、横には送らない */
+/* 区切りは右向きのアイコン。今いるページはリンクにせず太くする。折り返し、横には送らない */
 .k-crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; font-size: 13px; }
 .k-crumbs li { display: inline-flex; align-items: center; gap: 4px; min-width: 0; max-width: 100%; }
 .k-crumbs li + li::before { content: ""; flex: none; width: 5px; height: 5px; margin: 0 4px 0 1px; border-top: 1.5px solid var(--color-muted); border-right: 1.5px solid var(--color-muted); transform: rotate(45deg); }
 .k-crumbs a, .k-crumbs [aria-current="page"] { display: inline-flex; align-items: center; gap: 4px; min-width: 0; }
 .k-crumbs a { color: var(--color-accent-strong); }
-.k-crumbs a .k-icon { width: 14px; height: 14px; }
+.k-crumbs a .k-icon { width: 15px; height: 15px; }
 .k-crumbs [aria-current="page"] { font-weight: 600; }
 .k-crumbs__text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .k-crumbs__gap { color: var(--color-muted); }

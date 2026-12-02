@@ -92,7 +92,7 @@
       <div class="k-panel" style="display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap;">
         <span class="k-label">Remind</span><span>期日の</span><strong class="k-num" id="js-qe-value">3</strong><span>日前に知らせる</span>
         <span class="k-pop" style="margin-left: auto;">
-          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" id="js-qe-btn" type="button" aria-label="知らせる日を変える" title="知らせる日を変える"><span data-icon="line:pencil-simple" class="k-icon--16"></span></button>
+          <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" id="js-qe-btn" type="button" aria-label="知らせる日を変える" title="知らせる日を変える"><span data-icon="dot:pencil" class="k-icon--15"></span></button>
           <div class="k-popover k-popover--end k-quickedit" id="js-qe" role="dialog" aria-label="知らせる日" hidden>
             <h4>知らせる日</h4>
             <p class="k-quickedit__desc">期日の何日前に知らせるか。1〜30 日。空にすると既定の 3 日に戻ります。</p>
@@ -108,7 +108,7 @@
       <div class="sample-stack">
         <div class="k-sentence"><span>毎月</span><input class="k-input" id="js-day" type="number" min="1" max="31" value="1" aria-label="毎月の日" aria-describedby="js-day-error"><span>日に点検の記録を作る</span></div>
         <div class="k-sentence"><span>第</span><input class="k-input" type="number" min="1" max="5" value="2" aria-label="何番目の日"><select class="k-select" aria-label="日の種類"><option>営業日</option><option>月曜</option></select><span>に報告を送る</span></div>
-        <span class="k-field__error" id="js-day-error" hidden><span data-icon="line:warning-octagon" class="k-icon--16"></span>日は 1〜31 の整数で入れてください。</span>
+        <span class="k-field__error" id="js-day-error" hidden><span data-icon="dot:octagon-alert" class="k-icon--15"></span>日は 1〜31 の整数で入れてください。</span>
       </div>
     </div>
   </section>
@@ -120,7 +120,7 @@
     <div class="sample-stack" style="max-width: 40rem;">
       <ul class="k-rowsedit" id="js-rows" aria-label="休みの日"></ul>
       <p class="k-rowsedit__empty" id="js-rows-empty" hidden>まだありません。</p>
-      <div class="sample-row"><button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-rows-add"><span data-icon="line:plus" class="k-icon--16"></span>行を足す</button><span class="px-result" id="js-rows-status" role="status"></span></div>
+      <div class="sample-row"><button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-rows-add"><span data-icon="dot:plus" class="k-icon--15"></span>行を足す</button><span class="px-result" id="js-rows-status" role="status"></span></div>
     </div>
   </section>
 
@@ -129,16 +129,16 @@
     <div class="k-heading"><h2 id="secret-title">一度だけ見せる値</h2><span class="k-label">.k-secret</span></div>
     <p>作った直後に一度だけ見せ、二度と表示できない値（つなぐための鍵など）。作るダイアログの中身を、作ったあとの画面に入れ替えます（ダイアログを重ねません）。一覧では頭の数文字だけを出します。見本の値はその場で作るでたらめな文字です。</p>
     <div class="sample-stack" style="max-width: 40rem;">
-      <div class="sample-row"><button class="k-btn" type="button" id="js-secret-open"><span data-icon="line:key"></span>鍵を作る</button></div>
+      <div class="sample-row"><button class="k-btn" type="button" id="js-secret-open"><span data-icon="dot:key"></span>鍵を作る</button></div>
       <ul class="px-secrets" id="js-secret-list" aria-label="作った鍵"></ul>
     </div>
     <dialog class="k-dialog" id="js-secret-dialog" aria-labelledby="js-secret-h">
-      <div class="k-dialog__head"><span data-icon="line:key"></span><h3 id="js-secret-h">鍵を作る</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x" class="k-icon--16"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:key"></span><h3 id="js-secret-h">鍵を作る</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x" class="k-icon--15"></span></button></div>
       <div class="k-dialog__body" id="js-secret-body"></div>
       <div class="k-dialog__foot" id="js-secret-foot"></div>
     </dialog>
     <dialog class="k-dialog" id="js-revoke" role="alertdialog" aria-labelledby="js-revoke-h" aria-describedby="js-revoke-d">
-      <div class="k-dialog__head"><span data-icon="line:warning-octagon"></span><h3 id="js-revoke-h">鍵を使えなくしますか</h3></div>
+      <div class="k-dialog__head"><span data-icon="dot:octagon-alert"></span><h3 id="js-revoke-h">鍵を使えなくしますか</h3></div>
       <div class="k-dialog__body"><p id="js-revoke-d"></p></div>
       <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>やめる</button><button class="k-btn k-btn--alert" type="button" id="js-revoke-ok">使えなくする</button></div>
     </dialog>
@@ -158,9 +158,9 @@
   <section class="sample-section" aria-labelledby="medium-title">
     <div class="k-heading"><h2 id="medium-title">中くらいのダイアログ</h2><span class="k-label">.k-dialog--medium</span></div>
     <p>普通の幅（32rem）では日時の組を 2 列に並べると窮屈なときだけ、40rem の中くらいの幅にします。項目の数の決まり（3 項目まで。組は 1 項目と数える）は変えません。599px 以下では組を 1 列にします。</p>
-    <div class="sample-row"><button class="k-btn" type="button" id="js-medium-open"><span data-icon="line:calendar"></span>点検の予定を作る</button><span class="px-result" id="js-medium-result" role="status"></span></div>
+    <div class="sample-row"><button class="k-btn" type="button" id="js-medium-open"><span data-icon="dot:calendar"></span>点検の予定を作る</button><span class="px-result" id="js-medium-result" role="status"></span></div>
     <dialog class="k-dialog k-dialog--medium" id="js-medium" aria-labelledby="js-medium-h">
-      <div class="k-dialog__head"><span data-icon="line:calendar"></span><h3 id="js-medium-h">点検の予定を作る</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="line:x" class="k-icon--16"></span></button></div>
+      <div class="k-dialog__head"><span data-icon="dot:calendar"></span><h3 id="js-medium-h">点検の予定を作る</h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x" class="k-icon--15"></span></button></div>
       <form class="k-dialog__body" id="js-medium-form" method="dialog">
         <div class="k-field"><label for="js-m-name">名前</label><input class="k-input" id="js-m-name" required value="倉庫 A の温度の確認"></div>
         <div class="k-range" role="group" aria-labelledby="js-m-when">
@@ -312,7 +312,7 @@
     list.innerHTML = rows_data.map((r, i) => `<li>
       <input class="k-input" type="date" value="${r.date}" aria-label="${i + 1} 行目の日付" data-row="${i}" data-key="date">
       <input class="k-input" value="${escape_html(r.name)}" aria-label="${i + 1} 行目の名前" data-row="${i}" data-key="name">
-      <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-remove="${i}" aria-label="${i + 1} 行目を消す"><span data-icon="line:x" class="k-icon--16"></span></button></li>`).join('');
+      <button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-remove="${i}" aria-label="${i + 1} 行目を消す"><span data-icon="dot:x" class="k-icon--15"></span></button></li>`).join('');
     fill_icons(list);
     $('js-rows-empty').hidden = rows_data.length > 0;
     const full = rows_data.length >= MAX_ROWS;
@@ -354,8 +354,8 @@
     const value = random_text();
     keys.unshift({ name, head: value.slice(0, 8), expired: false });
     draw_keys();
-    sbody.innerHTML = `<div class="k-notice k-role-warning" role="alert"><span data-icon="line:warning"></span><span class="k-notice__title">Warning</span><span class="k-notice__body">この鍵は今だけ表示します。閉じると二度と表示できません。コピーして控えてください。</span></div>
-      <div class="k-field"><label for="js-s-value">「${escape_html(name)}」の鍵</label><div class="k-field__row"><input class="k-input k-secret__value" id="js-s-value" readonly value="${value}"><button class="k-btn" type="button" id="js-s-copy"><span data-icon="line:copy"></span>コピー</button></div><span class="k-field__hint" id="js-s-result" role="status"></span></div>`;
+    sbody.innerHTML = `<div class="k-notice k-role-warning" role="alert"><span data-icon="dot:triangle-alert"></span><span class="k-notice__title">Warning</span><span class="k-notice__body">この鍵は今だけ表示します。閉じると二度と表示できません。コピーして控えてください。</span></div>
+      <div class="k-field"><label for="js-s-value">「${escape_html(name)}」の鍵</label><div class="k-field__row"><input class="k-input k-secret__value" id="js-s-value" readonly value="${value}"><button class="k-btn" type="button" id="js-s-copy"><span data-icon="dot:copy"></span>コピー</button></div><span class="k-field__hint" id="js-s-result" role="status"></span></div>`;
     sfoot.innerHTML = `<button class="k-btn k-btn--primary" type="button" data-close>閉じる</button>`;
     fill_icons(sbody);
     const field = $('js-s-value');
@@ -403,12 +403,12 @@
     e.preventDefault();
     const title = $('js-c-title').value.trim();
     create.innerHTML = `<section class="k-done k-role-success" aria-labelledby="js-done-h">
-      <h3 class="k-done__title" id="js-done-h" tabindex="-1" role="status"><span data-icon="line:check-circle"></span>記録を作りました</h3>
+      <h3 class="k-done__title" id="js-done-h" tabindex="-1" role="status"><span data-icon="dot:circle-check"></span>記録を作りました</h3>
       <div class="k-done__item"><span class="k-tag" data-extra-color="teal">設備</span><span class="k-num">#128</span><span>${escape_html(title)}</span></div>
       <div class="k-done__actions">
-        <a class="k-btn k-btn--sm" href="#done-title"><span data-icon="line:file-text" class="k-icon--16"></span>開く</a>
+        <a class="k-btn k-btn--sm" href="#done-title"><span data-icon="dot:file-text" class="k-icon--15"></span>開く</a>
         <button class="k-btn k-btn--sm k-steady" type="button" id="js-c-fav"><span class="is-current">よく使う作業に加える</span><span aria-hidden="true">加えました</span></button>
-        <button class="k-btn k-btn--primary k-btn--sm" type="button" id="js-c-again"><span data-icon="line:plus" class="k-icon--16"></span>続けて作る</button>
+        <button class="k-btn k-btn--primary k-btn--sm" type="button" id="js-c-again"><span data-icon="dot:plus" class="k-icon--15"></span>続けて作る</button>
       </div></section>`;
     fill_icons(create);
     $('js-done-h').focus();
@@ -432,7 +432,7 @@
     }
     if (e.target.closest('#js-cf-cancel')) { show_trigger(); $('js-cf-open').focus(); }
     if (e.target.closest('#js-cf-ok')) {
-      confirm_box.innerHTML = `<div class="k-notice k-role-success" role="status"><span data-icon="line:check-circle"></span><span class="k-notice__title">Success</span><span class="k-notice__body">下書きを消しました。</span></div>`;
+      confirm_box.innerHTML = `<div class="k-notice k-role-success" role="status"><span data-icon="dot:circle-check"></span><span class="k-notice__title">Success</span><span class="k-notice__body">下書きを消しました。</span></div>`;
       fill_icons(confirm_box);
     }
   });
