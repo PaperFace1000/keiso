@@ -4,7 +4,11 @@
   const THEMES = [
     { key: 'shiro', label: '白' },
     { key: 'kaki', label: 'カーキ' },
+    { key: 'haikaki', label: '灰カーキ' },
+    { key: 'ishi', label: '石' },
+    { key: 'namari', label: '鉛' },
     { key: 'ekisho', label: '液晶' },
+    { key: 'nibi', label: '鈍' },
     { key: 'kuro', label: '黒' },
   ];
   const STORAGE_KEY = 'keiso.theme';

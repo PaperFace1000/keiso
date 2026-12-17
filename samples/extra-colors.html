@@ -73,12 +73,9 @@
   </section>
 
   <section class="sample-section" aria-labelledby="compare-title">
-    <div class="k-heading"><h2 id="compare-title">明るいテーマと暗いテーマを並べて</h2><span class="k-label">shiro / kuro</span></div>
-    <p>同じ <code>data-extra-color</code> でも、テーマで値が変わります。<code>data-theme</code> は要素にも付けられるので、白と黒の箱を並べて、分類のバッジとマスの塗りを見比べられます（上のボタンで選んだテーマには左右されません）。どの組も文字と地の比は 4.5 以上です。</p>
-    <div class="compare">
-      <section class="compare__panel" data-theme="shiro" aria-label="白のテーマ"><span class="k-label">shiro / 白</span><div class="compare__grid" data-compare></div></section>
-      <section class="compare__panel" data-theme="kuro" aria-label="黒のテーマ"><span class="k-label">kuro / 黒</span><div class="compare__grid" data-compare></div></section>
-    </div>
+    <div class="k-heading"><h2 id="compare-title">テーマを並べて</h2><span class="k-label">data-theme</span></div>
+    <p>同じ <code>data-extra-color</code> でも、テーマで値が変わります。<code>data-theme</code> は要素にも付けられるので、8 テーマの箱を並べて、分類のバッジとマスの塗りを見比べられます（上のボタンで選んだテーマには左右されません）。どの組も文字と地の比は 4.5 以上です。</p>
+    <div class="compare" id="js-compare"></div>
   </section>
 </main>
 <script>
@@ -87,6 +84,8 @@
     ['cyan', '水'], ['blue', '青'], ['indigo', '藍'], ['violet', '紫'], ['magenta', '赤紫'], ['gray', '灰']];
   document.getElementById('js-chips').innerHTML = COLORS.map(([key, label]) => `
     <div class="chip" data-extra-color="${key}"><strong>${label}</strong><code>${key}</code></div>`).join('');
+  document.getElementById('js-compare').innerHTML = window.keiso_sample.THEMES.map((t) => `
+    <section class="compare__panel" data-theme="${t.key}" aria-label="${t.label}のテーマ"><span class="k-label">${t.key} / ${t.label}</span><div class="compare__grid" data-compare></div></section>`).join('');
   document.querySelectorAll('[data-compare]').forEach((grid) => {
     grid.innerHTML = COLORS.map(([key, label]) => `<div class="compare__row" data-extra-color="${key}"><span class="k-cellrow__key" style="margin: 0; padding: 4px 8px; border-radius: var(--radius-sm); align-self: auto; min-width: 5.5em;">${key}</span><span class="k-catbadge"><span class="k-swatch-dot" aria-hidden="true"></span><span>${label}</span></span></div>`).join('');
   });

@@ -45,7 +45,7 @@
   <section class="sample-section" aria-labelledby="toc-title">
     <div class="k-heading"><h2 id="toc-title">見本</h2><span class="k-label">16 pages</span></div>
     <ul class="toc">
-      <li><a href="palette.html"><span data-icon="dot:star"></span><strong>配色</strong><span class="k-muted">4 テーマの色とコントラスト比</span></a></li>
+      <li><a href="palette.html"><span data-icon="dot:star"></span><strong>配色</strong><span class="k-muted">8 テーマの色とコントラスト比</span></a></li>
       <li><a href="extra-colors.html"><span data-icon="dot:folder"></span><strong>分類の色</strong><span class="k-muted">タグや分類を見分ける 12 色</span></a></li>
       <li><a href="icons.html"><span data-icon="dot:image"></span><strong>アイコン</strong><span class="k-muted">ドットのアイコンと大きさ</span></a></li>
       <li><a href="ui-kit.html"><span data-icon="dot:settings"></span><strong>部品</strong><span class="k-muted">ボタン・入力欄・知らせ・一覧など</span></a></li>
@@ -71,7 +71,7 @@
 </main>
 <script>
 (() => {
-  const NOTES = { shiro: '白い地に黒い文字。差し色は朱', kaki: 'カーキの地に焦げ茶の文字。差し色は錆びた赤', ekisho: '黄緑の液晶の地に深緑の文字', kuro: 'ほぼ黒の地に明るい灰の文字' };
+  const NOTES = { shiro: '白い地に黒い文字。差し色は朱', kaki: 'カーキの地に焦げ茶の文字。差し色は錆びた赤', haikaki: 'カーキの黄みを抜いた灰色の地。差し色は錆びた赤', ishi: 'ほぼ無彩色の中くらいの灰色の地', namari: 'さらに暗い灰色の地。白さはほぼ無い', ekisho: '黄緑の液晶の地に深緑の文字', nibi: '暗めの灰色の地に明るい灰の文字', kuro: 'ほぼ黒の地に明るい灰の文字' };
   const cards = document.getElementById('js-theme-cards');
   cards.innerHTML = window.keiso_sample.THEMES.map((t) => `
     <a class="theme-card" data-theme="${t.key}" href="?theme=${t.key}">

@@ -48,7 +48,7 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 
 ## 🌓 テーマの適用
 
-- テーマは `<html>` の `data-theme` で切り替える（`shiro`・`kaki`・`ekisho`・`kuro`）。付けなければ OS のライト・ダークに従う
+- テーマは `<html>` の `data-theme` で切り替える（`shiro`・`kaki`・`haikaki`・`ishi`・`namari`・`ekisho`・`nibi`・`kuro`）。付けなければ OS のライト・ダークに従う
 - 利用者が「OS に合わせる」を選んだら `data-theme` を外す（`auto` のような値を付けない）
 - 選んだテーマは `localStorage` に残してよい。読むのも書くのも `try` / `catch` で囲み、使えない環境（プライベートな窓・保存の拒否）でも画面が動くようにする
 

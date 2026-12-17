@@ -238,3 +238,191 @@
   --shiki-token-deleted: #ff5b52;
   --shiki-token-changed: #e3ad3c;
 }
+
+/* 灰カーキ: カーキの黄みを抜き、一段暗くした灰色の地。差し色は錆びた赤 */
+[data-theme="haikaki"] {
+  color-scheme: light;
+  --color-accent: #9a3520;
+  --color-accent-strong: #7e2915;
+  --color-on-accent-strong: #eeece4;
+  --color-base: #c6c3b6;
+  --color-surface: #d0cec2;
+  --color-sunken: #bab7a9;
+  --color-border: #a3a090;
+  --color-border-strong: #77735f;
+  --color-text: #1c1a16;
+  --color-muted: #3a3731;
+  --color-success: #24481a;
+  --color-success-bg: #bcbcad;
+  --color-success-border: #828f74;
+  --color-info: #173d52;
+  --color-info-bg: #bcbbb0;
+  --color-info-border: #7c8b8c;
+  --color-warning: #553700;
+  --color-warning-bg: #bfbbab;
+  --color-warning-border: #97886a;
+  --color-alert: #7f1c12;
+  --color-alert-bg: #c2b9ac;
+  --color-alert-border: #a87d71;
+  --color-on-alert: #eeece4;
+  --color-selection-bg: #1c1a16;
+  --color-selection-text: #c6c3b6;
+  --color-focus: #1c1a16;
+  --color-grid-dot: #b5b2a6;
+  /* コードの色分け（Shiki の CSS 変数テーマ）。文字の色はすべて背景の上で 4.5 以上 */
+  --shiki-foreground: #1c1a16;
+  --shiki-background: #d0cec2;
+  --shiki-token-constant: #553700;
+  --shiki-token-string: #24481a;
+  --shiki-token-comment: #3a3731;
+  --shiki-token-keyword: #553468;
+  --shiki-token-parameter: #1c1a16;
+  --shiki-token-function: #173d52;
+  --shiki-token-string-expression: #24481a;
+  --shiki-token-punctuation: #3a3731;
+  --shiki-token-link: #173d52;
+  --shiki-token-inserted: #24481a;
+  --shiki-token-deleted: #7f1c12;
+  --shiki-token-changed: #553700;
+}
+
+/* 石: ほぼ無彩色の中くらいの灰色の地。差し色は錆びた赤 */
+[data-theme="ishi"] {
+  color-scheme: light;
+  --color-accent: #9a3520;
+  --color-accent-strong: #7e2915;
+  --color-on-accent-strong: #efeeea;
+  --color-base: #bdbcb6;
+  --color-surface: #c8c7c1;
+  --color-sunken: #b1b0a9;
+  --color-border: #9a9991;
+  --color-border-strong: #6e6d66;
+  --color-text: #191917;
+  --color-muted: #363633;
+  --color-success: #24481a;
+  --color-success-bg: #b4b5ad;
+  --color-success-border: #7d8b74;
+  --color-info: #173d52;
+  --color-info-bg: #b3b4b0;
+  --color-info-border: #77878c;
+  --color-warning: #553700;
+  --color-warning-bg: #b7b4ab;
+  --color-warning-border: #91846a;
+  --color-alert: #7f1c12;
+  --color-alert-bg: #b9b2ac;
+  --color-alert-border: #a37971;
+  --color-on-alert: #efeeea;
+  --color-selection-bg: #191917;
+  --color-selection-text: #bdbcb6;
+  --color-focus: #191917;
+  --color-grid-dot: #adaca6;
+  /* コードの色分け（Shiki の CSS 変数テーマ）。文字の色はすべて背景の上で 4.5 以上 */
+  --shiki-foreground: #191917;
+  --shiki-background: #c8c7c1;
+  --shiki-token-constant: #553700;
+  --shiki-token-string: #24481a;
+  --shiki-token-comment: #363633;
+  --shiki-token-keyword: #553468;
+  --shiki-token-parameter: #191917;
+  --shiki-token-function: #173d52;
+  --shiki-token-string-expression: #24481a;
+  --shiki-token-punctuation: #363633;
+  --shiki-token-link: #173d52;
+  --shiki-token-inserted: #24481a;
+  --shiki-token-deleted: #7f1c12;
+  --shiki-token-changed: #553700;
+}
+
+/* 鉛: さらに暗い灰色の地で、白さはほぼ無い。差し色は暗い赤 */
+[data-theme="namari"] {
+  color-scheme: light;
+  --color-accent: #8a2c18;
+  --color-accent-strong: #6a1f10;
+  --color-on-accent-strong: #e9e9e5;
+  --color-base: #a8a8a3;
+  --color-surface: #b3b3ae;
+  --color-sunken: #9c9c97;
+  --color-border: #878782;
+  --color-border-strong: #5f5f5a;
+  --color-text: #0f0f0e;
+  --color-muted: #2b2b29;
+  --color-success: #1b3a13;
+  --color-success-bg: #a0a19a;
+  --color-success-border: #6d7a67;
+  --color-info: #123246;
+  --color-info-bg: #9fa19d;
+  --color-info-border: #69767c;
+  --color-warning: #462d00;
+  --color-warning-bg: #a2a199;
+  --color-warning-border: #7f745f;
+  --color-alert: #691509;
+  --color-alert-bg: #a49f9a;
+  --color-alert-border: #8e6a62;
+  --color-on-alert: #e9e9e5;
+  --color-selection-bg: #0f0f0e;
+  --color-selection-text: #a8a8a3;
+  --color-focus: #0f0f0e;
+  --color-grid-dot: #999994;
+  /* コードの色分け（Shiki の CSS 変数テーマ）。文字の色はすべて背景の上で 4.5 以上 */
+  --shiki-foreground: #0f0f0e;
+  --shiki-background: #b3b3ae;
+  --shiki-token-constant: #462d00;
+  --shiki-token-string: #1b3a13;
+  --shiki-token-comment: #2b2b29;
+  --shiki-token-keyword: #553468;
+  --shiki-token-parameter: #0f0f0e;
+  --shiki-token-function: #123246;
+  --shiki-token-string-expression: #1b3a13;
+  --shiki-token-punctuation: #2b2b29;
+  --shiki-token-link: #123246;
+  --shiki-token-inserted: #1b3a13;
+  --shiki-token-deleted: #691509;
+  --shiki-token-changed: #462d00;
+}
+
+/* 鈍: 黒より明るい暗めの灰色の地に明るい灰の文字。差し色は明るい朱 */
+[data-theme="nibi"] {
+  color-scheme: dark;
+  --color-accent: #e0643c;
+  --color-accent-strong: #ff8a63;
+  --color-on-accent-strong: #1b1b19;
+  --color-base: #2f2f2c;
+  --color-surface: #383835;
+  --color-sunken: #262624;
+  --color-border: #4a4a46;
+  --color-border-strong: #6a6a65;
+  --color-text: #e2e1dc;
+  --color-muted: #a6a59e;
+  --color-success: #7cc38f;
+  --color-success-bg: #384138;
+  --color-success-border: #527259;
+  --color-info: #7fb0d8;
+  --color-info-bg: #393e41;
+  --color-info-border: #536979;
+  --color-warning: #d8b062;
+  --color-warning-bg: #433e32;
+  --color-warning-border: #7b6944;
+  --color-alert: #f28a80;
+  --color-alert-bg: #463a36;
+  --color-alert-border: #875852;
+  --color-on-alert: #2f2f2c;
+  --color-selection-bg: #e2e1dc;
+  --color-selection-text: #2f2f2c;
+  --color-focus: #e2e1dc;
+  --color-grid-dot: #484845;
+  /* コードの色分け（Shiki の CSS 変数テーマ）。文字の色はすべて背景の上で 4.5 以上 */
+  --shiki-foreground: #e2e1dc;
+  --shiki-background: #383835;
+  --shiki-token-constant: #d8b062;
+  --shiki-token-string: #7cc38f;
+  --shiki-token-comment: #a6a59e;
+  --shiki-token-keyword: #b692e8;
+  --shiki-token-parameter: #e2e1dc;
+  --shiki-token-function: #7fb0d8;
+  --shiki-token-string-expression: #7cc38f;
+  --shiki-token-punctuation: #a6a59e;
+  --shiki-token-link: #7fb0d8;
+  --shiki-token-inserted: #7cc38f;
+  --shiki-token-deleted: #f28a80;
+  --shiki-token-changed: #d8b062;
+}
