@@ -30,7 +30,7 @@ CLAUDE.md                AI コーディングツール向けの決まり
 THIRD_PARTY_LICENSES.md  第三者の素材（フォント・アイコン）とライセンスの一覧
 docs/
   principles.md          デザインの原則
-  color.md               配色（8 テーマ、役割の色、反転、点の格子、分類の色 12 色、コントラスト）
+  color.md               配色（10 テーマ、役割の色、反転、点の格子、分類の色 12 色、コントラスト）
   typography.md          フォント、文字の大きさ、ラベル、ドットの見出しと数字
   icons.md               ドットのアイコンの大きさ・塗った形の使いどころ・足し方
   components.md          部品の決まり（ボタン、入力欄、選択、タグ、状態の印、知らせ、一覧、表、数字の欄、メニュー、欄、期日の印、スライダー、自動の印、一度だけ見せる値、未読の印、経過時間など）
@@ -41,9 +41,9 @@ docs/
   coding.md              実装の決まり（テーマの適用、生成スクリプト、localStorage）
   licenses.md            フォント・アイコンのライセンスで守ること
 tokens/
-  palette.json           8 テーマの色の値（正本）
+  palette.json           10 テーマの色の値（正本）
   themes.css             そのまま読み込める CSS 変数（palette.json から生成）
-  extra-colors.json      分類の色 12 色 × 8 テーマ（正本）
+  extra-colors.json      分類の色 12 色 × 10 テーマ（正本）
   extra-colors.css       data-extra-color 属性で色を出す CSS（生成）
   icons.json             ドットのアイコンの点の並びとライセンスの一覧（生成）
 icons/
@@ -56,7 +56,7 @@ tools/
   build.py               生成物を作り直し、色とアイコンの決まりを確かめる
 samples/                 ブラウザで直接開ける見本（サーバー不要、外部の読み込みなし）
   index.html             目次
-  palette.html           8 テーマの色とコントラスト比
+  palette.html           10 テーマの色とコントラスト比
   extra-colors.html      分類の色の見本（分類のベタ塗りの印を含む）
   icons.html             アイコンの一覧
   ui-kit.html            部品の見本
@@ -111,7 +111,7 @@ python3 tools/build.py
 
 ### 👀 見本を見る
 
-`samples/index.html` をブラウザで開く（サーバーは要らない）。ページの上のボタンで 8 テーマを切り替えられる。URL に `?theme=ekisho` のように付けると、そのテーマで開く。
+`samples/index.html` をブラウザで開く（サーバーは要らない）。ページの上のボタンで 10 テーマを切り替えられる。URL に `?theme=ekisho` のように付けると、そのテーマで開く。
 
 ## 🙅 プルリクエストと Issue
 

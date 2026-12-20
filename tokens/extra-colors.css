@@ -41,6 +41,84 @@
   --extra-gray-border: #b2b2b1;
 }
 
+[data-theme="kinari"] {
+  --extra-red-text: #96332c;
+  --extra-red-bg: #e6d2cc;
+  --extra-red-border: #cb9e97;
+  --extra-orange-text: #884f29;
+  --extra-orange-bg: #e3d7cb;
+  --extra-orange-border: #c5aa96;
+  --extra-ochre-text: #725b23;
+  --extra-ochre-bg: #dfd9ca;
+  --extra-ochre-border: #bbb093;
+  --extra-olive-text: #5c621e;
+  --extra-olive-bg: #dbdbc9;
+  --extra-olive-border: #b1b391;
+  --extra-green-text: #216b2d;
+  --extra-green-bg: #d0dccc;
+  --extra-green-border: #97b798;
+  --extra-teal-text: #20675e;
+  --extra-teal-bg: #d0dbd5;
+  --extra-teal-border: #96b5ae;
+  --extra-cyan-text: #256577;
+  --extra-cyan-bg: #d1dbd9;
+  --extra-cyan-border: #98b4b9;
+  --extra-blue-text: #2c5d96;
+  --extra-blue-bg: #d2dadf;
+  --extra-blue-border: #9cb1c7;
+  --extra-indigo-text: #2c3a96;
+  --extra-indigo-bg: #d2d3df;
+  --extra-indigo-border: #9ca1c7;
+  --extra-violet-text: #5d2c96;
+  --extra-violet-bg: #dbd1df;
+  --extra-violet-border: #b29bc7;
+  --extra-magenta-text: #962c81;
+  --extra-magenta-bg: #e6d1db;
+  --extra-magenta-border: #cb9bbe;
+  --extra-gray-text: #5e5e5e;
+  --extra-gray-bg: #dbdad5;
+  --extra-gray-border: #b2b1ae;
+}
+
+[data-theme="cream"] {
+  --extra-red-text: #96332c;
+  --extra-red-bg: #e6cfbd;
+  --extra-red-border: #cc9c8d;
+  --extra-orange-text: #854e28;
+  --extra-orange-bg: #e3d4bc;
+  --extra-orange-border: #c4a88c;
+  --extra-ochre-text: #705821;
+  --extra-ochre-bg: #e0d5bb;
+  --extra-ochre-border: #bbac88;
+  --extra-olive-text: #5a5f1d;
+  --extra-olive-bg: #dcd7ba;
+  --extra-olive-border: #b1af87;
+  --extra-green-text: #21682c;
+  --extra-green-bg: #d1d8bd;
+  --extra-green-border: #97b38d;
+  --extra-teal-text: #21655a;
+  --extra-teal-bg: #d1d8c5;
+  --extra-teal-border: #97b2a2;
+  --extra-cyan-text: #266272;
+  --extra-cyan-bg: #d2d7ca;
+  --extra-cyan-border: #9ab1ad;
+  --extra-blue-text: #2c5c93;
+  --extra-blue-bg: #d3d6d0;
+  --extra-blue-border: #9caebc;
+  --extra-indigo-text: #2c3a96;
+  --extra-indigo-bg: #d3d0d0;
+  --extra-indigo-border: #9c9fbd;
+  --extra-violet-text: #5d2c96;
+  --extra-violet-bg: #dcced0;
+  --extra-violet-border: #b298bd;
+  --extra-magenta-text: #962c81;
+  --extra-magenta-bg: #e6cecc;
+  --extra-magenta-border: #cc98b4;
+  --extra-gray-text: #5c5c5b;
+  --extra-gray-bg: #dcd6c6;
+  --extra-gray-border: #b2aea2;
+}
+
 [data-theme="kaki"] {
   --extra-red-text: #853c36;
   --extra-red-bg: #d3c3b0;

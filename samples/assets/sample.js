@@ -3,6 +3,8 @@
 (() => {
   const THEMES = [
     { key: 'shiro', label: '白' },
+    { key: 'kinari', label: 'オフホワイト' },
+    { key: 'cream', label: 'クリーム' },
     { key: 'kaki', label: 'カーキ' },
     { key: 'haikaki', label: '灰カーキ' },
     { key: 'ishi', label: '石' },

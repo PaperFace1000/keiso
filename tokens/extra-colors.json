@@ -89,6 +89,184 @@
     ]
   },
   {
+    "theme": "kinari",
+    "colors": [
+      {
+        "key": "red",
+        "label": "赤",
+        "text": "#96332c",
+        "bg": "#e6d2cc",
+        "border": "#cb9e97"
+      },
+      {
+        "key": "orange",
+        "label": "橙",
+        "text": "#884f29",
+        "bg": "#e3d7cb",
+        "border": "#c5aa96"
+      },
+      {
+        "key": "ochre",
+        "label": "黄土",
+        "text": "#725b23",
+        "bg": "#dfd9ca",
+        "border": "#bbb093"
+      },
+      {
+        "key": "olive",
+        "label": "オリーブ",
+        "text": "#5c621e",
+        "bg": "#dbdbc9",
+        "border": "#b1b391"
+      },
+      {
+        "key": "green",
+        "label": "緑",
+        "text": "#216b2d",
+        "bg": "#d0dccc",
+        "border": "#97b798"
+      },
+      {
+        "key": "teal",
+        "label": "青緑",
+        "text": "#20675e",
+        "bg": "#d0dbd5",
+        "border": "#96b5ae"
+      },
+      {
+        "key": "cyan",
+        "label": "水",
+        "text": "#256577",
+        "bg": "#d1dbd9",
+        "border": "#98b4b9"
+      },
+      {
+        "key": "blue",
+        "label": "青",
+        "text": "#2c5d96",
+        "bg": "#d2dadf",
+        "border": "#9cb1c7"
+      },
+      {
+        "key": "indigo",
+        "label": "藍",
+        "text": "#2c3a96",
+        "bg": "#d2d3df",
+        "border": "#9ca1c7"
+      },
+      {
+        "key": "violet",
+        "label": "紫",
+        "text": "#5d2c96",
+        "bg": "#dbd1df",
+        "border": "#b29bc7"
+      },
+      {
+        "key": "magenta",
+        "label": "赤紫",
+        "text": "#962c81",
+        "bg": "#e6d1db",
+        "border": "#cb9bbe"
+      },
+      {
+        "key": "gray",
+        "label": "灰",
+        "text": "#5e5e5e",
+        "bg": "#dbdad5",
+        "border": "#b2b1ae"
+      }
+    ]
+  },
+  {
+    "theme": "cream",
+    "colors": [
+      {
+        "key": "red",
+        "label": "赤",
+        "text": "#96332c",
+        "bg": "#e6cfbd",
+        "border": "#cc9c8d"
+      },
+      {
+        "key": "orange",
+        "label": "橙",
+        "text": "#854e28",
+        "bg": "#e3d4bc",
+        "border": "#c4a88c"
+      },
+      {
+        "key": "ochre",
+        "label": "黄土",
+        "text": "#705821",
+        "bg": "#e0d5bb",
+        "border": "#bbac88"
+      },
+      {
+        "key": "olive",
+        "label": "オリーブ",
+        "text": "#5a5f1d",
+        "bg": "#dcd7ba",
+        "border": "#b1af87"
+      },
+      {
+        "key": "green",
+        "label": "緑",
+        "text": "#21682c",
+        "bg": "#d1d8bd",
+        "border": "#97b38d"
+      },
+      {
+        "key": "teal",
+        "label": "青緑",
+        "text": "#21655a",
+        "bg": "#d1d8c5",
+        "border": "#97b2a2"
+      },
+      {
+        "key": "cyan",
+        "label": "水",
+        "text": "#266272",
+        "bg": "#d2d7ca",
+        "border": "#9ab1ad"
+      },
+      {
+        "key": "blue",
+        "label": "青",
+        "text": "#2c5c93",
+        "bg": "#d3d6d0",
+        "border": "#9caebc"
+      },
+      {
+        "key": "indigo",
+        "label": "藍",
+        "text": "#2c3a96",
+        "bg": "#d3d0d0",
+        "border": "#9c9fbd"
+      },
+      {
+        "key": "violet",
+        "label": "紫",
+        "text": "#5d2c96",
+        "bg": "#dcced0",
+        "border": "#b298bd"
+      },
+      {
+        "key": "magenta",
+        "label": "赤紫",
+        "text": "#962c81",
+        "bg": "#e6cecc",
+        "border": "#cc98b4"
+      },
+      {
+        "key": "gray",
+        "label": "灰",
+        "text": "#5c5c5b",
+        "bg": "#dcd6c6",
+        "border": "#b2aea2"
+      }
+    ]
+  },
+  {
     "theme": "kaki",
     "colors": [
       {
