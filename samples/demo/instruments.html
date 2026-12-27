@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>機器 — 峰の観測所（keiso の見本）</title>
+<link rel="stylesheet" href="../../tokens/themes.css">
+<link rel="stylesheet" href="../../tokens/extra-colors.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/kit-float.css">
+<link rel="stylesheet" href="../assets/kit-pick.css">
+<link rel="stylesheet" href="../assets/kit-records.css">
+<link rel="stylesheet" href="../assets/kit-parts.css">
+<link rel="stylesheet" href="../assets/kit-marks.css">
+<link rel="stylesheet" href="../assets/shell.css">
+<link rel="stylesheet" href="../assets/work.css">
+<link rel="stylesheet" href="assets/demo.css">
+<script src="../assets/icons.js"></script>
+<script src="../assets/sample.js"></script>
+</head>
+<body data-page="instruments">
+<div id="js-app-top"></div>
+<div class="k-shell dm-shell">
+  <nav id="js-app-side"></nav>
+  <div class="k-scrim" id="js-scrim" hidden></div>
+  <main class="dm-main" id="js-main" tabindex="-1">
+    <div class="k-page">
+      <div class="dm-head">
+        <div class="dm-head__text"><span class="k-label k-bracket">Instruments</span><h1>機器</h1><p>観測所に置いた 14 台の機器です。一覧で選ぶと、詳しい中身を出します。↑↓ でも移れます。</p></div>
+      </div>
+
+      <div class="dm-split" id="js-split">
+        <section class="k-panel dm-stack dm-stack--3 dm-split__list" aria-label="機器の一覧">
+          <div class="k-quickfilter" role="search" aria-label="機器の絞り込み">
+            <select class="k-select" id="js-status" aria-label="状態で絞り込む"></select>
+            <div class="k-quickfilter__search"><span data-icon="dot:search"></span><input class="k-input" id="js-word" type="search" autocomplete="off" aria-label="名前か置き場所で探す" placeholder="名前・置き場所"></div>
+            <span class="k-quickfilter__count" id="js-count" role="status"></span>
+            <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-clear" hidden><span data-icon="dot:x"></span>条件を消す</button>
+          </div>
+          <ul class="k-list" id="js-list"></ul>
+          <div class="k-empty k-empty--sm" id="js-empty" role="status" hidden><span data-icon="dot:search" class="k-icon--30"></span><span id="js-empty-text"></span></div>
+        </section>
+        <div class="dm-stack dm-split__detail">
+          <button class="k-btn k-btn--ghost k-btn--sm dm-split__back" type="button" id="js-back"><span data-icon="dot:arrow-left"></span>一覧へ戻る</button>
+          <section class="k-panel dm-stack dm-detail" aria-labelledby="js-name">
+            <div class="dm-detail__head"><h2 id="js-name" tabindex="-1"></h2><span id="js-badge" role="status"></span><button class="k-btn" type="button" id="js-reboot"><span data-icon="dot:rotate-cw"></span>再起動する</button></div>
+            <p class="k-field__hint" id="js-reboot-hint" hidden>停止中の機器は再起動できません。</p>
+            <div class="k-tabs" role="tablist" aria-label="機器の中身" id="js-tabs">
+              <button type="button" role="tab" id="js-tab-summary" data-tab="summary" aria-controls="js-panel-summary" aria-selected="true"><span data-icon="dot:info"></span>概要</button>
+              <button type="button" role="tab" id="js-tab-log" data-tab="log" aria-controls="js-panel-log" aria-selected="false" tabindex="-1"><span data-icon="dot:clipboard-list"></span>記録</button>
+              <button type="button" role="tab" id="js-tab-setup" data-tab="setup" aria-controls="js-panel-setup" aria-selected="false" tabindex="-1"><span data-icon="dot:settings"></span>設定</button>
+            </div>
+            <div class="k-tabpanel dm-stack" role="tabpanel" id="js-panel-summary" aria-labelledby="js-tab-summary" tabindex="0"></div>
+            <div class="k-tabpanel dm-stack" role="tabpanel" id="js-panel-log" aria-labelledby="js-tab-log" tabindex="0" hidden></div>
+            <div class="k-tabpanel" role="tabpanel" id="js-panel-setup" aria-labelledby="js-tab-setup" tabindex="0" hidden>
+              <form class="dm-form" id="js-setup" novalidate>
+                <div class="k-field"><label for="js-interval">観測の間隔</label><select class="k-select" id="js-interval" aria-describedby="js-interval-hint"><option value="1">1 分ごと</option><option value="5">5 分ごと</option><option value="10" selected>10 分ごと</option><option value="30">30 分ごと</option></select><span class="k-field__hint" id="js-interval-hint">短くするほど電池を多く使います。</span></div>
+                <div class="k-field"><label for="js-memo">メモ</label><textarea class="k-textarea" id="js-memo" maxlength="200" placeholder="点検のときに見る所など"></textarea></div>
+                <label class="k-check"><input type="checkbox" id="js-notify" checked>この機器の異常をメールで知らせる</label>
+                <div class="dm-foot"><button class="k-btn k-btn--primary" type="submit" id="js-setup-save"><span data-icon="dot:save"></span>保存する</button></div>
+              </form>
+            </div>
+          </section>
+        </div>
+      </div>
+      <dialog class="k-dialog" id="js-reboot-dialog" role="alertdialog" aria-labelledby="js-reboot-title" aria-describedby="js-reboot-body">
+        <div class="k-dialog__head"><span data-icon="dot:rotate-cw"></span><h3 id="js-reboot-title"></h3></div>
+        <div class="k-dialog__body"><p id="js-reboot-body"></p></div>
+        <div class="k-dialog__foot"><button class="k-btn" type="button" data-close id="js-reboot-cancel">やめる</button><button class="k-btn k-btn--primary" type="button" id="js-reboot-ok">再起動する</button></div>
+      </dialog>
+    </div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/instruments.js"></script>
+</body>
+</html>

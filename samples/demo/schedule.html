@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>予定 — 峰の観測所（keiso の見本）</title>
+<link rel="stylesheet" href="../../tokens/themes.css">
+<link rel="stylesheet" href="../../tokens/extra-colors.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/kit-float.css">
+<link rel="stylesheet" href="../assets/kit-pick.css">
+<link rel="stylesheet" href="../assets/kit-records.css">
+<link rel="stylesheet" href="../assets/kit-parts.css">
+<link rel="stylesheet" href="../assets/kit-marks.css">
+<link rel="stylesheet" href="../assets/shell.css">
+<link rel="stylesheet" href="../assets/work.css">
+<link rel="stylesheet" href="assets/demo.css">
+<script src="../assets/icons.js"></script>
+<script src="../assets/sample.js"></script>
+</head>
+<body data-page="schedule">
+<div id="js-app-top"></div>
+<div class="k-shell dm-shell">
+  <nav id="js-app-side"></nav>
+  <div class="k-scrim" id="js-scrim" hidden></div>
+  <main class="dm-main" id="js-main" tabindex="-1">
+    <div class="k-page">
+      <div class="dm-head">
+        <div class="dm-head__text"><span class="k-label k-bracket">Schedule</span><h1>予定</h1><p>点検・遠隔の操作・報告の予定です。日を選ぶと、その日の時間の並びを出します。カレンダーは矢印キーでも移れます。</p></div>
+        <button class="k-btn k-btn--primary" type="button" id="js-add"><span data-icon="dot:plus"></span>予定を足す</button>
+      </div>
+
+      <div class="dm-plan">
+        <section class="k-panel dm-stack dm-stack--3" aria-labelledby="js-cal-title">
+          <div class="k-periodbar"><div class="k-periodbar__title"><h2 id="js-cal-title" aria-live="polite"></h2><span class="k-periodbar__sub" id="js-cal-sub"></span></div><div class="k-periodbar__nav"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-cal-prev" aria-label="前の月"><span data-icon="dot:chevron-left"></span></button><button class="k-btn k-btn--sm" type="button" id="js-cal-today">今月</button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-cal-next" aria-label="次の月"><span data-icon="dot:chevron-right"></span></button></div></div>
+          <table class="k-cal" aria-labelledby="js-cal-title">
+            <thead><tr><th scope="col"><abbr title="日曜">Sun</abbr></th><th scope="col"><abbr title="月曜">Mon</abbr></th><th scope="col"><abbr title="火曜">Tue</abbr></th><th scope="col"><abbr title="水曜">Wed</abbr></th><th scope="col"><abbr title="木曜">Thu</abbr></th><th scope="col"><abbr title="金曜">Fri</abbr></th><th scope="col"><abbr title="土曜">Sat</abbr></th></tr></thead>
+            <tbody id="js-cal"></tbody>
+          </table>
+          <ul class="k-chart__legend" id="js-legend" aria-label="種類"></ul>
+        </section>
+        <section class="k-panel dm-stack dm-stack--3" aria-labelledby="js-day-title">
+          <div class="k-periodbar"><div class="k-periodbar__title"><h2 id="js-day-title" aria-live="polite"></h2><span class="k-periodbar__sub" id="js-day-sub"></span></div><div class="k-periodbar__nav"><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-day-prev" aria-label="前の日"><span data-icon="dot:chevron-left"></span></button><button class="k-btn k-btn--sm" type="button" id="js-day-today">今日</button><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" id="js-day-next" aria-label="次の日"><span data-icon="dot:chevron-right"></span></button></div></div>
+          <p class="k-field__hint" id="js-day-note"></p>
+          <div class="k-daygrid" id="js-day" tabindex="0" role="region" aria-label="1 日の時間の並び"><div class="k-daygrid__inner" id="js-day-inner"><div class="k-daygrid__scale" id="js-day-scale" aria-hidden="true"></div><div class="k-daygrid__col" id="js-day-col" role="group"></div></div></div>
+        </section>
+      </div>
+      <dialog class="k-dialog k-dialog--medium" id="js-add-dialog" aria-labelledby="js-add-title">
+        <div class="k-dialog__head"><span data-icon="dot:calendar"></span><h3 id="js-add-title"></h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
+        <form class="k-dialog__body" id="js-add-form" novalidate>
+          <div class="k-field"><label for="js-add-name">題名</label><input class="k-input" id="js-add-name" maxlength="60" autocomplete="off" aria-describedby="js-add-name-error"><span class="k-field__error" id="js-add-name-error" hidden><span data-icon="dot:octagon-alert"></span>題名を入れてください。</span></div>
+          <div class="k-field" role="group" aria-labelledby="js-add-when"><span class="k-field__label" id="js-add-when">時刻</span>
+            <div class="k-range"><div class="k-field"><label for="js-add-start">開始</label><input class="k-input" id="js-add-start" type="time" aria-describedby="js-add-time-error"></div><div class="k-field"><label for="js-add-end">終了</label><input class="k-input" id="js-add-end" type="time" aria-describedby="js-add-time-error"></div></div>
+            <span class="k-field__error" id="js-add-time-error" hidden><span data-icon="dot:octagon-alert"></span><span id="js-add-time-text"></span></span></div>
+          <fieldset class="k-choice" id="js-add-kind"><legend>種類</legend></fieldset>
+        </form>
+        <div class="k-dialog__foot"><button class="k-btn" type="button" data-close>やめる</button><button class="k-btn k-btn--primary" type="submit" form="js-add-form" id="js-add-save"><span data-icon="dot:plus"></span>足す</button></div>
+      </dialog>
+      <dialog class="k-dialog" id="js-plan-dialog" aria-labelledby="js-plan-title">
+        <div class="k-dialog__head"><span data-icon="dot:calendar"></span><h3 id="js-plan-title"></h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
+        <div class="k-dialog__body" id="js-plan-body"></div>
+        <div class="k-dialog__foot"><button class="k-btn k-btn--primary" type="button" data-close>閉じる</button></div>
+      </dialog>
+    </div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/schedule.js"></script>
+</body>
+</html>

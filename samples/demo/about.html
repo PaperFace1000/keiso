@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>この見本について — 峰の観測所（keiso の見本）</title>
+<link rel="stylesheet" href="../../tokens/themes.css">
+<link rel="stylesheet" href="../../tokens/extra-colors.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/kit-float.css">
+<link rel="stylesheet" href="../assets/kit-pick.css">
+<link rel="stylesheet" href="../assets/kit-records.css">
+<link rel="stylesheet" href="../assets/kit-parts.css">
+<link rel="stylesheet" href="../assets/kit-marks.css">
+<link rel="stylesheet" href="../assets/shell.css">
+<link rel="stylesheet" href="../assets/work.css">
+<link rel="stylesheet" href="assets/demo.css">
+<script src="../assets/icons.js"></script>
+<script src="../assets/sample.js"></script>
+</head>
+<body class="k-dotgrid" data-page="about">
+<div id="js-app-top"></div>
+<div class="k-shell dm-shell">
+  <nav id="js-app-side"></nav>
+  <div class="k-scrim" id="js-scrim" hidden></div>
+  <main class="dm-main" id="js-main" tabindex="-1">
+    <div class="k-page">
+      <div class="dm-head">
+        <div class="dm-head__text"><span class="k-label k-bracket">About</span><h1>この見本について</h1><p>色・文字・アイコン・装飾を 1 ページで見渡せます。この見本の画面は、ここにあるものだけで組み立てています。</p></div>
+        <div class="dm-actions"><a class="k-btn k-btn--primary" href="../index.html"><span data-icon="dot:files"></span>部品ごとの詳しい見本</a><a class="k-btn" href="https://github.com/PaperFace1000/keiso#readme" target="_blank" rel="noopener noreferrer"><span data-icon="dot:external-link"></span>README</a></div>
+      </div>
+
+      <section class="dm-section" aria-labelledby="js-color-title">
+        <div class="k-heading"><h2 id="js-color-title">色</h2><span class="k-label" id="js-color-theme"></span></div>
+        <p class="dm-lead">今のテーマの役割の色です。画面の上のテーマのボタンで切り替えると、ここの色と値も変わります。差し色は、ロゴの印や図の最後の点のような小さな面積にだけ使います。</p>
+        <ul class="dm-swatches" id="js-swatches"></ul>
+        <div class="dm-actions" aria-label="状態の色">
+          <span class="k-badge k-role-success">Success</span><span class="k-badge k-role-info">Info</span><span class="k-badge k-role-warning">Warning</span><span class="k-badge k-role-alert">Alert</span><span class="k-badge k-badge--none">Idle</span>
+        </div>
+      </section>
+      <section class="dm-section" aria-labelledby="js-type-title">
+        <div class="k-heading"><h2 id="js-type-title">文字</h2><span class="k-label">3 fonts</span></div>
+        <div class="dm-types">
+          <div class="k-panel dm-type"><span class="k-label">Heading / DotGothic16</span><div class="dm-type__big dm-type__big--heading">峰の観測所</div><p>ページの題名と、章・欄・ダイアログの見出しに使います。日本語もドットで描きます。</p></div>
+          <div class="k-panel dm-type"><span class="k-label">Number / Doto</span><div class="dm-type__big dm-type__big--dot k-dot">98.6%</div><p>結論の数字に使います。英数字だけのフォントで、24px 以上で使います。</p></div>
+          <div class="k-panel dm-type"><span class="k-label">Label / 等幅</span><div class="dm-type__big dm-type__big--mono">2026-11-26 09:41</div><p>ラベル・日時・表の数字に使います。OS に入っている等幅のフォントで描きます。</p></div>
+        </div>
+        <p class="dm-lead">本文は OS のゴシック体です。15px、行の高さは 1.7 倍にしています。</p>
+      </section>
+      <section class="dm-section" aria-labelledby="js-icon-title">
+        <div class="k-heading"><h2 id="js-icon-title">アイコン</h2><span class="k-label">15 × 15 dots</span></div>
+        <p class="dm-lead">15 × 15 の点で描いたアイコンです。一辺を 15 の倍数にすると、点が画面の画素にちょうど乗ります。</p>
+        <div class="k-panel dm-icons" id="js-icons"></div>
+      </section>
+      <section class="dm-section" aria-labelledby="js-deco-title">
+        <div class="k-heading"><h2 id="js-deco-title">4 つの装飾</h2><span class="k-label">Decoration</span></div>
+        <p class="dm-lead">飾りはこの 4 つだけです。影は、メニューやトーストのように浮かぶものにだけ付けます。</p>
+        <div class="dm-decos">
+          <div class="k-panel dm-deco"><h3>線</h3><div class="dm-deco__view"><div class="k-rule"><i></i></div><div class="k-frame"><span class="k-label">Frame</span></div></div><p>1px の枠と区切り。目立たせたい欄にだけ、角に鉤を付けます。</p></div>
+          <div class="k-panel dm-deco"><h3>角括弧</h3><div class="dm-deco__view"><span class="k-label k-bracket">Overview</span><span><button class="k-btn k-btn--ghost k-btn--sm" type="button">条件を消す</button></span></div><p>区分の名前と、補助の操作のボタンを囲みます。</p></div>
+          <div class="k-panel dm-deco"><h3>点の格子</h3><div class="dm-deco__view k-dotgrid"></div><p>画面の地にだけ敷きます。欄の中には敷きません。</p></div>
+          <div class="k-panel dm-deco"><h3>反転</h3><div class="dm-deco__view"><div class="k-row"><span class="k-row__main"><span class="k-row__title">風速計</span></span></div><div class="k-row" aria-current="true"><span class="k-row__main"><span class="k-row__title">湿度計</span></span></div></div><p>選んだものと主なボタンは、文字の色と地の色を入れ替えます。</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/about.js"></script>
+</body>
+</html>

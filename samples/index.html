@@ -16,6 +16,11 @@
 .hero h1 { font-size: 15px; }
 .hero__name { font-size: clamp(64px, 14vw, 152px); color: var(--color-text); }
 .hero__lead { max-width: 36rem; color: var(--color-muted); }
+.demo-entry { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-3) var(--space-5); padding: var(--space-5); background: var(--color-surface); }
+.demo-entry__text { display: grid; gap: var(--space-1); }
+.demo-entry h2 { font-size: 24px; }
+.demo-entry p { font-size: 14px; color: var(--color-muted); max-width: 44rem; }
+.demo-entry > .k-icon { color: var(--color-text); }
 .hero__mark { color: var(--color-accent); }
 .toc { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); border: var(--line) solid var(--color-border); border-radius: var(--radius); overflow: hidden; }
 .toc a { display: grid; grid-template-columns: auto 1fr; gap: 4px var(--space-4); padding: var(--space-4); box-shadow: 1px 1px 0 0 var(--color-border); background: var(--color-surface); height: 100%; }
@@ -27,7 +32,7 @@
 .theme-card { border: var(--line) solid var(--color-border); padding: var(--space-4); display: grid; gap: var(--space-3); background: var(--color-base); color: var(--color-text); border-radius: var(--radius); }
 .theme-card__swatches { display: flex; gap: 4px; }
 .theme-card__swatches i { width: 20px; height: 20px; border: var(--line) solid var(--color-border); border-radius: 2px; }
-@media (max-width: 640px) { .hero { grid-template-columns: 1fr; } .hero__mark { display: none; } }
+@media (max-width: 640px) { .demo-entry { grid-template-columns: minmax(0, 1fr); } .hero { grid-template-columns: 1fr; } .hero__mark { display: none; } }
 </style>
 </head>
 <body class="k-dotgrid">
@@ -43,7 +48,12 @@
   </section>
 
   <section class="sample-section" aria-labelledby="toc-title">
-    <div class="k-heading"><h2 id="toc-title">見本</h2><span class="k-label">16 pages</span></div>
+    <div class="k-heading"><h2 id="toc-title">見本</h2><span class="k-label">15 pages + demo 6 pages</span></div>
+    <div class="k-frame demo-entry">
+      <span class="k-icon--60" data-icon="dot:cloud"></span>
+      <div class="demo-entry__text"><span class="k-label k-bracket">Demo</span><h2>架空のシステムの見本画面</h2><p>山の上の無人の観測所を見守る、作りものの管理システムです。概況・機器・記録・予定・設定の画面がつながって動き、色・アイコン・フォントが実際の画面でどう見えるかを確かめられます。</p></div>
+      <a class="k-btn k-btn--primary" href="demo/index.html">見本画面を開く<span data-icon="dot:arrow-right"></span></a>
+    </div>
     <ul class="toc">
       <li><a href="palette.html"><span data-icon="dot:star"></span><strong>配色</strong><span class="k-muted">10 テーマの色とコントラスト比</span></a></li>
       <li><a href="extra-colors.html"><span data-icon="dot:folder"></span><strong>分類の色</strong><span class="k-muted">タグや分類を見分ける 12 色</span></a></li>

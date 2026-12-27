@@ -1,0 +1,244 @@
+/* 見本の画面（架空の観測所の管理システム）だけで使う配置。部品の見た目は ../../assets/kit*.css に寄せ、ここで作り直さないこと。
+   色は tokens/themes.css と tokens/extra-colors.css の変数だけを使う。ここに色を直接書かない */
+
+/* ── 上の帯・ヘッダー ─────────────────────── */
+.dm-skip { position: absolute; left: 8px; top: -60px; z-index: 60; background: var(--color-surface); }
+.dm-skip:focus { top: 8px; }
+.dm-strip { display: flex; align-items: center; flex-wrap: wrap; gap: 0 var(--space-3); padding: 4px max(16px, env(safe-area-inset-right, 0px)) 4px max(16px, env(safe-area-inset-left, 0px)); font-size: 12px; line-height: 1.6; background: var(--color-sunken); border-bottom: var(--line) solid var(--color-border); }
+.dm-strip__link { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: var(--color-accent-strong); }
+.dm-header { max-width: none; gap: var(--space-3); }
+.dm-header__name { font: 400 15px/1 var(--font-heading); color: var(--color-muted); }
+.dm-logo { white-space: nowrap; }
+.dm-theme-btn { width: auto; min-width: 36px; padding: 0 var(--space-2); gap: 6px; }
+.dm-theme-btn__text { font-size: 13px; }
+.dm-theme-menu { max-height: calc(100dvh - 80px); overflow-y: auto; align-content: start; }
+.dm-chip { display: inline-flex; flex: none; border: var(--line) solid var(--color-border-strong); border-radius: 2px; overflow: hidden; }
+.dm-chip i { width: 9px; height: 15px; background: var(--color-base); }
+.dm-chip i:nth-child(2) { background: var(--color-text); }
+.dm-chip i:nth-child(3) { background: var(--color-accent); }
+@media (max-width: 1099px) { .dm-header__name { display: none; } }
+@media (max-width: 599px) {
+  .dm-header { gap: var(--space-1); }
+  .dm-logo { font-size: 14px; letter-spacing: .12em; }
+  .dm-theme-btn__text { display: none; }
+  .dm-strip__link { margin-left: 0; }
+  .dm-strip .k-label { display: none; }
+}
+
+/* ── 骨組み ─────────────────────────── */
+/* ヘッダーは 52px + 線 1px。サイドバーはその下に固定する */
+.dm-shell { --sidebar-width: 224px; }
+.dm-shell .k-sidebar { position: sticky; top: 53px; height: calc(100dvh - 53px); display: flex; flex-direction: column; gap: var(--space-1); padding-bottom: 44px; }
+.dm-side__row { min-height: 44px; gap: var(--space-3); --k-focus-offset: -2px; }
+.dm-side__count { margin-left: auto; }
+.dm-side__row[aria-current="page"] .k-count { background: transparent; color: inherit; border: var(--line) solid currentColor; }
+.dm-side__foot { margin-top: auto; padding: var(--space-3) var(--space-2) 0; border-top: var(--line) solid var(--color-border); font-size: 12px; gap: 2px var(--space-3); }
+.dm-main { min-width: 0; }
+.dm-main:focus { outline: none; }
+.dm-main .k-page { gap: var(--space-5); }
+@media (max-width: 899px) {
+  .dm-shell .k-sidebar { position: fixed; top: var(--dm-top, 53px); height: auto; width: min(320px, 85vw); }
+  .dm-shell .k-scrim { position: fixed; top: var(--dm-top, 53px); }
+  body.is-drawer-open { overflow: hidden; }
+}
+
+/* ── 画面の頭 ─────────────────────────── */
+.dm-head { display: flex; align-items: end; flex-wrap: wrap; gap: var(--space-3) var(--space-4); }
+.dm-head__text { display: grid; gap: var(--space-1); flex: 1 1 18rem; min-width: 0; }
+.dm-head h1 { font-size: 28px; }
+.dm-head p { font-size: 14px; color: var(--color-muted); max-width: 44rem; }
+.dm-stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); min-width: 0; }
+.dm-stack--3 { gap: var(--space-3); }
+.dm-section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); min-width: 0; }
+.dm-lead { font-size: 13px; color: var(--color-muted); max-width: 44rem; }
+.dm-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+
+/* ── 概況 ───────────────────────────── */
+.dm-over__nums { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--space-4); }
+.dm-over__lead { align-content: center; background: var(--color-surface); }
+.dm-over__second { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.dm-over__second .k-stat { align-content: start; }
+.dm-over__second .k-stat__delta { line-height: 1.5; }
+.dm-over__battery .k-meter { min-height: 44px; }
+.dm-over__cols { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: var(--space-4); align-items: stretch; }
+.dm-notices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: var(--space-3); }
+.dm-notices .k-notice { align-content: start; }
+.dm-notices .k-btn { margin-top: var(--space-1); }
+.dm-chart__head { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
+.dm-chart__head h2 { font-size: 16px; margin-right: auto; }
+.k-section__head h2 { font-size: 16px; }
+@media (max-width: 1199px) { .dm-over__nums, .dm-over__cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 479px) {
+  .dm-over__second { gap: var(--space-3); }
+  .dm-over__second .k-stat { padding: var(--space-3); }
+  .dm-over__second .k-stat__value { font-size: 32px; }
+  .dm-over__battery .k-meter { min-height: 32px; }
+  .dm-over__second .k-stat__value small { margin-left: 2px; }
+}
+
+/* 図 */
+.dm-line { display: block; max-width: 100%; }
+.dm-line__grid { stroke: var(--color-border); stroke-width: 1; stroke-dasharray: 2 4; }
+.dm-line__axis { fill: var(--color-muted); font: 11px var(--font-mono); }
+.dm-line__series { fill: none; stroke: var(--color-text); stroke-width: 2; }
+.dm-line__series--prev { stroke: var(--color-border-strong); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.dm-line__point { fill: var(--color-surface); stroke: var(--color-text); stroke-width: 1.5; }
+.dm-line__point--last { fill: var(--color-accent); stroke: var(--color-accent); }
+.dm-line__last { fill: var(--color-text); font: 600 13px var(--font-mono); }
+.dm-line__guide line { stroke: var(--color-text); stroke-width: 1; stroke-dasharray: 1 3; }
+.dm-line__guide rect { fill: var(--color-text); }
+.dm-chart__box { height: 240px; min-width: 0; overflow: hidden; touch-action: pan-y; }
+.dm-chart__note { min-height: 1.7em; font-variant-numeric: tabular-nums; }
+.dm-key { width: 14px; height: 2px; background: var(--color-text); }
+.dm-key--prev { background: repeating-linear-gradient(90deg, var(--color-border-strong) 0 3px, transparent 3px 6px); }
+@media (max-width: 479px) { .dm-chart__note { min-height: 3.4em; } }
+
+.dm-donut { display: grid; justify-items: center; align-content: center; gap: var(--space-4); flex: 1; }
+.dm-donut__ring { position: relative; width: 11rem; height: 11rem; }
+.dm-donut__ring svg { display: block; width: 100%; height: 100%; }
+.dm-donut__arc { fill: none; stroke: var(--extra-text); stroke-width: 6; transition: opacity .15s steps(2, end); }
+.dm-donut__center { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 4px; pointer-events: none; font-size: 12px; }
+.dm-donut__center .k-dot { font-size: 24px; }
+.dm-donut__name { max-width: 6rem; text-align: center; line-height: 1.3; }
+.dm-donut ul { width: 100%; display: grid; margin: 0; padding: 0; list-style: none; font-size: 13px; }
+.dm-donut li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-2); padding: 3px 6px; border-radius: var(--radius-sm); --k-focus-offset: 0px; }
+.dm-donut.is-focusing .dm-donut__arc:not(.is-on) { opacity: .25; }
+.dm-donut.is-focusing li:not(.is-on) { color: var(--color-muted); }
+.dm-donut li.is-on { background: var(--color-sunken); }
+
+/* 一覧の行の右端・時刻 */
+.dm-row__time { font: 12px/1 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--color-muted); white-space: nowrap; }
+.dm-row--status > .k-status { width: 6.5rem; flex: none; }
+.dm-row--wrap .k-row__title { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 599px) {
+  .dm-row--status { flex-wrap: wrap; gap: 2px var(--space-2); }
+  .dm-row--status::before { display: none; }
+  .dm-row--status > .k-status { width: auto; }
+  .dm-row--status .k-row__main { order: 3; flex-basis: 100%; }
+  .dm-row--status .dm-row__time { margin-left: auto; }
+}
+
+/* ── 機器 ───────────────────────────── */
+.dm-split { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: var(--space-4); align-items: start; }
+.dm-split__list { padding: var(--space-3); }
+.dm-split__list .k-list { border: 0; display: grid; gap: 2px; }
+.dm-split__list .k-list > li { border: 0; }
+.dm-split__list .k-row { width: 100%; --k-focus-offset: -2px; }
+.dm-split__list .k-row:focus-visible::before { animation: k-blink 1.2s steps(1, end) infinite; }
+.dm-split__list .k-quickfilter .k-select { flex: 1 1 6rem; }
+/* 件数が空のときに、検索欄の横へすき間を作らない */
+.dm-split__list .k-quickfilter__count:empty, .dm-records-filter .k-quickfilter__count:empty { position: absolute; }
+.dm-split__back { display: none; }
+.dm-detail { gap: var(--space-4); }
+.dm-detail__head { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
+.dm-detail__head h2 { font-size: 20px; }
+.dm-detail__head .k-btn { margin-left: auto; }
+.dm-detail__value { font-size: 44px; }
+.dm-detail__value small { font: 500 13px/1 var(--font-mono); margin-left: 6px; color: var(--color-muted); }
+.dm-detail__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-5); align-items: start; }
+.dm-detail .k-timeline > li { grid-template-columns: 11ch minmax(0, 1fr) auto; }
+.dm-detail .k-timeline > li::after { left: calc(11ch + 7px); }
+.dm-detail .k-timeline > li::before { left: calc(11ch + 4px); box-shadow: 0 0 0 2px var(--color-surface); }
+.dm-detail .k-timeline time { font-size: 13px; }
+.dm-form { display: grid; gap: var(--space-4); max-width: 32rem; }
+@media (max-width: 899px) {
+  .dm-split { grid-template-columns: minmax(0, 1fr); }
+  .dm-split.is-picked .dm-split__list, .dm-split:not(.is-picked) .dm-split__detail { display: none; }
+  .dm-split__back { display: inline-flex; justify-self: start; }
+}
+@media (max-width: 599px) {
+  .dm-detail .k-timeline > li { grid-template-columns: 11ch minmax(0, 1fr); }
+  .dm-detail .k-timeline > li > .k-status { grid-column: 2; padding-left: var(--space-2); }
+}
+
+/* ── 記録 ───────────────────────────── */
+.dm-sort { display: inline-flex; align-items: center; gap: 6px; padding: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: transparent; border: 0; cursor: pointer; }
+.dm-sort:hover { color: var(--color-text); }
+.dm-sort::after { content: "△"; font-size: 8px; opacity: .5; }
+th[aria-sort="ascending"] .dm-sort::after { content: "▲"; opacity: 1; color: var(--color-text); }
+th[aria-sort="descending"] .dm-sort::after { content: "▼"; opacity: 1; color: var(--color-text); }
+.dm-sortbar { display: none; flex-wrap: wrap; gap: var(--space-1); }
+@media (max-width: 699px) { .dm-sortbar { display: flex; } }
+.dm-link { padding: 0; font: 500 14px/1.6 var(--font-sans); color: var(--color-text); text-align: left; text-decoration: underline; text-decoration-color: var(--color-border-strong); text-underline-offset: .25em; background: transparent; border: 0; cursor: pointer; }
+.dm-link:hover { text-decoration-color: currentColor; }
+.dm-pager { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-1); }
+.dm-pager .k-btn { min-width: 36px; padding: 0 var(--space-2); font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dm-pager [aria-current="page"] { background: var(--color-text); border-color: var(--color-text); color: var(--color-base); }
+.dm-pager__info { margin-left: auto; font: 12px/1 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--color-muted); }
+@media (max-width: 599px) { .dm-records-filter .k-select { flex: 1 1 100%; max-width: none; } }
+.dm-table .k-tag { justify-self: start; }
+.dm-table td:first-child, .dm-table td.is-num { white-space: nowrap; }
+
+/* ── 予定 ───────────────────────────── */
+.dm-plan { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--space-4); align-items: start; }
+@media (max-width: 1199px) { .dm-plan { grid-template-columns: minmax(0, 1fr); } }
+.dm-plan .k-cal td { padding: 0; height: 5.5rem; }
+.dm-day { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 2px; width: 100%; height: 5.4rem; padding: 4px 6px; text-align: left; font: inherit; color: inherit; background: transparent; border: 0; border-radius: var(--radius-sm); cursor: pointer; --k-focus-offset: -2px; overflow: hidden; }
+.dm-day:hover { background: var(--color-sunken); }
+.dm-day .k-cal__day { justify-self: start; }
+.dm-day__plan { display: flex; align-items: center; gap: 4px; min-width: 0; font-size: 11px; line-height: 1.4; }
+.dm-day__plan > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dm-day__plan .k-swatch-dot { width: 6px; height: 6px; }
+.dm-day .k-cal__name { white-space: nowrap; }
+.dm-day__more { font: 11px/1.4 var(--font-mono); color: var(--color-muted); }
+/* 選んだ日はマスごと反転する。今日の数字は枠だけにして、反転の中でも見分ける */
+.dm-day[aria-pressed="true"] { background: var(--color-selection-bg); color: var(--color-selection-text); }
+.k-cal td .dm-day[aria-pressed="true"] :is(.k-cal__day, .k-cal__name, .dm-day__more) { background: transparent; color: inherit; }
+.dm-day[aria-pressed="true"] :is(.k-swatch-dot, .k-cal__name::before) { background: currentColor; }
+.dm-day[aria-pressed="true"] .k-cal__name::before { background: currentColor; }
+.k-cal td[aria-current="date"] .dm-day[aria-pressed="true"] .k-cal__day { box-shadow: inset 0 0 0 1px currentColor; }
+.dm-plan .k-daygrid { height: min(calc(100dvh - 260px), 520px); }
+.dm-plan .k-daygrid__col { cursor: default; }
+.dm-plan .k-event { cursor: pointer; }
+.dm-plan .k-event:hover { border-color: var(--color-text); }
+@media (max-width: 599px) {
+  .dm-plan .k-cal td { height: 3.25rem; }
+  .dm-day { height: 3.15rem; justify-items: center; padding: 4px 2px; }
+  .dm-day .k-cal__day { justify-self: center; }
+  .dm-day__plan > span:last-child, .dm-day__more { display: none; }
+  .dm-day__plans { display: flex; gap: 2px; }
+}
+
+/* ── 設定 ───────────────────────────── */
+.dm-themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: var(--space-3); }
+.dm-theme { display: grid; gap: var(--space-2); padding: var(--space-2); font: inherit; text-align: left; color: var(--color-text); background: var(--color-surface); border: var(--line) solid var(--color-border-strong); border-radius: var(--radius); cursor: pointer; }
+.dm-theme:hover { background: var(--color-sunken); }
+/* 選んだカードは反転する。中の見本はそのテーマの色のまま */
+.dm-theme[aria-pressed="true"] { background: var(--color-selection-bg); color: var(--color-selection-text); }
+.dm-theme__name { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; padding: 0 4px; font-size: 14px; white-space: nowrap; }
+.dm-theme__name .k-label { color: inherit; }
+.dm-theme__view { display: grid; gap: 6px; padding: 10px; color: var(--color-text); background: var(--color-base); border: var(--line) solid var(--color-border); border-radius: var(--radius-sm); }
+.dm-theme__view b { font: 400 15px/1.2 var(--font-heading); }
+.dm-theme__dots { display: flex; gap: 4px; }
+.dm-theme__dots i { width: 12px; height: 12px; border-radius: 2px; }
+/* OS に合わせるボタンも、選んでいる間は反転する */
+.k-btn[data-theme-key][aria-pressed="true"] { background: var(--color-selection-bg); border-color: var(--color-selection-bg); color: var(--color-selection-text); }
+.dm-setting { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) 0; border-bottom: var(--line) solid var(--color-border); }
+.dm-setting:last-child { border-bottom: 0; padding-bottom: 0; }
+.dm-setting:first-child { padding-top: 0; }
+.dm-setting__text { flex: 1 1 0; min-width: 0; display: grid; font-size: 14px; }
+.dm-foot { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-3); }
+.dm-saved { min-height: 1.7em; font-size: 12px; color: var(--color-muted); }
+
+/* ── この見本について ─────────────────────── */
+.dm-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.dm-swatches li { display: grid; gap: 2px; font-size: 12px; }
+.dm-swatches i { height: 48px; border: var(--line) solid var(--color-border-strong); border-radius: var(--radius-sm); }
+.dm-swatches .k-num { color: var(--color-muted); }
+.dm-types { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: var(--space-4); }
+.dm-type { display: grid; gap: var(--space-3); align-content: start; }
+.dm-type p { font-size: 13px; color: var(--color-muted); }
+.dm-type__big { min-height: 72px; display: flex; align-items: center; overflow-wrap: anywhere; }
+.dm-type__big--heading { font: 400 32px/1.2 var(--font-heading); }
+.dm-type__big--dot { font-size: 60px; }
+.dm-type__big--mono { font: 500 22px/1.4 var(--font-mono); }
+.dm-icons { display: grid; gap: var(--space-4); }
+.dm-icons__row { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: var(--space-4); align-items: center; }
+.dm-icons__row > div { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+.dm-decos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--space-4); }
+.dm-deco { display: grid; gap: var(--space-3); align-content: start; }
+.dm-deco h3 { font-size: 16px; }
+.dm-deco p { font-size: 13px; color: var(--color-muted); }
+.dm-deco__view { display: grid; align-content: center; gap: var(--space-2); min-height: 112px; padding: var(--space-3); background-color: var(--color-base); border: var(--line) solid var(--color-border); border-radius: var(--radius-sm); }
+.dm-deco__view .k-row { min-height: 36px; padding-block: 6px; }
+@media (max-width: 479px) { .dm-icons__row { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); } .dm-type__big--dot { font-size: 48px; } }

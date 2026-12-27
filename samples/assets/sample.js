@@ -16,6 +16,7 @@
   const STORAGE_KEY = 'keiso.theme';
   const PAGES = [
     { href: 'index.html', label: 'Index' },
+    { href: 'demo/index.html', label: 'Demo' },
     { href: 'palette.html', label: 'Palette' },
     { href: 'extra-colors.html', label: 'Extra' },
     { href: 'icons.html', label: 'Icons' },

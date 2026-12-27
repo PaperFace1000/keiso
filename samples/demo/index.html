@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>概況 — 峰の観測所（keiso の見本）</title>
+<link rel="stylesheet" href="../../tokens/themes.css">
+<link rel="stylesheet" href="../../tokens/extra-colors.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/kit-float.css">
+<link rel="stylesheet" href="../assets/kit-pick.css">
+<link rel="stylesheet" href="../assets/kit-records.css">
+<link rel="stylesheet" href="../assets/kit-parts.css">
+<link rel="stylesheet" href="../assets/kit-marks.css">
+<link rel="stylesheet" href="../assets/shell.css">
+<link rel="stylesheet" href="../assets/work.css">
+<link rel="stylesheet" href="assets/demo.css">
+<script src="../assets/icons.js"></script>
+<script src="../assets/sample.js"></script>
+</head>
+<body class="k-dotgrid" data-page="index">
+<div id="js-app-top"></div>
+<div class="k-shell dm-shell">
+  <nav id="js-app-side"></nav>
+  <div class="k-scrim" id="js-scrim" hidden></div>
+  <main class="dm-main" id="js-main" tabindex="-1">
+    <div class="k-page">
+      <div class="dm-head">
+        <div class="dm-head__text"><span class="k-label k-bracket">Overview</span><h1>概況</h1><p>山の上の無人の観測所を、離れた所から見守る画面です。2026-11-26 09:40 に受信した値を出しています。</p></div>
+      </div>
+
+      <div class="dm-over__nums">
+        <section class="k-stat k-stat--lead k-frame dm-over__lead" id="js-lead" aria-label="今月の稼働率"></section>
+        <section class="dm-over__second" id="js-second" aria-label="いまの値"></section>
+      </div>
+      <section class="dm-notices" id="js-notices" aria-label="異常と注意の知らせ"></section>
+      <div class="dm-over__cols">
+        <section class="k-chart" aria-labelledby="js-temp-title">
+          <div class="dm-chart__head"><h2 id="js-temp-title"></h2>
+            <div class="k-segment" role="group" aria-label="期間" id="js-temp-range"><button type="button" data-range="day" aria-pressed="true">24 時間</button><button type="button" data-range="week" aria-pressed="false">7 日</button><button type="button" data-range="month" aria-pressed="false">30 日</button></div></div>
+          <div class="dm-chart__box" id="js-temp"></div>
+          <p class="k-chart__note dm-chart__note" id="js-temp-note"></p>
+          <ul class="k-chart__legend"><li><span class="dm-key"></span>この期間</li><li><span class="dm-key dm-key--prev"></span><span id="js-temp-prev"></span></li></ul>
+        </section>
+        <section class="k-chart" aria-labelledby="js-power-title">
+          <div class="dm-chart__head"><h2 id="js-power-title">使った電力の内訳（Wh・11-25）</h2></div>
+          <div id="js-power"></div>
+        </section>
+      </div>
+      <div class="dm-over__cols">
+        <section class="k-panel k-section" aria-labelledby="js-recent-title">
+          <div class="k-section__head"><span data-icon="dot:clipboard-list"></span><h2 id="js-recent-title">最近の出来事</h2><a class="k-section__time" href="records.html">すべての記録を見る</a></div>
+          <ul class="k-list" id="js-recent"></ul>
+        </section>
+        <section class="k-panel k-section" aria-labelledby="js-today-title">
+          <div class="k-section__head"><span data-icon="dot:calendar"></span><h2 id="js-today-title">今日の予定</h2><span class="k-count" id="js-today-count"></span><a class="k-section__time" href="schedule.html">予定を見る</a></div>
+          <ul class="k-list" id="js-today"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/overview.js"></script>
+</body>
+</html>

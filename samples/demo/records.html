@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>記録 — 峰の観測所（keiso の見本）</title>
+<link rel="stylesheet" href="../../tokens/themes.css">
+<link rel="stylesheet" href="../../tokens/extra-colors.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/kit-float.css">
+<link rel="stylesheet" href="../assets/kit-pick.css">
+<link rel="stylesheet" href="../assets/kit-records.css">
+<link rel="stylesheet" href="../assets/kit-parts.css">
+<link rel="stylesheet" href="../assets/kit-marks.css">
+<link rel="stylesheet" href="../assets/shell.css">
+<link rel="stylesheet" href="../assets/work.css">
+<link rel="stylesheet" href="assets/demo.css">
+<script src="../assets/icons.js"></script>
+<script src="../assets/sample.js"></script>
+</head>
+<body data-page="records">
+<div id="js-app-top"></div>
+<div class="k-shell dm-shell">
+  <nav id="js-app-side"></nav>
+  <div class="k-scrim" id="js-scrim" hidden></div>
+  <main class="dm-main" id="js-main" tabindex="-1">
+    <div class="k-page">
+      <div class="dm-head">
+        <div class="dm-head__text"><span class="k-label k-bracket">Records</span><h1>記録</h1><p>観測した値と、機器の出来事を新しい順に並べています。内容を押すと詳しい中身を開きます。</p></div>
+        <button class="k-btn" type="button" id="js-csv"><span data-icon="dot:download"></span>CSV を書き出す</button>
+      </div>
+
+      <section class="dm-stack dm-stack--3" aria-labelledby="js-table-title">
+        <h2 class="k-visually-hidden" id="js-table-title">記録の一覧</h2>
+        <div class="k-quickfilter dm-records-filter" role="search" aria-label="記録の絞り込み">
+          <select class="k-select" id="js-kind" aria-label="種類で絞り込む"></select>
+          <select class="k-select" id="js-state" aria-label="状態で絞り込む"></select>
+          <select class="k-select" id="js-no" aria-label="機器で絞り込む"></select>
+          <div class="k-quickfilter__search"><span data-icon="dot:search"></span><input class="k-input" id="js-word" type="search" autocomplete="off" aria-label="内容で探す" placeholder="内容で探す"></div>
+          <span class="k-quickfilter__count" id="js-count" role="status"></span>
+          <button class="k-btn k-btn--ghost k-btn--sm" type="button" id="js-clear" hidden><span data-icon="dot:x"></span>条件を消す</button>
+        </div>
+        <div class="dm-sortbar" id="js-sortbar" role="group" aria-label="並べ替え"></div>
+        <div class="k-table-wrap k-table-wrap--cards" id="js-table-wrap">
+          <table class="k-table k-table--cards dm-table" aria-labelledby="js-table-title">
+            <thead><tr id="js-thead"></tr></thead>
+            <tbody id="js-rows"></tbody>
+          </table>
+        </div>
+        <div class="k-empty" id="js-empty" hidden><span data-icon="dot:search" class="k-icon--45"></span><h3>条件に合う記録はありません</h3><p id="js-empty-text"></p><button class="k-btn" type="button" id="js-empty-clear">絞り込みを外す</button></div>
+        <nav class="dm-pager" id="js-pager" aria-label="ページ"></nav>
+      </section>
+      <dialog class="k-dialog" id="js-detail" aria-labelledby="js-detail-title">
+        <div class="k-dialog__head"><span data-icon="dot:clipboard-list"></span><h3 id="js-detail-title"></h3><button class="k-btn k-btn--ghost k-btn--icon k-btn--sm" type="button" data-close aria-label="閉じる"><span data-icon="dot:x"></span></button></div>
+        <div class="k-dialog__body" id="js-detail-body"></div>
+        <div class="k-dialog__foot"><a class="k-btn k-btn--ghost k-btn--sm k-dialog__aside" id="js-detail-link" href="instruments.html"><span data-icon="dot:cpu"></span>機器を見る</a><button class="k-btn k-btn--primary" type="button" data-close>閉じる</button></div>
+      </dialog>
+    </div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/records.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設定 — 峰の観測所（keiso の見本）</title>
+<link rel="stylesheet" href="../../tokens/themes.css">
+<link rel="stylesheet" href="../../tokens/extra-colors.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/kit-float.css">
+<link rel="stylesheet" href="../assets/kit-pick.css">
+<link rel="stylesheet" href="../assets/kit-records.css">
+<link rel="stylesheet" href="../assets/kit-parts.css">
+<link rel="stylesheet" href="../assets/kit-marks.css">
+<link rel="stylesheet" href="../assets/shell.css">
+<link rel="stylesheet" href="../assets/work.css">
+<link rel="stylesheet" href="assets/demo.css">
+<script src="../assets/icons.js"></script>
+<script src="../assets/sample.js"></script>
+</head>
+<body data-page="settings">
+<div id="js-app-top"></div>
+<div class="k-shell dm-shell">
+  <nav id="js-app-side"></nav>
+  <div class="k-scrim" id="js-scrim" hidden></div>
+  <main class="dm-main" id="js-main" tabindex="-1">
+    <div class="k-page k-page--narrow">
+      <div class="dm-head">
+        <div class="dm-head__text"><span class="k-label k-bracket">Settings</span><h1>設定</h1><p>変えた値はこのブラウザにだけ残ります。見本なので、ほかの画面の数字は変わりません。</p></div>
+      </div>
+
+      <section class="dm-section" aria-labelledby="js-theme-title">
+        <div class="k-heading"><h2 id="js-theme-title">テーマ</h2><span class="k-label">Theme</span></div>
+        <p class="dm-lead">押すとすぐに切り替わり、ほかの画面でも同じ色になります。</p>
+        <div class="dm-themes" id="js-themes" role="group" aria-labelledby="js-theme-title"></div>
+        <div><button class="k-btn k-btn--sm" type="button" data-theme-key="auto"><span data-icon="dot:contrast"></span>OS の設定に合わせる</button></div>
+      </section>
+      <section class="dm-section" aria-labelledby="js-notify-title">
+        <div class="k-heading"><h2 id="js-notify-title">知らせ</h2><span class="k-label">Notice</span></div>
+        <div class="k-panel"><div class="dm-setting"><span class="dm-setting__text"><label for="js-mail_alert">異常をメールで知らせる</label><span class="k-field__hint" id="js-mail_alert-hint">応答が無い・値が届かないとき</span></span><span class="k-switch"><input type="checkbox" role="switch" id="js-mail_alert" data-switch="mail_alert" aria-describedby="js-mail_alert-hint"><span class="k-switch__state" aria-hidden="true"></span></span></div><div class="dm-setting"><span class="dm-setting__text"><label for="js-mail_warning">注意もメールで知らせる</label><span class="k-field__hint" id="js-mail_warning-hint">しきい値に近づいたとき</span></span><span class="k-switch"><input type="checkbox" role="switch" id="js-mail_warning" data-switch="mail_warning" aria-describedby="js-mail_warning-hint"><span class="k-switch__state" aria-hidden="true"></span></span></div><div class="dm-setting"><span class="dm-setting__text"><label for="js-quiet_night">夜は異常だけを知らせる</label><span class="k-field__hint" id="js-quiet_night-hint">22:00 から 06:00 まで</span></span><span class="k-switch"><input type="checkbox" role="switch" id="js-quiet_night" data-switch="quiet_night" aria-describedby="js-quiet_night-hint"><span class="k-switch__state" aria-hidden="true"></span></span></div></div>
+      </section>
+      <section class="dm-section" aria-labelledby="js-limit-title">
+        <div class="k-heading"><h2 id="js-limit-title">注意にするしきい値</h2><span class="k-label">Limits</span></div>
+        <div class="k-panel dm-stack"><div class="k-slider"><div class="k-slider__head"><label for="js-battery">電池の残量</label><output class="k-slider__value" id="js-battery-value" for="js-battery"></output></div><input class="k-slider__input" id="js-battery" type="range" min="10" max="60" step="5" data-slider="battery" aria-describedby="js-battery-hint"><span class="k-field__hint" id="js-battery-hint">この値を下回ったら注意にします。今の残量は 78% です。</span></div><div class="k-slider"><div class="k-slider__head"><label for="js-wind">最大瞬間風速</label><output class="k-slider__value" id="js-wind-value" for="js-wind"></output></div><input class="k-slider__input" id="js-wind" type="range" min="10" max="40" step="1" data-slider="wind" aria-describedby="js-wind-hint"><span class="k-field__hint" id="js-wind-hint">この値を超えたら注意にします。今日の最大は 14.1 m/s です。</span></div><p class="dm-saved" id="js-saved" role="status">離したときに保存します。</p></div>
+      </section>
+      <section class="dm-section" aria-labelledby="js-basic-title">
+        <div class="k-heading"><h2 id="js-basic-title">観測所と報告</h2><span class="k-label">Station</span></div>
+        <form class="k-panel dm-stack" id="js-form" novalidate>
+          <div class="k-field"><label for="js-name">観測所の名前</label><input class="k-input" id="js-name" maxlength="30" autocomplete="off" aria-describedby="js-name-error"><span class="k-field__error" id="js-name-error" hidden><span data-icon="dot:octagon-alert"></span>観測所の名前を入れてください。</span></div>
+          <div class="k-field"><label for="js-mail">知らせを送るメール</label><input class="k-input" id="js-mail" type="email" autocomplete="off" aria-describedby="js-mail-hint js-mail-error"><span class="k-field__hint" id="js-mail-hint">見本なので、実際には送りません。</span><span class="k-field__error" id="js-mail-error" hidden><span data-icon="dot:octagon-alert"></span>メールの形で入れてください（例: taro@example.com）。</span></div>
+          <div class="k-field"><label for="js-report">報告を作る間隔</label><select class="k-select" id="js-report"><option value="day">毎日</option><option value="week">毎週（木曜）</option><option value="month">毎月（末日）</option></select></div>
+          <div class="dm-foot"><button class="k-btn k-btn--primary" type="submit" id="js-save"><span data-icon="dot:save"></span>保存する</button><button class="k-btn k-btn--ghost" type="button" id="js-reset">最初の値に戻す</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/settings.js"></script>
+</body>
+</html>
